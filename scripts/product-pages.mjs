@@ -25,12 +25,13 @@ import { crearConversor } from '../src/data/pesos.js';
 
 // Pesos al dolar oficial BNA del dia (src/data/dolar.json, lo actualiza la tarea diaria).
 const { conPesos, dolarTxt } = crearConversor(JSON.parse(readFileSync(new URL('../src/data/dolar.json', import.meta.url), 'utf8')).bnaVenta);
-const NOTA_USD = `Precio en pesos al dólar oficial BNA del día (${dolarTxt}); el precio de lista es en dólares. Te confirmamos el importe final por WhatsApp.`;
+const NOTA_USD = `Precio en dólares; en pesos, al dólar oficial BNA del día (${dolarTxt}). Te confirmamos el importe final por WhatsApp.`;
 // "U$S 153" -> "$248.625" en grande y "U$S 153" al lado, en chico (precios en pesos, pedido del dueño 27-nov-2026)
 const escTxt = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 // Texto plano con los pesos primero: "U$S 153" -> "$248.625 (U$S 153)".
-const pesosPrimero = (texto) => conPesos(texto).replace(/(U\$S\s?[\d.,]+) \(≈ (\$[\d.]+)\)/g, '$2 ($1)');
-const precioHtml = (texto) => escTxt(conPesos(texto)).replace(/(U\$S\s?[\d.,]+) \(≈ (\$[\d.]+)\)/g, '$2 <span class="precio-pesos">$1</span>');
+// Dolares primero y los pesos al lado: "U$S 35 (≈ $56.875)" (pedido del dueño, 29-nov-2026).
+const pesosPrimero = (texto) => conPesos(texto);
+const precioHtml = (texto) => escTxt(conPesos(texto)).replace(/(U\$S\s?[\d.,]+) \(≈ (\$[\d.]+)\)/g, '$1 <span class="precio-pesos">≈ $2</span>');
 
 const WA_NUM = '5493512065320';
 
@@ -140,8 +141,7 @@ function metaDescripcion(nombre, precio, desc, cola, resumen) {
         intro = intro ? intro + ' ' + frase : frase;
     }
     if (!intro) intro = nombre.replace(/\s*\([^)]*\)/g, '') + '.';
-    let out = `${intro} Precio: ${pesosPrimero(precio.texto)}.`;
-    if (out.length > 155) out = `${intro} Precio: ${pesosPrimero(precio.texto).replace(/ \(U\$S [\d.,]+\)/, '')}.`;
+    let out = `${intro} Precio: ${precio.texto}.`;
     if ((out + ' ' + cola).length <= 155) out += ' ' + cola;
     return out;
 }
