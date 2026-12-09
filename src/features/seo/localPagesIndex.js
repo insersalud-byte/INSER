@@ -81,5 +81,25 @@ export const localPagesIndex = [
     {
         "slug": "cough-assist-asistente-de-tos",
         "h1": "Cough Assist (asistente de tos mecánico): precio y venta en Argentina"
+    },
+    {
+        "slug": "reintegro-obra-social-cpap-oxigeno",
+        "h1": "Obra social y prepaga: cómo pedir el reintegro de un CPAP, BiPAP o concentrador de oxígeno",
+        "guia": true
+    },
+    {
+        "slug": "como-saber-si-tengo-apnea-del-sueno",
+        "h1": "¿Cómo saber si tengo apnea del sueño? Señales, test y estudio",
+        "guia": true
+    },
+    {
+        "slug": "diferencia-cpap-autocpap-bipap",
+        "h1": "CPAP, AutoCPAP y BiPAP: diferencias y para qué sirve cada uno",
+        "guia": true
+    },
+    {
+        "slug": "concentrador-o-tubo-de-oxigeno",
+        "h1": "Concentrador o tubo de oxígeno: diferencias y cuál se usa en casa",
+        "guia": true
     }
 ];

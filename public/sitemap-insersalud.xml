@@ -3,10 +3,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://insersalud.com/</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://insersalud.com/alquiler-equipos-respiratorios-cordoba</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/concentrador_bmc_1.jpg</image:loc>
@@ -15,6 +17,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/alquiler-cpap-cordoba</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/resmed_airsense10_1.jpg</image:loc>
@@ -31,6 +34,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/alquiler-concentrador-oxigeno-cordoba</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/concentrador_bmc_1.jpg</image:loc>
@@ -39,6 +43,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/comprar-cpap-cordoba</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/resmed_airsense10_3.jpg</image:loc>
@@ -59,6 +64,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/estudio-del-sueno-cordoba</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/oximetria/poligrafia-respiratoria-domicilio.jpg</image:loc>
@@ -95,6 +101,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/oximetria-nocturna-cordoba</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/oximetria/oximetria-nocturna-domicilio-cordoba.jpg</image:loc>
@@ -131,6 +138,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/bipap-cordoba</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg</image:loc>
@@ -143,6 +151,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/oxigeno-a-domicilio-cordoba</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/concentrador_bmc_1.jpg</image:loc>
@@ -151,6 +160,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/concentrador-oxigeno-portatil-cordoba</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/f18cede5-9404-4eee-a751-01f532e715d7.jpg</image:loc>
@@ -159,6 +169,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/comprar-cpap-argentina</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/resmed_airsense10_3.jpg</image:loc>
@@ -175,6 +186,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/comprar-bipap-argentina</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg</image:loc>
@@ -187,6 +199,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/comprar-concentrador-oxigeno-argentina</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/concentrador_bmc_1.jpg</image:loc>
@@ -203,6 +216,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/concentrador-oxigeno-10-litros</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/concentrador_yuwell_10l_2.jpg</image:loc>
@@ -215,6 +229,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/mascaras-cpap</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg</image:loc>
@@ -243,6 +258,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/mascaras-pediatricas</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/876bc618-e07c-4007-8341-8660f0226cb4.jpg</image:loc>
@@ -263,6 +279,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/equipamiento-rehabilitacion-pulmonar</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/concentrador_yuwell_10l_1.jpg</image:loc>
@@ -283,6 +300,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/comprar-concentrador-oxigeno-portatil-argentina</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/47b7a3ad-17b0-41c1-a9a9-0b26530f595e.jpg</image:loc>
@@ -295,6 +313,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/ventilador-stellar-150</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg</image:loc>
@@ -311,6 +330,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/comprar-poligrafo-argentina</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/1752508033704-poligrafobmc.jpg</image:loc>
@@ -327,6 +347,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/cough-assist-asistente-de-tos</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg</image:loc>
@@ -342,7 +363,44 @@
     </image:image>
   </url>
   <url>
+    <loc>https://insersalud.com/reintegro-obra-social-cpap-oxigeno</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/autocpap_bmc_g2_2.jpg</image:loc>
+      <image:title>Obra social y prepaga: cómo pedir el reintegro de un CPAP, BiPAP o concentrador de oxígeno</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://insersalud.com/como-saber-si-tengo-apnea-del-sueno</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/oximetria/poligrafia-respiratoria-domicilio.jpg</image:loc>
+      <image:title>¿Cómo saber si tengo apnea del sueño? Señales, test y estudio</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://insersalud.com/diferencia-cpap-autocpap-bipap</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/resmed_airsense10_1.jpg</image:loc>
+      <image:title>CPAP, AutoCPAP y BiPAP: diferencias y para qué sirve cada uno</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://insersalud.com/concentrador-o-tubo-de-oxigeno</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/concentrador_bmc_1.jpg</image:loc>
+      <image:title>Concentrador o tubo de oxígeno: diferencias y cuál se usa en casa</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://insersalud.com/patologia/apnea-del-sueno</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/1752160942319-bmcg2.2.jpg</image:loc>
@@ -375,6 +433,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/patologia/epoc</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/47b7a3ad-17b0-41c1-a9a9-0b26530f595e.jpg</image:loc>
@@ -391,6 +450,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/patologia/fibrosis-pulmonar</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/47b7a3ad-17b0-41c1-a9a9-0b26530f595e.jpg</image:loc>
@@ -407,6 +467,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/patologia/esclerosis-lateral-amiotrofica</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg</image:loc>
@@ -427,6 +488,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/patologia/atrofia-muscular-espinal</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg</image:loc>
@@ -447,6 +509,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/patologia/paralisis-cerebral</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg</image:loc>
@@ -475,6 +538,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-nasal-philips-dreamwear</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg</image:loc>
@@ -491,6 +555,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-nasal-rescomf</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/1751037583753-1000306949.jpg</image:loc>
@@ -499,6 +564,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-nasal-bmc-n4</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/231e89f7-3ea1-4155-84ba-d67de27ddf8d.jpg</image:loc>
@@ -507,6 +573,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-nasal-bmc-n5a</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/7e6ce401-57fd-4b1c-81d6-2bebf2d3cd3d.jpg</image:loc>
@@ -515,6 +582,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-nasal-bmc-multitalle</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/1752271357751-2ef748a6-b33f-49c3-8995-b61e60435185.jpg</image:loc>
@@ -531,6 +599,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-nasal-resmed-airfit-minimo-contacto</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/d34cfe5d-2be4-4768-9901-57d4651d2380.jpg</image:loc>
@@ -547,6 +616,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-almohadillas-yuwell-yp-01</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/1752270243027-43fec688-2e01-4f0b-9f5f-76e8fa11db9d.jpg</image:loc>
@@ -563,6 +633,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg</image:loc>
@@ -571,6 +642,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-nasobucal-bmc-f6</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/bmc_f2_1.jpg</image:loc>
@@ -587,6 +659,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-buconasal-yuwell-apoya-frente</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/7c70e16b-1955-44ed-9297-3088a17005e5.jpg</image:loc>
@@ -595,6 +668,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-buconasal-yuwell-yf02</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/bdaf0580-27be-4e1b-86d4-bc5216e7b94f.jpg</image:loc>
@@ -611,6 +685,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-buconasal-bmc-f5a</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/a1504e31-1c48-4f61-b0d8-f7bb5bc03c78.jpg</image:loc>
@@ -623,6 +698,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f20</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/airfit_f20.jpg</image:loc>
@@ -639,6 +715,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f30</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/3b1f7377-109b-4572-a96c-9a2727df3d4f.jpg</image:loc>
@@ -647,6 +724,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-buconasal-bmc-f2-codo-azul</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/bmc_f2_codo_azul_2.jpg</image:loc>
@@ -659,6 +737,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-pediatrica-philips-wisp</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/876bc618-e07c-4007-8341-8660f0226cb4.jpg</image:loc>
@@ -667,6 +746,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-pediatrica-hsiner-cirri-mini</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/0714643b-30ed-48d5-bf66-1d41dbfd5805.jpg</image:loc>
@@ -675,6 +755,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/infant-cpap-kit-neonatal</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/7ed94670-d1a4-4454-8f1a-71ce4cf90af6.jpg</image:loc>
@@ -683,6 +764,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/tubuladura-cpap-bipap</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/tubuladura_cpap_bipap.jpg</image:loc>
@@ -691,6 +773,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/concentrador-de-oxigeno-bmc-estacionario</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/concentrador_bmc_2.jpg</image:loc>
@@ -703,6 +786,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/concentrador-de-oxigeno-yuwell-7f-5b</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/concentrador_yuwell_5l.jpg</image:loc>
@@ -711,6 +795,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/gce-zen-o</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/47b7a3ad-17b0-41c1-a9a9-0b26530f595e.jpg</image:loc>
@@ -723,6 +808,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/philips-simplygo</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/e5627e6c-819d-40b2-8c96-9d96340f5ebc.jpg</image:loc>
@@ -738,35 +824,145 @@
     </image:image>
   </url>
   <url>
+    <loc>https://insersalud.com/producto/cpap-bmc-g2s</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/1752160942319-bmcg2.2.jpg</image:loc>
+      <image:title>CPAP BMC G2S con humidificador</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/1752160942320-bmcg2.jpg</image:loc>
+      <image:title>CPAP BMC G2S con humidificador</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://insersalud.com/producto/autocpap-bmc-g2s</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/autocpap_bmc_g2_2.jpg</image:loc>
+      <image:title>AutoCPAP BMC G2S con humidificador</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/autocpap_bmc_g2_1.jpg</image:loc>
+      <image:title>AutoCPAP BMC G2S con humidificador</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/autocpap_bmc_g2_3.jpg</image:loc>
+      <image:title>AutoCPAP BMC G2S con humidificador</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://insersalud.com/producto/cpap-resmed-airsense-10</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/resmed_airsense10_3.jpg</image:loc>
+      <image:title>CPAP ResMed AirSense 10 con humidificador</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/resmed_airsense10_4.jpg</image:loc>
+      <image:title>CPAP ResMed AirSense 10 con humidificador</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/resmed_airsense10_2.jpg</image:loc>
+      <image:title>CPAP ResMed AirSense 10 con humidificador</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/resmed_airsense10_5.jpg</image:loc>
+      <image:title>CPAP ResMed AirSense 10 con humidificador</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://insersalud.com/producto/autocpap-resmed-airsense-10</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/38e665d6-2c44-4e1b-8c1d-7578f26aea9d.jpg</image:loc>
+      <image:title>AutoCPAP ResMed AirSense 10 AutoSet</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/bc061f01-a199-4fde-851c-f3b7bcfe5281.jpg</image:loc>
+      <image:title>AutoCPAP ResMed AirSense 10 AutoSet</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/6f382fda-e690-4676-b569-a3967a381f9b.jpg</image:loc>
+      <image:title>AutoCPAP ResMed AirSense 10 AutoSet</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://insersalud.com/producto/cpap-yuwell-yh-360</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/1752269565561-269d4b6c-772c-4dcb-b8f1-0bcc3244be73.jpg</image:loc>
+      <image:title>CPAP Yuwell YH-360 con humidificador</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/1752269581367-ea3fc8ca-bf2c-45b0-932e-e15cab69b8c1.jpg</image:loc>
+      <image:title>CPAP Yuwell YH-360 con humidificador</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://insersalud.com/producto/bipap-bmc-g3</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg</image:loc>
+      <image:title>BiPAP BMC G3 S/T con humidificador</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/5c40b7f2-d546-4b63-85d2-73c4716b0e41.jpg</image:loc>
+      <image:title>BiPAP BMC G3 S/T con humidificador</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/27daf6d0-866d-42b2-ade8-6afd13439602.jpg</image:loc>
+      <image:title>BiPAP BMC G3 S/T con humidificador</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/b2c8c9fc-33a8-4d82-a003-1c7219ce0ff3.jpg</image:loc>
+      <image:title>BiPAP BMC G3 S/T con humidificador</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://insersalud.com/tarjeta</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://insersalud.com/politica-de-privacidad</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://insersalud.com/politica-de-devoluciones</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://insersalud.com/sobre-nosotros</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://insersalud.com/contacto</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://insersalud.com/academia</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://insersalud.com/academia/ebook</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://insersalud.com/academia/ebook/ventilacion-mecanica</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://insersalud.com/academia/ebook/ventilacion-mecanica/images/hero-evaluacion.webp</image:loc>
@@ -775,6 +971,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/academia/ebook/ventilacion-mecanica/driving-pressure</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/academia/ebook/ventilacion-mecanica/images/modo-volumen.webp</image:loc>
@@ -783,6 +980,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/academia/ebook/ventilacion-no-invasiva</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://insersalud.com/academia/ebook/ventilacion-no-invasiva/images/vni-hfnc.webp</image:loc>
@@ -791,6 +989,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/academia/ebook/alto-flujo</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://insersalud.com/academia/ebook/alto-flujo/images/01-portada-alto-flujo.webp</image:loc>
@@ -799,6 +998,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/academia/ebook/extubacion-decanulacion-deglucion</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://insersalud.com/academia/ebook/extubacion-decanulacion-deglucion/images/soporte-destete.webp</image:loc>
@@ -807,6 +1007,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/academia/ebook/rehabilitacion-pulmonar</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://insersalud.com/academia/ebook/rehabilitacion-pulmonar/images/portada.webp</image:loc>
@@ -815,6 +1016,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/academia/ebook/oxigenoterapia</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://insersalud.com/academia/ebook/oxigenoterapia/images/portada.webp</image:loc>
@@ -823,6 +1025,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/academia/ebook/ventilacion-neuromuscular</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://insersalud.com/academia/ebook/ventilacion-neuromuscular/assets/evaluacion-respiratoria-neuromuscular.webp</image:loc>
@@ -831,6 +1034,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/academia/ebook/apnea-del-sueno</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://insersalud.com/academia/ebook/apnea-del-sueno/images/01-portada.webp</image:loc>
@@ -839,6 +1043,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/academia/ebook/imagenes-respiratorias</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://insersalud.com/academia/ebook/imagenes-respiratorias/images/rx-normal.jpg</image:loc>

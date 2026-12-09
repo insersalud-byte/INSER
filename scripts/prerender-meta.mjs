@@ -18,6 +18,7 @@
  * unica). A prueba de fallos: ante cualquier error sale 0 para no romper Vercel.
  */
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { crearConversor } from '../src/data/pesos.js';
@@ -136,6 +137,11 @@ const LOCAL_LINKS = [
     ['/ventilador-stellar-150', 'Ventilador ResMed STELLAR 150'],
     ['/comprar-poligrafo-argentina', 'Comprar polígrafo respiratorio (estudios del sueño)'],
     ['/cough-assist-asistente-de-tos', 'Cough Assist — asistente de tos mecánico'],
+    // Guias para pacientes (dic 2026)
+    ['/como-saber-si-tengo-apnea-del-sueno', 'Guía: ¿cómo saber si tengo apnea del sueño?'],
+    ['/diferencia-cpap-autocpap-bipap', 'Guía: diferencias entre CPAP, AutoCPAP y BiPAP'],
+    ['/concentrador-o-tubo-de-oxigeno', 'Guía: concentrador o tubo de oxígeno'],
+    ['/reintegro-obra-social-cpap-oxigeno', 'Guía: cómo pedir el reintegro a tu obra social o prepaga'],
 ];
 
 // Cursos PUBLICADOS de la Academia (paginas estaticas en public/academia/ebook/<slug>), con la
@@ -165,9 +171,9 @@ const DEFINITIONS = [
 
 // Datos clinicos por patologia para el schema MedicalCondition
 const PATH_SCHEMA = {
-    'apnea-del-sueno': { alt: ['SAOS', 'Síndrome de apnea obstructiva del sueño'], tx: ['CPAP', 'AutoCPAP'], spec: 'PulmonaryMedicine' },
-    'epoc': { alt: ['Enfermedad Pulmonar Obstructiva Crónica'], tx: ['Oxigenoterapia', 'BiPAP'], spec: 'PulmonaryMedicine' },
-    'fibrosis-pulmonar': { alt: ['Fibrosis pulmonar idiopática'], tx: ['Oxigenoterapia', 'Ventilación no invasiva'], spec: 'PulmonaryMedicine' },
+    'apnea-del-sueno': { alt: ['SAOS', 'Síndrome de apnea obstructiva del sueño'], tx: ['CPAP', 'AutoCPAP'], spec: 'Pulmonary' },
+    'epoc': { alt: ['Enfermedad Pulmonar Obstructiva Crónica'], tx: ['Oxigenoterapia', 'BiPAP'], spec: 'Pulmonary' },
+    'fibrosis-pulmonar': { alt: ['Fibrosis pulmonar idiopática'], tx: ['Oxigenoterapia', 'Ventilación no invasiva'], spec: 'Pulmonary' },
     'esclerosis-lateral-amiotrofica': { alt: ['ELA', 'Enfermedad de la motoneurona'], tx: ['BiPAP', 'Ventilación no invasiva', 'Cough Assist'], spec: 'Neurologic' },
     'atrofia-muscular-espinal': { alt: ['AME'], tx: ['BiPAP', 'Cough Assist'], spec: 'Neurologic' },
     'paralisis-cerebral': { alt: ['Parálisis cerebral infantil'], tx: ['BiPAP', 'Ventilación no invasiva'], spec: 'Neurologic' },
@@ -449,7 +455,7 @@ const REVISION_CLINICA = '2026-08-21';
 const REVISION_LANDINGS = '2026-08-25';
 
 function buildPathologySchema(p, base) {
-    const cfg = PATH_SCHEMA[p.slug] || { alt: [], tx: ['CPAP', 'BiPAP', 'Oxigenoterapia'], spec: 'PulmonaryMedicine' };
+    const cfg = PATH_SCHEMA[p.slug] || { alt: [], tx: ['CPAP', 'BiPAP', 'Oxigenoterapia'], spec: 'Pulmonary' };
     const url = `${base}/patologia/${p.slug}`;
     const graph = {
         '@context': 'https://schema.org',
@@ -1011,7 +1017,7 @@ function buildLocalBody(p) {
 <nav><a href="/">Inicio</a> › <span>${esc(p.h1)}</span></nav>
 <h1>${esc(p.h1)}</h1>
 ${p.heroImg ? `<p>${heroTag(p.heroImg, p.h1)}</p>\n` : ''}<p>${inlineLinks(esc(p.intro))}</p>
-${p.waPrecio ? `<p><a href="https://wa.me/5493512065320?text=${encodeURIComponent(p.waPrecio)}">${esc(p.waPrecioLabel || 'Ver precio por WhatsApp')}</a></p>\n` : ''}<p>Aparatología aprobada por ANMAT · ${p.national ? 'Envío a todo el país' : 'Entrega a domicilio en el día en Córdoba'}${p.garantia ? ' · ' + esc(p.garantia) : ''} · +500 pacientes · <a href="/sobre-nosotros">Dirige: Lic. Sergio Giorda, kinesiólogo (MP 2123)</a>.</p>
+${p.waPrecio ? `<p><a href="https://wa.me/5493512065320?text=${encodeURIComponent(p.waPrecio)}">${esc(p.waPrecioLabel || 'Ver precio por WhatsApp')}</a></p>\n` : ''}${p.guia ? `<p>INSER SALUD, Córdoba · <a href="/sobre-nosotros">Dirige: Lic. Sergio Giorda, kinesiólogo (MP 2123)</a>.</p>` : `<p>Aparatología aprobada por ANMAT · ${p.national ? 'Envío a todo el país' : 'Entrega a domicilio en el día en Córdoba'}${p.garantia ? ' · ' + esc(p.garantia) : ''} · +500 pacientes · <a href="/sobre-nosotros">Dirige: Lic. Sergio Giorda, kinesiólogo (MP 2123)</a>.</p>`}
 ${secs}
 ${prods}
 <h2>Preguntas frecuentes</h2>
@@ -1041,9 +1047,13 @@ function buildLocalSchema(p, base) {
                 publisher: { '@id': 'https://insersalud.com/#organization' },
                 // E-E-A-T: son las paginas que reciben la busqueda de COMPRA y no declaraban
                 // autor, a diferencia de las patologias. El Person (MP 2123) vive en index.html.
-                author: { '@id': 'https://insersalud.com/#sergiogiorda' },
-                reviewedBy: { '@id': 'https://insersalud.com/#sergiogiorda' },
-                lastReviewed: p.reviewed || REVISION_LANDINGS,
+                // Las guias (p.guia) no declaran autor ni revision hasta que el titular las revise y se
+                // cargue `reviewed` en localPages.js: no se le atribuye un texto que todavia no leyo.
+                ...((p.guia && !p.reviewed) ? {} : {
+                    author: { '@id': 'https://insersalud.com/#sergiogiorda' },
+                    reviewedBy: { '@id': 'https://insersalud.com/#sergiogiorda' },
+                    lastReviewed: p.reviewed || REVISION_LANDINGS,
+                }),
             },
             {
                 '@type': 'BreadcrumbList',
@@ -1065,7 +1075,8 @@ function buildLocalSchema(p, base) {
     };
     // Product/Offer SOLO de los equipos que esta landing muestra en pantalla, con
     // el precio EXACTO que se ve en el texto. Las landings no declaraban ninguno.
-    const lista = buildProductItemList(productosLanding(p), url, `Equipos en ${p.h1}`);
+    const soloVenta = (p.products || []).length > 0 && (p.products || []).every((x) => /en venta/i.test(x.price || '') || !/\d/.test(x.price || ''));
+    const lista = buildProductItemList(productosLanding(p), url, soloVenta ? `Equipos también en venta (${p.h1})` : `Equipos en ${p.h1}`);
     if (lista) graph['@graph'].push(lista);
     return `<script type="application/ld+json">\n${JSON.stringify(graph, null, 2)}\n</script>\n`;
 }
@@ -1138,6 +1149,20 @@ try {
         console.error(`[prerender] ERROR: se esperaban ${fichasEsperadas ?? 'todas las'} fichas de producto y se generaron ${fichas.length}. Build cancelado: revisar el aviso de arriba (precio, foto o fila del catalogo).`);
         process.exit(1);
     }
+    // Toda landing tiene que estar en el matcher de middleware.js: si falta, en produccion se sirve
+    // la variante dormida (canonical a inser.ar) en vez de la de insersalud.com.
+    try {
+        const mw = readFileSync(resolve(__dirname, '..', 'middleware.js'), 'utf8');
+        // Solo cuentan las lineas activas del matcher (una comentada no sirve).
+        const activos = new Set([...mw.matchAll(/^\s*'(\/[^']*)',/gm)].map((m) => m[1]));
+        const sinMatcher = localPages.filter((p) => !activos.has(`/${p.slug}`)).map((p) => p.slug);
+        if (sinMatcher.length) {
+            console.error(`[prerender] ERROR: faltan en el matcher de middleware.js: ${sinMatcher.join(', ')}. Build cancelado.`);
+            process.exit(1);
+        }
+    } catch (e) {
+        console.warn('[prerender] no pude controlar middleware.js:', e?.message);
+    }
     // Una landing no puede enlazar a una ficha que no se genero (daria 404).
     const rutasFicha = new Set(fichas.map((f) => f.ruta));
     for (const p of localPages) {
@@ -1208,7 +1233,7 @@ try {
         // insersalud.com
         write(resolve(DIST, 'insersalud', p.slug), buildLocalPage(p, SALUD, p.metaTitleSalud || p.metaTitle));
         count++;
-        addMd(`${p.slug}.md`, { title: p.metaTitleSalud || p.metaTitle, description: p.description, url: `${SALUD}/${p.slug}`, reviewed: p.reviewed || REVISION_LANDINGS }, buildLocalBody(p));
+        addMd(`${p.slug}.md`, { title: p.metaTitleSalud || p.metaTitle, description: p.description, url: `${SALUD}/${p.slug}`, reviewed: p.reviewed || (p.guia ? '' : REVISION_LANDINGS), ...((p.guia && !p.reviewed) ? { author: null } : {}) }, buildLocalBody(p));
     }
 
     // SITEMAPS generados desde la MISMA fuente que las paginas (localPages.js y
@@ -1216,11 +1241,64 @@ try {
     // desincronizaron: la misma URL declaraba dos lastmod distintos y ninguna
     // pagina nueva entraba si te olvidabas de tocar los dos archivos.
     //
-    // No se emite <lastmod> a proposito: Google ignora un lastmod en el que no
-    // confia, y uno que se contradice a si mismo es peor que no ponerlo. Como el
-    // build no puede saber cuando cambio de verdad cada pagina (en un clon limpio
-    // todas las fechas son la del checkout), omitirlo es la opcion honesta.
-    // <changefreq> tampoco va: Google declaro publicamente que lo ignora.
+    // <lastmod> REAL por pagina (dic 2026). Antes no se emitia porque el build no podia saber
+    // cuando cambio cada pagina (en un clon limpio todas las fechas son la del checkout) y un
+    // lastmod que cambia en cada deploy es peor que no ponerlo. Ahora la fecha sale de
+    // src/data/lastmod.json: guarda, por URL, una huella del contenido visible y el dia en que
+    // esa huella cambio por ultima vez. La huella ignora lo que cambia sin que cambie la pagina
+    // (nombres de assets con hash, pesos convertidos al dolar del dia).
+    //  - Build local (asi se trabaja siempre antes de un push): si la huella cambio, la fecha
+    //    pasa a hoy y el archivo se reescribe; hay que commitearlo junto con el cambio.
+    //  - Build de Vercel: no escribe nada y no inventa fechas. Si la huella de una pagina no
+    //    coincide con la guardada (alguien subio contenido sin correr el build local) o falta el
+    //    archivo, esa URL sale SIN <lastmod> hasta el proximo build local: mejor sin fecha que
+    //    con una que cambia en cada deploy.
+    // La huella mira el texto visible y a donde apuntan los enlaces; un cambio que solo toca
+    // el JSON-LD o una foto no mueve la fecha. Las fechas iniciales (dic 2026) son las del
+    // ultimo commit del archivo fuente de cada pagina.
+    // El aviso a IndexNow lo hace api/indexnow.js (cron diario) leyendo este mismo lastmod del
+    // sitemap ya publicado.
+    // <changefreq> no va: Google declaro publicamente que lo ignora.
+    const LASTMOD_FILE = resolve(__dirname, '..', 'src', 'data', 'lastmod.json');
+    const HOY = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Argentina/Cordoba' });
+    const htmlPublicado = (loc) => {
+        const ruta = loc.slice(SALUD.length).replace(/\/$/, '');
+        for (const f of [resolve(DIST, 'insersalud', '.' + ruta, 'index.html'), resolve(DIST, '.' + ruta, 'index.html'), resolve(DIST, '.' + ruta + '.html')]) {
+            if (ruta === '' && !f.includes('insersalud')) continue; // el home de insersalud.com es dist/insersalud/index.html
+            try { if (existsSync(f)) return readFileSync(f, 'utf8'); } catch { /* sigue */ }
+        }
+        return null;
+    };
+    const huellaDe = (html) => {
+        const title = (html.match(/<title>([^<]*)<\/title>/i) || [])[1] || '';
+        const desc = (html.match(/<meta name="description" content="([^"]*)"/i) || [])[1] || '';
+        const cuerpo = html.replace(/<head[\s\S]*?<\/head>/i, ' ').replace(/<script[\s\S]*?<\/script>/gi, ' ')
+            .replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<a\s[^>]*?href="([^"]*)"[^>]*>/gi, ' [$1] ').replace(/<[^>]+>/g, ' ');
+        const texto = `${title} ${desc} ${cuerpo}`.replace(/\(?≈\s*\$\s?[\d.]+\)?/g, '')
+            .replace(/BNA del día \(\$[\d.,]+\)/g, 'BNA del día').replace(/\s+/g, ' ').trim();
+        return createHash('sha256').update(texto).digest('hex').slice(0, 16);
+    };
+    let lastmodPrevio = {};
+    try { lastmodPrevio = JSON.parse(readFileSync(LASTMOD_FILE, 'utf8')); } catch { /* primera vez */ }
+    const lastmodNuevo = {};
+    const sinFecha = [];
+    const fechaDe = (loc) => {
+        const clave = loc.slice(SALUD.length) || '/';
+        if (lastmodNuevo[clave]) return lastmodNuevo[clave].d;
+        const html = htmlPublicado(loc);
+        if (!html) return null;
+        const h = huellaDe(html);
+        const previo = lastmodPrevio[clave];
+        if (previo && previo.h === h) {
+            lastmodNuevo[clave] = { h, d: previo.d };
+        } else if (process.env.VERCEL) {
+            sinFecha.push(clave);
+            return null;
+        } else {
+            lastmodNuevo[clave] = { h, d: HOY };
+        }
+        return lastmodNuevo[clave].d;
+    };
     const buildSitemap = () => {
         // Cada <url> declara ademas SUS imagenes con la extension de Google.
         // Sin esto Google Images no puede asociar las fotos de producto con la
@@ -1237,7 +1315,8 @@ try {
         ).join('\n');
         const u = (loc, priority, lista) => {
             const bloque = (lista && lista.length) ? '\n' + imgs(lista) : '';
-            return `  <url>\n    <loc>${loc}</loc>\n    <priority>${priority}</priority>${bloque}\n  </url>`;
+            const fecha = fechaDe(loc);
+            return `  <url>\n    <loc>${loc}</loc>\n${fecha ? `    <lastmod>${fecha}</lastmod>\n` : ''}    <priority>${priority}</priority>${bloque}\n  </url>`;
         };
         const items = [
             u(`${SALUD}/`, '1.0'),
@@ -1297,6 +1376,13 @@ try {
     };
     const sitemapXml = buildSitemap();
     const nUrls = (sitemapXml.match(/<loc>/g) || []).length;
+    if (sinFecha.length) console.warn(`[prerender] lastmod: ${sinFecha.length} URLs sin fecha porque su contenido no coincide con src/data/lastmod.json (falta correr el build local y commitearlo): ${sinFecha.slice(0, 8).join(', ')}${sinFecha.length > 8 ? '…' : ''}`);
+    // El archivo de huellas solo se reescribe en un build local (ver el comentario de arriba).
+    if (!process.env.VERCEL) {
+        const ordenado = Object.fromEntries(Object.keys(lastmodNuevo).sort().map((k) => [k, lastmodNuevo[k]]));
+        const txt = JSON.stringify(ordenado, null, 1) + '\n';
+        try { if (!existsSync(LASTMOD_FILE) || readFileSync(LASTMOD_FILE, 'utf8') !== txt) writeFileSync(LASTMOD_FILE, txt, 'utf8'); } catch { /* no romper el build */ }
+    }
     // Los dos nombres llevan el MISMO contenido: ambos estan enviados a Search
     // Console y borrar uno romperia esa propiedad. Ahora no pueden divergir.
     // Se escriben en dist/ (lo que se sirve) y en public/ (la copia del repo),
@@ -1421,7 +1507,7 @@ try {
 >
 > Venta de equipos de terapia respiratoria con envío a todo el país y precio publicado. Alquiler con entrega e instalación a domicilio en Córdoba Capital. Contacto: WhatsApp ${WA}.
 
-Páginas incluidas: ${mdPages.length} (home, ${localPages.length} páginas de compra y alquiler, ${pathologies.length} patologías, ${nAcademia} páginas de la Academia con sus ${nCursos} cursos gratuitos, ${fichas.length} fichas de producto y ${nInstitucionales} páginas institucionales: quiénes somos, contacto, políticas y tarjeta digital).`;
+Páginas incluidas: ${mdPages.length} (home, ${localPages.filter((p) => !p.guia).length} páginas de compra y alquiler, ${localPages.filter((p) => p.guia).length} guías para pacientes, ${pathologies.length} patologías, ${nAcademia} páginas de la Academia con sus ${nCursos} cursos gratuitos, ${fichas.length} fichas de producto y ${nInstitucionales} páginas institucionales: quiénes somos, contacto, políticas y tarjeta digital).`;
     const llmsFull = [llmsFullHeader, ...mdPages].join('\n\n---\n\n') + '\n';
     for (const dir of [DIST, resolve(__dirname, '..', 'public')]) {
         try { writeFileSync(resolve(dir, 'llms-full.txt'), llmsFull, 'utf8'); } catch { /* no romper el build */ }
@@ -1430,6 +1516,7 @@ Páginas incluidas: ${mdPages.length} (home, ${localPages.length} páginas de co
     console.log(`[prerender] ${count} páginas con CONTENIDO en el body (inser.ar + insersalud.com)`);
     console.log(`[prerender] markdown: ${mdPages.length} paginas .md (${mdEstaticas.length} estaticas: Academia, politicas, tarjeta) + llms-full.txt (${llmsFull.length} bytes)`);
     console.log(`[prerender] sitemaps regenerados: ${nUrls} URLs`);
+
 } catch (err) {
     console.warn('[prerender] error no fatal, se omite:', err?.message);
 }

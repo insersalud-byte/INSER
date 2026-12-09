@@ -40,13 +40,16 @@ const CATEGORIAS = {
     pediatricas: { label: 'Máscaras pediátricas para CPAP y BiPAP', href: '/mascaras-pediatricas', ver: 'Ver las máscaras pediátricas para CPAP y BiPAP', otros: 'Otras máscaras pediátricas' },
     estacionarios: { label: 'Concentradores de oxígeno', href: '/comprar-concentrador-oxigeno-argentina', ver: 'Ver todos los concentradores de oxígeno', otros: 'Otros concentradores de oxígeno' },
     portatiles: { label: 'Concentradores de oxígeno portátiles', href: '/comprar-concentrador-oxigeno-portatil-argentina', ver: 'Ver los concentradores de oxígeno portátiles', otros: 'Otros equipos de oxígeno portátil' },
+    cpap: { label: 'CPAP y AutoCPAP', href: '/comprar-cpap-argentina', ver: 'Ver los CPAP y AutoCPAP con precio', otros: 'Otros CPAP y AutoCPAP' },
+    bipap: { label: 'BiPAP', href: '/comprar-bipap-argentina', ver: 'Ver BiPAP y equipos de ventilación', otros: 'Otros equipos de ventilación' },
 };
 
-// familia: nasal | nasobucal | pillow | uti | pediatrica | tubuladura | estacionario | portatil | mochila
+// familia: nasal | nasobucal | pillow | uti | pediatrica | tubuladura | estacionario | portatil | mochila | cpap | autocpap | bipap
 // titulo: va en <title> (marca y modelo adelante, para no competir con la pagina de categoria).
 // resumen (opcional): primera frase de la meta description cuando la del feed es muy larga.
 // h1 (opcional): encabezado de la pagina cuando conviene que arranque por marca y modelo.
 // multitalle (opcional): talles de almohadilla que trae la caja (dato confirmado por el dueño).
+// hermano (opcional): [id, frase, texto del enlace] del mismo equipo en el otro modo de presion; se enlaza desde la guia.
 export const FICHAS = [
     // ---- Mascaras nasales ----
     { id: 'mascara-nasal-philips-dreamwear', familia: 'nasal', cat: 'mascaras', nombre: 'Máscara nasal Philips DreamWear de mínimo contacto', titulo: 'Philips DreamWear nasal: máscara para CPAP y BiPAP' },
@@ -76,7 +79,17 @@ export const FICHAS = [
     { id: 'concentrador-de-oxigeno-yuwell-7f-5b', familia: 'estacionario', cat: 'estacionarios', nota: true, nombre: 'Concentrador de oxígeno Yuwell 7F-5B de 5 L/min', h1: 'Yuwell 7F-5B: concentrador de oxígeno estacionario de 5 L/min', titulo: 'Yuwell 7F-5B: estacionario 5 L/min con humidificador' },
     { id: 'gce-zen-o', familia: 'portatil', cat: 'portatiles', nota: true, resumen: 'Concentrador de oxígeno portátil GCE Zen-O con pulso y flujo continuo de 0,5 a 2 L/min, 2 baterías y carro. Apto para vuelos.', nombre: 'Concentrador de oxígeno portátil GCE Zen-O', h1: 'GCE Zen-O: concentrador de oxígeno portátil con 2 baterías y carro', titulo: 'GCE Zen-O: concentrador de oxígeno portátil' },
     { id: 'philips-simplygo', familia: 'portatil', cat: 'portatiles', nota: true, nombre: 'Concentrador de oxígeno portátil Philips SimplyGo', h1: 'Philips SimplyGo: concentrador de oxígeno portátil', titulo: 'Philips SimplyGo: concentrador de oxígeno portátil' },
+    // ---- CPAP y AutoCPAP (dic 2026: cada modelo con URL propia; antes varios solo figuraban en el home) ----
+    { id: 'cpap-bmc-g2s', familia: 'cpap', cat: 'cpap', hermano: ['autocpap-bmc-g2s', 'Este equipo también viene en versión de presión automática', 'AutoCPAP BMC G2S'], nombre: 'CPAP BMC G2S con humidificador', h1: 'BMC G2S: CPAP con humidificador calefactado', titulo: 'BMC G2S: CPAP con humidificador, precio y envío', resumen: 'CPAP fijo BMC G2S con humidificador calefactado, presión de 4 a 20 cm H2O y tarjeta SD.' },
+    { id: 'autocpap-bmc-g2s', familia: 'autocpap', cat: 'cpap', hermano: ['cpap-bmc-g2s', 'Este equipo también viene en versión de presión fija', 'CPAP BMC G2S'], nombre: 'AutoCPAP BMC G2S con humidificador', h1: 'BMC G2S AutoCPAP con humidificador y bolso de transporte', titulo: 'BMC G2S AutoCPAP con humidificador: precio y envío', resumen: 'AutoCPAP BMC G2S con humidificador calefactado, presión automática de 4 a 20 cm H2O y bolso.' },
+    { id: 'cpap-resmed-airsense-10', familia: 'cpap', cat: 'cpap', hermano: ['autocpap-resmed-airsense-10', 'Este equipo también viene en versión de presión automática', 'ResMed AirSense 10 AutoSet'], nombre: 'CPAP ResMed AirSense 10 con humidificador', h1: 'ResMed AirSense 10: CPAP con humidificador HumidAir', titulo: 'ResMed AirSense 10: CPAP con humidificador, precio', resumen: 'CPAP ResMed AirSense 10 con humidificador HumidAir, alivio espiratorio EPR y AutoRamp.' },
+    { id: 'autocpap-resmed-airsense-10', familia: 'autocpap', cat: 'cpap', hermano: ['cpap-resmed-airsense-10', 'Este equipo también viene en versión de presión fija', 'CPAP ResMed AirSense 10'], nombre: 'AutoCPAP ResMed AirSense 10 AutoSet', h1: 'ResMed AirSense 10 AutoSet: AutoCPAP con humidificador', titulo: 'ResMed AirSense 10 AutoSet: AutoCPAP, precio', resumen: 'AutoCPAP ResMed AirSense 10 AutoSet con humidificador HumidAir y conectividad.' },
+    { id: 'cpap-yuwell-yh-360', familia: 'cpap', cat: 'cpap', nombre: 'CPAP Yuwell YH-360 con humidificador', h1: 'Yuwell YH-360: CPAP fijo con humidificador', titulo: 'Yuwell YH-360: CPAP con humidificador, precio', resumen: 'CPAP fijo Yuwell YH-360 con humidificador calefactado y presión de 4 a 20 cm H2O.' },
+    // ---- BiPAP ----
+    { id: 'bipap-bmc-g3', familia: 'bipap', cat: 'bipap', nombre: 'BiPAP BMC G3 S/T con humidificador', h1: 'BMC G3: BiPAP S/T con frecuencia respiratoria de respaldo', titulo: 'BMC G3: BiPAP S/T con humidificador, precio', resumen: 'BiPAP BMC G3 S/T con frecuencia respiratoria de respaldo y humidificador calefactado.' },
     // PENDIENTES (no publicar hasta que lo confirme el dueño):
+    // - autocpap-philips-dreamstation y cpap-philips-dreamstation: confirmar stock y version del equipo.
+    // - autocpap-bmc-g2s-mini: confirmar el precio (U$S 1.400; el slug viejo era de un combo con almohadillas).
     // - concentrador-yuwell-estacionario-5l: la foto dice "8F-5A" y el catalogo no trae el modelo;
     //   sin ese dato no se distingue del Yuwell 7F-5B.
     // - mochila-de-oxigeno: falta saber si se envia al resto del pais (la recarga es en Cordoba).
@@ -93,7 +106,7 @@ const SIN_INTERES = /cuotas\s+sin\s+inter[eé]s/i;
 // Fotos que no se muestran en la ficha aunque vuelvan a cargarse en FEED (fondo cuadriculado de falso transparente).
 const FOTOS_FUERA = ['c1223981-5f7b-44d4-8c72-ba979f43f504'];
 // Frases del catalogo que no van en una ficha (afirmaciones de mercado).
-const FRASE_FUERA = /dif[ií]cil de conseguir|pocas opciones|gama alta|ideal para|m[aá]s econ[oó]mic|mejor/i;
+const FRASE_FUERA = /dif[ií]cil de conseguir|pocas opciones|gama alta|ideal para|m[aá]s econ[oó]mic|mejor|disponible en alquiler/i;
 
 const MASCARAS = new Set(['nasal', 'nasobucal', 'pillow', 'uti', 'pediatrica']);
 const esInsumo = (fam) => MASCARAS.has(fam) || fam === 'tubuladura';
@@ -112,7 +125,7 @@ function cortoDe(nombre) {
 function sobreElModelo(review, desc) {
     const palabras = (s) => new Set(String(s).toLowerCase().match(/[a-záéíóúñü0-9]{4,}/g) || []);
     const yaDicho = palabras(desc);
-    return String(review).replace(/SIN FUGA/g, 'sin fuga').split(/(?<=\.)\s+/).filter((x) => {
+    return String(review).replace(/SIN FUGA/g, 'sin fuga').replace(/es notablemente silencioso \(([^)]+)\)/g, 'declara un nivel sonoro de $1').split(/(?<=\.)\s+/).filter((x) => {
         if (!x || FRASE_FUERA.test(x) || /^Esta oferta/i.test(x)) return false;
         const w = [...palabras(x)];
         return w.length > 0 && w.filter((k) => yaDicho.has(k)).length / w.length < 0.6;
@@ -198,6 +211,29 @@ ${verCat}`;
 <p>Está homologado para vuelos (FAA). Las aerolíneas suelen pedir aviso previo y batería para más tiempo que la duración del vuelo: consultá los requisitos de la tuya antes de viajar.</p>
 <p>En Córdoba también alquilamos concentradores portátiles: mirá <a href="/concentrador-oxigeno-portatil-cordoba">concentrador de oxígeno portátil en Córdoba</a>.</p>
 ${verCat}`;
+        case 'cpap':
+        case 'autocpap': {
+            const tipo = f.familia === 'cpap'
+                ? 'Es un CPAP fijo: entrega toda la noche la misma presión, la que indicó tu médico a partir de tu estudio de sueño. Si tu indicación dice AutoCPAP o APAP, corresponde un equipo de presión automática.'
+                : 'Es un AutoCPAP (también llamado APAP): trabaja dentro de un rango de presión, mide tu respiración y sube o baja la presión según lo que vas necesitando durante la noche. Si tu indicación dice CPAP de presión fija, corresponde un CPAP fijo.';
+            return `<h2>¿Es el equipo que te indicaron?</h2>
+<p>${tipo} Cuál corresponde lo define tu médico; en <a href="/diferencia-cpap-autocpap-bipap">CPAP, AutoCPAP y BiPAP: diferencias</a> explicamos qué hace cada uno, y en <a href="${cat.href}">CPAP y AutoCPAP</a> están los precios y las condiciones de envío.</p>${f.hermano ? `\n<p>${f.hermano[1]}: <a href="${rutaFicha(f.hermano[0])}">${f.hermano[2]}</a>.</p>` : ''}
+<p>Si todavía no tenés el diagnóstico, el primer paso es el estudio del sueño. En Córdoba hacemos la <a href="/estudio-del-sueno-cordoba">poligrafía respiratoria a domicilio</a>.</p>
+<h2>La máscara se compra aparte</h2>
+<p>El equipo no trae máscara: se elige según cómo respirás al dormir y el talle de tu cara. Sumala al presupuesto y mirá las <a href="/mascaras-cpap">máscaras para CPAP y BiPAP</a>; por WhatsApp te ayudamos a elegir el tipo y el talle antes de comprar.</p>
+<h2>Cómo lo recibís</h2>
+<p>El equipo llega configurado según tu indicación médica, listo para usar con tu máscara. En Córdoba la instalación la hace personal profesional en tu domicilio; al resto del país lo enviamos ya configurado y te guiamos la puesta en marcha por WhatsApp.</p>
+<p>Si estás en Córdoba y querés probar antes de comprar, mirá el <a href="/alquiler-cpap-cordoba">alquiler de CPAP en Córdoba</a>: si después comprás tu CPAP o AutoCPAP, el primer mes de alquiler se descuenta del precio de venta.</p>`;
+        }
+        case 'bipap':
+            return `<h2>¿Es el equipo que te indicaron?</h2>
+<p>Un BiPAP entrega dos presiones: una más alta al inhalar (IPAP) y otra más baja al exhalar (EPAP). Este modelo es S/T: suma una frecuencia respiratoria de respaldo. El equipo, el modo y las presiones los define tu médico; mandanos la indicación por WhatsApp y te confirmamos que el equipo cubre lo indicado antes de que compres.</p>
+<p>En <a href="/diferencia-cpap-autocpap-bipap">CPAP, AutoCPAP y BiPAP: diferencias</a> explicamos cuándo se indica un BiPAP y cuándo un CPAP; en <a href="${cat.href}">BiPAP en Argentina</a> están el precio y las condiciones de envío.</p>
+<h2>La máscara se compra aparte</h2>
+<p>El equipo no trae máscara: se elige según la indicación y el talle de la cara. Mirá las <a href="/mascaras-cpap">máscaras para CPAP y BiPAP</a> o escribinos y te ayudamos a elegir.</p>
+<h2>Cómo lo recibís</h2>
+<p>El equipo llega configurado según tu indicación médica. En Córdoba la instalación la hace personal profesional en tu domicilio; al resto del país lo enviamos ya configurado y te guiamos la puesta en marcha por WhatsApp.</p>
+<p>En Córdoba también alquilamos BiPAP con entrega e instalación a domicilio: mirá <a href="/bipap-cordoba">BiPAP en Córdoba</a>.</p>`;
         case 'mochila':
             return `<h2>Para qué sirve</h2>
 <p>Es un tubo portátil de oxígeno medicinal con regulador y bolso de transporte. No necesita electricidad ni batería y rinde entre 1 y 3 horas según el flujo indicado: sirve para salidas cortas o un turno médico.</p>
@@ -233,6 +269,14 @@ function preguntas(f, d) {
     } else if (f.familia === 'portatil') {
         qs.push({ q: '¿Se puede usar en un avión?', a: 'Sí, está homologado para vuelos (FAA). Las aerolíneas suelen pedir aviso previo y batería suficiente: consultá los requisitos de la tuya antes de viajar.' });
         qs.push({ q: '¿Se puede usar mientras duermo?', a: 'Solo en flujo continuo y si tu médico lo autorizó. El modo pulso depende de detectar cada inspiración, y durante el sueño la respiración se vuelve más suave.' });
+    } else if (f.familia === 'cpap' || f.familia === 'autocpap') {
+        qs.push({ q: '¿Incluye la máscara?', a: 'No. La máscara se compra aparte: se elige según cómo respirás al dormir y el talle de tu cara. Te ayudamos a elegirla por WhatsApp antes de comprar.' });
+        qs.push({ q: '¿Necesito indicación médica?', a: 'Sí. El tipo de equipo y la presión los define tu médico a partir de tu estudio de sueño. Mandanos la indicación por WhatsApp y el equipo te llega configurado con esos valores.' });
+        qs.push({ q: '¿Se puede alquilar en lugar de comprar?', a: 'En Córdoba Capital y alrededores alquilamos CPAP y AutoCPAP; el modelo disponible y el valor se confirman por WhatsApp. Si después comprás tu CPAP o AutoCPAP, el primer mes de alquiler se descuenta del precio de venta. Al resto del país vendemos con envío.' });
+    } else if (f.familia === 'bipap') {
+        qs.push({ q: '¿Incluye la máscara?', a: 'No. La máscara se compra aparte y se elige según la indicación y el talle de la cara. Te ayudamos a elegirla por WhatsApp antes de comprar.' });
+        qs.push({ q: '¿Necesito indicación médica?', a: 'Sí. El BiPAP, el modo y las presiones los define tu médico. Mandanos la indicación por WhatsApp y te confirmamos que el equipo cubre lo indicado antes de que compres.' });
+        qs.push({ q: '¿Se puede alquilar en lugar de comprar?', a: 'En Córdoba Capital y alrededores alquilamos BiPAP con entrega e instalación a domicilio; el modelo disponible y el valor se confirman por WhatsApp. Al resto del país vendemos con envío.' });
     } else if (f.familia === 'mochila') {
         qs.push({ q: '¿Cuánto dura la carga?', a: 'Entre 1 y 3 horas según el flujo indicado.' });
         qs.push({ q: '¿Dónde se recarga?', a: 'En INSER SALUD, en Córdoba.' });
@@ -274,7 +318,7 @@ function compraYGarantia(f, d) {
     } else {
         li.push('<strong>Devoluciones:</strong> si comprás a distancia tenés 10 días corridos para arrepentirte de la compra. <a href="/politica-de-devoluciones">Política de devoluciones</a>.');
     }
-    li.push('<strong>Factura y reintegro:</strong> trabajamos de forma particular y te entregamos presupuesto formal y factura para que gestiones el reintegro ante tu obra social o prepaga.');
+    li.push('<strong>Factura y reintegro:</strong> trabajamos de forma particular y te entregamos presupuesto formal y factura para que gestiones el reintegro ante tu obra social o prepaga. <a href="/reintegro-obra-social-cpap-oxigeno">Cómo pedir el reintegro</a>.');
     return `<h2>Envío, pago y garantía</h2>\n<ul class="lista">\n${li.map((x) => `<li>${x}</li>`).join('\n')}\n</ul>`;
 }
 
@@ -403,7 +447,7 @@ export function construirFichas({ FEED, catalogo, SALUD, esc, attr, imageSize, w
             f: { ...f, corto: cortoDe(f.nombre) },
             p, precio, imagenes,
             specs: (cat.specs || []).filter(([k]) => !SPECS_FUERA.test(String(k).trim()))
-                .map(([k, v]) => [k, String(v).replace(/\s*\(premium\)/i, '')]),
+                .map(([k, v]) => [k, String(v).replace(/\s*\((premium|ultra silencioso)\)/i, '')]),
             specsTodas: cat.specs || [],
             sobre: sobreElModelo(filas.map((c) => c.review || '').find(Boolean) || '', p.desc),
             nota,
@@ -446,6 +490,10 @@ export function construirFichas({ FEED, catalogo, SALUD, esc, attr, imageSize, w
         else if (MASCARAS.has(f.familia) && f.familia !== 'uti') puntos.push('Te ayudamos a elegir el talle antes de comprar');
         if (f.familia === 'estacionario') puntos.push('En Córdoba también alquilamos concentradores, con entrega e instalación');
         if (f.familia === 'portatil') puntos.push('En Córdoba también alquilamos concentradores portátiles');
+        if (['cpap', 'autocpap', 'bipap'].includes(f.familia)) {
+            puntos.push('Llega configurado según tu indicación médica');
+            puntos.push('La máscara se compra aparte: te ayudamos a elegirla');
+        }
         puntos.push('Factura para gestionar el reintegro ante tu obra social o prepaga');
 
         const galeria = `<div class="fotos">

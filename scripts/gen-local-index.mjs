@@ -19,7 +19,8 @@ const SRC = resolve(__dirname, '..', 'src', 'features', 'seo', 'localPages.js');
 const OUT = resolve(__dirname, '..', 'src', 'features', 'seo', 'localPagesIndex.js');
 
 const { localPages } = await import(pathToFileURL(SRC).href);
-const index = localPages.map(({ slug, h1 }) => ({ slug, h1 }));
+// `guia` solo viaja cuando es true: el pie del home separa las guias de las paginas de compra y alquiler.
+const index = localPages.map(({ slug, h1, guia }) => (guia ? { slug, h1, guia: true } : { slug, h1 }));
 
 const body = `// ARCHIVO GENERADO por scripts/gen-local-index.mjs a partir de localPages.js — no editar a mano.
 // Indice liviano (slug + h1) para rutas y footer: evita cargar el contenido completo de las

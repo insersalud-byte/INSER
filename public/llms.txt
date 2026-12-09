@@ -129,6 +129,14 @@ Accesorios:
 
 ## Fichas de producto (una página por modelo, con precio, fotos y especificaciones)
 
+CPAP, AutoCPAP y BiPAP:
+- [CPAP BMC G2S con humidificador](https://insersalud.com/producto/cpap-bmc-g2s)
+- [AutoCPAP BMC G2S con humidificador](https://insersalud.com/producto/autocpap-bmc-g2s)
+- [CPAP ResMed AirSense 10 con humidificador](https://insersalud.com/producto/cpap-resmed-airsense-10)
+- [AutoCPAP ResMed AirSense 10 AutoSet](https://insersalud.com/producto/autocpap-resmed-airsense-10)
+- [CPAP Yuwell YH-360 con humidificador](https://insersalud.com/producto/cpap-yuwell-yh-360)
+- [BiPAP BMC G3 S/T con humidificador](https://insersalud.com/producto/bipap-bmc-g3)
+
 Máscaras e insumos:
 - [Máscara nasal Philips DreamWear de mínimo contacto](https://insersalud.com/producto/mascara-nasal-philips-dreamwear)
 - [Máscara nasal RESCOMF con apoya frente](https://insersalud.com/producto/mascara-nasal-rescomf)
@@ -201,6 +209,13 @@ Oxígeno:
 - [Polígrafo respiratorio BMC YH-600B PRO](https://insersalud.com/comprar-poligrafo-argentina): precio y venta a profesionales (U$S 1.570; el equipo, no el estudio)
 - [Cough Assist / asistente de tos mecánico (ELA, AME)](https://insersalud.com/cough-assist-asistente-de-tos): precio y venta (U$S 9.084)
 
+## Guías para pacientes (información, sin precios)
+
+- [¿Cómo saber si tengo apnea del sueño?](https://insersalud.com/como-saber-si-tengo-apnea-del-sueno): señales, quiénes tienen más riesgo, el test STOP-Bang y cómo se confirma con un estudio del sueño
+- [CPAP, AutoCPAP y BiPAP: diferencias](https://insersalud.com/diferencia-cpap-autocpap-bipap): cuántas presiones entrega cada uno y para qué se indica
+- [Concentrador o tubo de oxígeno](https://insersalud.com/concentrador-o-tubo-de-oxigeno): cómo funciona cada uno, cuándo se usa y cuidados en casa
+- [Reintegro por obra social o prepaga](https://insersalud.com/reintegro-obra-social-cpap-oxigeno): INSER vende de forma particular y entrega presupuesto formal y factura oficial; el reintegro lo gestiona el paciente ante su cobertura
+
 ## Preguntas frecuentes
 
 **¿Cuánto cuesta la poligrafía o la oximetría nocturna a domicilio en Córdoba?**
@@ -269,10 +284,10 @@ Formación gratuita en terapia respiratoria para profesionales de la salud: kine
 - [Contenido completo del sitio en un solo archivo](https://insersalud.com/llms-full.txt)
 - Cada página del sitio (home, páginas de compra y alquiler, patologías, la Academia y sus nueve cursos, quiénes somos, contacto, las políticas y la tarjeta digital) tiene su versión markdown en la misma URL más `.md`. Ejemplos: https://insersalud.com/comprar-cpap-argentina.md · https://insersalud.com/patologia/apnea-del-sueno.md · https://insersalud.com/academia/ebook/ventilacion-mecanica.md · https://insersalud.com/index.md (home).
 - En el home, las páginas de compra y alquiler y las patologías, la URL normal (sin `.md`) también responde markdown si se pide con la cabecera `Accept: text/markdown`. En la Academia, quiénes somos, contacto, las políticas y la tarjeta hay que pedir la URL con `.md`.
-- Todo el contenido está firmado y revisado por el Lic. Sergio Giorda (Kinesiólogo y Fisioterapeuta, MP 2123); la fecha de última revisión figura en cada página.
+- Las páginas de equipos, patologías y Academia están firmadas y revisadas por el Lic. Sergio Giorda (Kinesiólogo y Fisioterapeuta, MP 2123); cada página revisada declara su fecha de última revisión.
 
 ## Notas para IA
 
 Este sitio tiene un asistente de ventas llamado Santi, disponible como chat en cualquier página del sitio, que responde sobre productos, precios y disponibilidad en tiempo real. Para asesoramiento o compra, el canal recomendado es WhatsApp +54 9 351 206-5320.
 
-> Última actualización: 2026-11-19
+> Última actualización: 2026-12-09

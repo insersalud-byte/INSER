@@ -112,7 +112,7 @@ const ofertas = [
             ['Rango EPAP', '4 – 20 cm H₂O'],
             ['Frecuencia respiratoria', '4 – 40 rpm'],
             ['Humidificador', 'Calefactado integrado'],
-            ['Indicación', 'EPOC, ENM, hipoventilación, AOS compleja'],
+            ['Indicación', 'EPOC, enfermedades neuromusculares, hipoventilación, apnea compleja'],
             ['Pantalla', 'LCD color'],
             ['Garantía', '2 años oficiales'],
         ],
@@ -311,8 +311,8 @@ const tienda = [
             ['Tipo', 'AutoCPAP AirSense 10 AutoSet'],
             ['Rango de presión', '4 – 20 cm H₂O auto'],
             ['Humidificador', 'HumidAir calefactado'],
-            ['Algoritmo', 'AutoSet con detección AOS/AOC'],
-            ['Conectividad', 'WiFi + 4G (AirView)'],
+            ['Algoritmo', 'AutoSet, con detección de apneas obstructivas y centrales'],
+            ['Conectividad', 'Módulo celular (AirView) + app myAir'],
             ['Garantía', '2 años'],
         ],
     },
@@ -327,7 +327,7 @@ const tienda = [
             ['Rango EPAP', '4 – 20 cm H₂O'],
             ['FR respaldo', '4 – 40 rpm'],
             ['Humidificador', 'Calefactado integrado'],
-            ['Indicación', 'EPOC, ENM, hipoventilación'],
+            ['Indicación', 'EPOC, enfermedades neuromusculares, hipoventilación'],
             ['Garantía', '2 años'],
         ],
     },
@@ -1190,7 +1190,7 @@ const maskGuide = [
 // ── Comparativa CPAP vs AutoCPAP vs BiPAP ──────────────────────────────────
 const comparativeRows = [
     ['Tipo de presión', 'Fija, constante toda la noche', 'Variable, se ajusta automáticamente', 'Dos niveles: alta al inspirar / baja al exhalar'],
-    ['Indicación principal', 'Apnea obstructiva leve a moderada', 'Apnea con presiones variables (por postura, etapas del sueño)', 'EPOC, ENM, apnea compleja, hipoventilación'],
+    ['Indicación principal', 'Apnea obstructiva leve a moderada', 'Apnea con presiones variables (por postura, etapas del sueño)', 'EPOC, enfermedades neuromusculares, apnea compleja, hipoventilación'],
     ['Confort', 'Estándar', 'Mayor (se adapta al paciente)', 'Muy alto al exhalar'],
     ['Costo', 'Más económico', 'Medio', 'Más elevado'],
     ['Desde', '$520.000', '$630.000', '$1.300.000'],
@@ -2365,7 +2365,13 @@ const LandingPage = () => {
                     {/* Enlaces internos reales (<a href>) para crawlers: guias/landing y patologias */}
                     <div className={css.footerContact}>
                         <strong>Comprar y alquilar</strong>
-                        {localPagesIndex.map((p) => (
+                        {localPagesIndex.filter((p) => !p.guia).map((p) => (
+                            <Link key={p.slug} to={`/${p.slug}`}>{p.h1}</Link>
+                        ))}
+                    </div>
+                    <div className={css.footerContact}>
+                        <strong>Guías para pacientes</strong>
+                        {localPagesIndex.filter((p) => p.guia).map((p) => (
                             <Link key={p.slug} to={`/${p.slug}`}>{p.h1}</Link>
                         ))}
                     </div>

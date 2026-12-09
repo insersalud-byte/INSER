@@ -117,8 +117,8 @@ export const localPages = [
             },
         ],
         products: [
-            { name: 'CPAP BMC G2S con humidificador', price: 'también en venta $520.000' },
-            { name: 'CPAP ResMed AirSense 10', price: 'también en venta $974.000' },
+            { name: 'CPAP BMC G2S con humidificador', price: 'también en venta $520.000', ficha: '/producto/cpap-bmc-g2s' },
+            { name: 'CPAP ResMed AirSense 10', price: 'también en venta $974.000', ficha: '/producto/cpap-resmed-airsense-10' },
             { name: 'AutoCPAP (presión automática)', price: 'consultar alquiler' },
         ],
         faq: [
@@ -184,7 +184,7 @@ export const localPages = [
             },
         ],
         products: [
-            { name: 'Concentrador de oxígeno BMC estacionario (control remoto + medidor de O₂)', price: 'también en venta $999.000' },
+            { name: 'Concentrador de oxígeno BMC estacionario (control remoto + medidor de O₂)', price: 'también en venta $999.000', ficha: '/producto/concentrador-de-oxigeno-bmc-estacionario' },
             { name: 'Concentrador portátil GCE Zen-O (2 baterías + carro)', price: 'consultar' },
         ],
         faq: [
@@ -198,6 +198,7 @@ export const localPages = [
             { q: '¿Qué pasa si el equipo falla durante el alquiler?', a: 'El soporte técnico está incluido durante todo el período de alquiler. Si el equipo presenta una falla, lo reemplazamos: escribinos por WhatsApp y coordinamos el cambio. Respondemos todos los días de 8 a 20 hs.' },
         ],
         related: [
+            { label: 'Concentrador o tubo de oxígeno: diferencias', href: '/concentrador-o-tubo-de-oxigeno' },
             { label: 'Oxígeno a domicilio en Córdoba', href: '/oxigeno-a-domicilio-cordoba' },
             { label: 'Todo el alquiler de equipos respiratorios en Córdoba', href: '/alquiler-equipos-respiratorios-cordoba' },
             { label: 'EPOC', href: '/patologia/epoc' },
@@ -251,10 +252,10 @@ export const localPages = [
             },
         ],
         products: [
-            { name: 'CPAP BMC G2S con humidificador', price: '$520.000' },
-            { name: 'AutoCPAP BMC G2S con humidificador', price: '$630.000' },
-            { name: 'CPAP ResMed AirSense 10 (equipo completo)', price: '$974.000' },
-            { name: 'BiPAP BMC G3 con frecuencia respiratoria', price: '$1.300.000' },
+            { name: 'CPAP BMC G2S con humidificador', price: '$520.000', ficha: '/producto/cpap-bmc-g2s' },
+            { name: 'AutoCPAP BMC G2S con humidificador', price: '$630.000', ficha: '/producto/autocpap-bmc-g2s' },
+            { name: 'CPAP ResMed AirSense 10 (equipo completo)', price: '$974.000', ficha: '/producto/cpap-resmed-airsense-10' },
+            { name: 'BiPAP BMC G3 con frecuencia respiratoria', price: '$1.300.000', ficha: '/producto/bipap-bmc-g3' },
         ],
         faq: [
             { q: '¿Cuánto cuesta un CPAP en Córdoba?', a: 'Desde $520.000 (CPAP BMC G2S con humidificador). El CPAP ResMed AirSense 10 está en oferta a $974.000. Confirmá el precio del día por WhatsApp.' },
@@ -348,6 +349,7 @@ export const localPages = [
             { q: '¿Puedo comprar un CPAP sin hacerme el estudio del sueño?', a: 'Hace falta la indicación médica: el equipo y la presión se determinan a partir de una poligrafía respiratoria o una polisomnografía indicada por tu médico. Con ese dato configuramos el equipo antes de entregarlo. Si todavía no te hiciste el estudio, escribinos por WhatsApp y te asesoramos.' },
         ],
         related: [
+            { label: '¿Cómo saber si tengo apnea del sueño?', href: '/como-saber-si-tengo-apnea-del-sueno' },
             { label: 'Apnea del sueño', href: '/patologia/apnea-del-sueno' },
             { label: 'Comprar CPAP en Córdoba', href: '/comprar-cpap-cordoba' },
             { label: 'Alquiler de CPAP en Córdoba', href: '/alquiler-cpap-cordoba' },
@@ -455,7 +457,7 @@ export const localPages = [
             },
         ],
         products: [
-            { name: 'BiPAP BMC G3 con frecuencia respiratoria y humidificador', price: '$1.300.000' },
+            { name: 'BiPAP BMC G3 con frecuencia respiratoria y humidificador', price: '$1.300.000', ficha: '/producto/bipap-bmc-g3' },
             { name: 'Ventilador STELLAR 150 ResMed con humidificador y batería', price: 'U$S 7.342' },
         ],
         faq: [
@@ -528,6 +530,7 @@ export const localPages = [
             { q: '¿Qué pasa si se corta la luz?', a: 'El concentrador necesita estar enchufado para funcionar. Para esos casos está la mochila de oxígeno, que es un tubo con regulador y bolso, no depende de electricidad ni de batería y rinde entre 1 y 3 horas según el flujo indicado. Si querés tener ese respaldo, decínoslo cuando cotizamos y lo incluimos en el presupuesto. Qué respaldo corresponde en tu caso conviene consultarlo con tu médico.' },
         ],
         related: [
+            { label: 'Concentrador o tubo de oxígeno: diferencias', href: '/concentrador-o-tubo-de-oxigeno' },
             { label: 'Todo el alquiler de equipos respiratorios en Córdoba', href: '/alquiler-equipos-respiratorios-cordoba' },
             { label: 'Alquiler de concentrador de oxígeno en Córdoba', href: '/alquiler-concentrador-oxigeno-cordoba' },
             { label: 'Concentrador de oxígeno portátil', href: '/concentrador-oxigeno-portatil-cordoba' },
@@ -630,6 +633,10 @@ export const localPages = [
                 content: 'Trabajamos de forma particular: no facturamos directo a la obra social ni a la prepaga. Lo que sí hacemos es darte lo que necesitás para gestionar el reintegro.\n1. Pedile a tu médico la indicación del equipo (tipo de equipo y presión) con tu estudio del sueño.\n2. Pedinos un presupuesto formal con esa indicación.\n3. Presentá el presupuesto en tu obra social o prepaga y consultá qué parte cubre y qué documentación te piden.\n4. Cuando comprás, te entregamos factura oficial para completar el trámite.\n\nQué cubre y en qué plazos depende de cada obra social y de tu plan: confirmalo siempre con ellos antes de comprar.',
             },
             {
+                title: 'CPAP y AutoCPAP: la ficha de cada modelo',
+                content: 'Cada equipo tiene su ficha con precio, características, fotos y qué incluye.\nCPAP de presión fija: [BMC G2S](/producto/cpap-bmc-g2s) · [ResMed AirSense 10](/producto/cpap-resmed-airsense-10) · [Yuwell YH-360](/producto/cpap-yuwell-yh-360).\nAutoCPAP de presión automática: [BMC G2S AutoCPAP](/producto/autocpap-bmc-g2s) · [ResMed AirSense 10 AutoSet](/producto/autocpap-resmed-airsense-10).\n\nSi no sabés cuál corresponde a tu indicación, mandanos el pedido médico por WhatsApp y te decimos qué equipo del catálogo coincide con lo indicado.',
+            },
+            {
                 title: 'Garantía, ANMAT y respaldo',
                 content: 'Los CPAP y AutoCPAP que vendemos son aparatología aprobada por ANMAT y declaran 2 años de garantía oficial del fabricante. Conseguís repuestos ([máscaras](/mascaras-cpap), filtros, tubuladuras) y soporte técnico continuo, sin importar en qué provincia estés.',
             },
@@ -652,9 +659,9 @@ export const localPages = [
         priceCards: true,
         offerLine: 'Envío sin cargo a todo el país en CPAP y AutoCPAP BMC G2S · Cuotas fijas con Banco Galicia',
         products: [
-            { name: 'CPAP BMC G2S con humidificador', price: '$520.000', img: '/artifacts/products/1752160942319-bmcg2.2.jpg', badge: 'El más vendido', note: 'Envío sin cargo · 6 cuotas de $111.800' },
-            { name: 'AutoCPAP BMC G2S con humidificador', price: '$630.000', img: '/artifacts/products/autocpap_bmc_g2_2.jpg', badge: 'Presión automática', note: 'Envío sin cargo · 6 cuotas de $135.450' },
-            { name: 'CPAP ResMed AirSense 10 (equipo completo)', price: '$974.000', img: '/artifacts/products/resmed_airsense10_3.jpg', note: '6 cuotas de $209.410 · envío según destino' },
+            { name: 'CPAP BMC G2S con humidificador', price: '$520.000', img: '/artifacts/products/1752160942319-bmcg2.2.jpg', badge: 'El más vendido', note: 'Envío sin cargo · 6 cuotas de $111.800', ficha: '/producto/cpap-bmc-g2s' },
+            { name: 'AutoCPAP BMC G2S con humidificador', price: '$630.000', img: '/artifacts/products/autocpap_bmc_g2_2.jpg', badge: 'Presión automática', note: 'Envío sin cargo · 6 cuotas de $135.450', ficha: '/producto/autocpap-bmc-g2s' },
+            { name: 'CPAP ResMed AirSense 10 (equipo completo)', price: '$974.000', img: '/artifacts/products/resmed_airsense10_3.jpg', note: '6 cuotas de $209.410 · envío según destino', ficha: '/producto/cpap-resmed-airsense-10' },
         ],
         faq: [
             { q: '¿Cuánto tarda y cuánto cuesta el envío?', a: 'En Córdoba Capital la entrega es sin cargo y en el día. Al resto del país el envío tiene costo y tarda de 3 a 7 días hábiles; te confirmamos el valor para tu destino por WhatsApp. El CPAP y el AutoCPAP BMC G2S con humidificador se envían sin cargo a todo el país por promoción.' },
@@ -677,6 +684,8 @@ export const localPages = [
             { q: '¿Me ayudan a configurarlo si estoy en otra provincia?', a: 'Sí, te enviamos el equipo configurado y te guiamos a distancia en la puesta en marcha y la adaptación.' },
         ],
         related: [
+            { label: 'CPAP, AutoCPAP y BiPAP: diferencias', href: '/diferencia-cpap-autocpap-bipap' },
+            { label: 'Reintegro por obra social o prepaga: cómo pedirlo', href: '/reintegro-obra-social-cpap-oxigeno' },
             { label: 'Comprar concentrador de oxígeno (envío nacional)', href: '/comprar-concentrador-oxigeno-argentina' },
             { label: 'Comprar CPAP en Córdoba', href: '/comprar-cpap-cordoba' },
             { label: 'Máscaras para CPAP y BiPAP', href: '/mascaras-cpap' },
@@ -730,7 +739,7 @@ export const localPages = [
             },
         ],
         products: [
-            { name: 'BiPAP BMC G3 con frecuencia respiratoria y humidificador', price: '$1.300.000' },
+            { name: 'BiPAP BMC G3 con frecuencia respiratoria y humidificador', price: '$1.300.000', ficha: '/producto/bipap-bmc-g3' },
             { name: 'Ventilador STELLAR 150 ResMed con humidificador y batería', price: 'U$S 7.342' },
         ],
         faq: [
@@ -743,6 +752,7 @@ export const localPages = [
             { q: '¿Lo configuran antes de enviarlo?', a: 'Sí. El BiPAP sale configurado con el modo, las presiones y, si corresponde, la frecuencia de respaldo que indicó tu médico. Cuando lo recibís te guiamos a distancia en la puesta en marcha y la adaptación; en Córdoba, la instalación la hace personal profesional en tu domicilio.' },
         ],
         related: [
+            { label: 'CPAP, AutoCPAP y BiPAP: diferencias', href: '/diferencia-cpap-autocpap-bipap' },
             { label: 'Alquiler de BiPAP en Córdoba', href: '/bipap-cordoba' },
             { label: 'Precio de CPAP en Argentina (envío a todo el país)', href: '/comprar-cpap-argentina' },
             { label: 'Máscaras para CPAP y BiPAP', href: '/mascaras-cpap' },
@@ -809,6 +819,8 @@ export const localPages = [
             { q: '¿Los equipos tienen garantía?', a: 'Sí, todos los equipos son aparatología aprobada por ANMAT y tienen garantía oficial del fabricante.' },
         ],
         related: [
+            { label: 'Concentrador o tubo de oxígeno: diferencias', href: '/concentrador-o-tubo-de-oxigeno' },
+            { label: 'Reintegro por obra social o prepaga: cómo pedirlo', href: '/reintegro-obra-social-cpap-oxigeno' },
             { label: 'Precio de CPAP en Argentina (envío a todo el país)', href: '/comprar-cpap-argentina' },
             { label: 'Comprar concentrador de oxígeno portátil (envío nacional)', href: '/comprar-concentrador-oxigeno-portatil-argentina' },
             { label: 'Concentrador de oxígeno portátil en Córdoba', href: '/concentrador-oxigeno-portatil-cordoba' },
@@ -1312,6 +1324,335 @@ export const localPages = [
             { label: 'Curso gratuito (ebook): Ventilación en enfermedades neuromusculares, con simulador', href: '/academia/ebook/ventilacion-neuromuscular' },
         ],
     },
+    // ──────────────────────────────────────────────────────────────────────────
+    // GUIAS PARA PACIENTES (dic 2026). Contenido informativo, no comercial: llevan guia: true,
+    // no reciben las FAQ compartidas de cuotas/obra social y NO declaran revision clinica
+    // (reviewedBy/lastReviewed) hasta que el Lic. Giorda las revise: ahi se les agrega `reviewed`.
+    // ──────────────────────────────────────────────────────────────────────────
+    {
+        "slug": "reintegro-obra-social-cpap-oxigeno",
+        "guia": true,
+        "h1": "Obra social y prepaga: cómo pedir el reintegro de un CPAP, BiPAP o concentrador de oxígeno",
+        "metaTitle": "Reintegro de CPAP y oxígeno por obra social | INSER",
+        "metaTitleSalud": "Reintegro de CPAP y oxígeno por obra social | INSER",
+        "description": "Cómo pedir el reintegro de un CPAP, BiPAP o concentrador de oxígeno a tu obra social o prepaga: pasos, documentación y qué preguntar antes de comprar.",
+        "heroImg": "/artifacts/products/autocpap_bmc_g2_2.jpg",
+        "intro": "En INSER SALUD trabajamos de forma particular: no facturamos directo a la obra social ni a la prepaga. Lo que hacemos es entregarte presupuesto formal y factura oficial para que vos gestiones el reintegro. Acá te contamos cómo se pide, paso a paso, y qué conviene preguntar antes de comprar.",
+        "ctaSanti": "Hola Santi, necesito un presupuesto formal para presentar en mi obra social. ¿Cómo lo pido?",
+        "sections": [
+            {
+                "title": "Cómo trabajamos: venta particular, con factura para el reintegro",
+                "content": "Comprás el equipo de forma particular y te damos la documentación para presentar en tu cobertura: presupuesto formal antes de comprar y factura oficial cuando comprás.\n\nEl reintegro lo gestionás vos ante tu obra social o prepaga: nosotros te damos la documentación y te orientamos sobre qué conviene presentar. Qué cubre, cuánto devuelve y en qué plazo lo define cada cobertura según tu plan."
+            },
+            {
+                "title": "Paso a paso para pedir el reintegro",
+                "content": "1. Pedile a tu médico la indicación del equipo: qué equipo y con qué parámetros (la presión en un CPAP o BiPAP; el flujo en litros por minuto y las horas de uso en el oxígeno), junto con el estudio que la respalda.\n2. Pedinos un presupuesto formal con esa indicación. Lo coordinamos por WhatsApp.\n3. Presentá el presupuesto en tu obra social o prepaga y preguntá qué parte cubre, qué documentación piden y si hace falta una autorización previa.\n4. Cuando comprás, te entregamos factura oficial para completar el trámite."
+            },
+            {
+                "title": "Qué preguntarle a tu cobertura antes de comprar",
+                "content": "Estas preguntas te ahorran sorpresas:\n¿Mi plan reintegra compras particulares, o solo entrega el equipo a través de sus prestadores?\n¿Necesito una autorización previa a la compra?\n¿Qué documentación piden? Lo habitual es la indicación médica, el estudio, el presupuesto y la factura.\n¿Qué porcentaje o qué tope reintegran, y en cuánto tiempo?\n¿A nombre de quién tiene que estar la factura?\n\nConviene tener las respuestas por escrito antes de pagar."
+            },
+            {
+                "title": "PAMI, APROSS, obras sociales sindicales y prepagas",
+                "content": "Seas afiliado de PAMI, de APROSS, de una obra social sindical o de una prepaga, con nosotros el mecanismo es el mismo: venta particular, con presupuesto formal y factura oficial. No facturamos a PAMI, a APROSS ni a ninguna obra social o prepaga.\n\nNo todas las coberturas funcionan igual. Algunas entregan el equipo a través de sus propios prestadores y no reintegran compras particulares; otras reintegran una parte con pedido médico. Por eso la consulta previa es el paso que no conviene saltear: confirmá por escrito si tu cobertura reintegra compras particulares antes de comprar."
+            },
+            {
+                "title": "Si tu cobertura demora: alquiler en Córdoba mientras esperás",
+                "content": "Muchas veces el equipo hace falta antes de que la cobertura lo entregue, sobre todo el oxígeno al volver de una internación. Si estás en Córdoba Capital y alrededores, podés [alquilar un concentrador de oxígeno](/alquiler-concentrador-oxigeno-cordoba) o [un CPAP](/alquiler-cpap-cordoba) con entrega e instalación a domicilio, normalmente en el día, y usarlo hasta que tu cobertura te provea el suyo.\n\nEl alquiler se cotiza por WhatsApp. Es solo en Córdoba: al resto del país vendemos con envío."
+            },
+            {
+                "title": "Qué equipos vendemos con factura oficial",
+                "content": "Todos los equipos de nuestro catálogo se venden con factura oficial y son aparatología aprobada por ANMAT. Los precios están publicados:\n[CPAP y AutoCPAP](/comprar-cpap-argentina) para la apnea del sueño.\n[BiPAP](/comprar-bipap-argentina) para EPOC, enfermedades neuromusculares e hipoventilación.\n[Concentradores de oxígeno](/comprar-concentrador-oxigeno-argentina) y [concentradores portátiles](/comprar-concentrador-oxigeno-portatil-argentina).\n[Máscaras para CPAP y BiPAP](/mascaras-cpap).\n\nEn Córdoba también facturamos la [poligrafía respiratoria a domicilio](/estudio-del-sueno-cordoba)."
+            }
+        ],
+        "faq": [
+            {
+                "q": "¿INSER SALUD factura directo a la obra social o a la prepaga?",
+                "a": "No. Trabajamos de forma particular. Te entregamos presupuesto formal y factura oficial para que gestiones el reintegro ante tu obra social o prepaga."
+            },
+            {
+                "q": "¿Mi obra social me va a devolver lo que pagué?",
+                "a": "Depende de tu cobertura y de tu plan. Consultalo con ellos antes de comprar: preguntá si reintegran compras particulares, qué porcentaje y qué documentación piden."
+            },
+            {
+                "q": "¿Qué documentación me entregan?",
+                "a": "Presupuesto formal antes de comprar y factura oficial al comprar. La indicación médica y los estudios los aporta tu médico."
+            },
+            {
+                "q": "¿Puedo pedir el presupuesto antes de decidir la compra?",
+                "a": "Sí. Mandanos la indicación médica por WhatsApp y te preparamos el presupuesto formal para presentar en tu cobertura."
+            },
+            {
+                "q": "¿Y si necesito el equipo antes de que resuelva la obra social?",
+                "a": "En Córdoba Capital y alrededores podés alquilarlo con entrega e instalación a domicilio mientras tu cobertura resuelve. No atendemos urgencias ni emergencias: ante una emergencia hay que llamar al servicio de emergencias."
+            }
+        ],
+        "related": [
+            {
+                "label": "Precio de CPAP y AutoCPAP",
+                "href": "/comprar-cpap-argentina"
+            },
+            {
+                "label": "Comprar concentrador de oxígeno",
+                "href": "/comprar-concentrador-oxigeno-argentina"
+            },
+            {
+                "label": "Alquiler de concentrador de oxígeno en Córdoba",
+                "href": "/alquiler-concentrador-oxigeno-cordoba"
+            },
+            {
+                "label": "Alquiler de CPAP en Córdoba",
+                "href": "/alquiler-cpap-cordoba"
+            },
+            {
+                "label": "Contacto",
+                "href": "/contacto"
+            }
+        ]
+    },
+    {
+        "slug": "como-saber-si-tengo-apnea-del-sueno",
+        "guia": true,
+        "h1": "¿Cómo saber si tengo apnea del sueño? Señales, test y estudio",
+        "metaTitle": "¿Tengo apnea del sueño? Señales, test y estudio | INSER",
+        "metaTitleSalud": "¿Tengo apnea del sueño? Señales, test y estudio | INSER",
+        "description": "Señales de la apnea del sueño, quiénes tienen más riesgo, el test STOP-Bang y cómo se confirma con un estudio del sueño. En Córdoba, poligrafía a domicilio.",
+        "heroImg": "/artifacts/oximetria/poligrafia-respiratoria-domicilio.jpg",
+        "intro": "Roncar fuerte, que te vean dejar de respirar mientras dormís y pasar el día con sueño son las señales más frecuentes de la apnea obstructiva del sueño. Ninguna alcanza para saberlo: la apnea se confirma con un estudio del sueño que indica un médico. Acá te contamos qué señales mirar, qué test orienta y cómo es el estudio.",
+        "ctaSanti": "Hola Santi, creo que puedo tener apnea del sueño. ¿Cómo es el estudio a domicilio en Córdoba?",
+        "sections": [
+            {
+                "title": "Las señales más frecuentes",
+                "content": "De noche: ronquido fuerte y habitual, pausas en la respiración que nota quien duerme al lado, despertarte con sensación de ahogo o con la boca seca, levantarte varias veces a orinar y un sueño que no descansa.\n\nDe día: sueño o cansancio aunque hayas dormido las horas, dolor de cabeza al despertar, dificultad para concentrarte y cambios de humor.\n\nMuchas personas no notan nada: quien suele dar la alarma es la pareja o un familiar."
+            },
+            {
+                "title": "Quiénes tienen más riesgo",
+                "content": "El riesgo es mayor con sobrepeso, cuello ancho, presión arterial alta y a partir de los 50 años, y es más frecuente en varones; en las mujeres aumenta después de la menopausia. También influyen la forma de la mandíbula y de la vía aérea, el alcohol y algunos sedantes.\n\nTener factores de riesgo no es tener apnea, y hay personas delgadas que la tienen."
+            },
+            {
+                "title": "El test STOP-Bang: ocho preguntas que orientan",
+                "content": "Es un cuestionario de tamizaje que usan los médicos. Cada respuesta afirmativa suma un punto:\n¿Roncás fuerte?\n¿Te sentís cansado o con sueño durante el día?\n¿Alguien te vio dejar de respirar mientras dormías?\n¿Tenés presión arterial alta o tomás medicación para la presión?\n¿Tu índice de masa corporal es mayor a 35?\n¿Tenés más de 50 años?\n¿Tu cuello mide más de 40 cm de contorno?\n¿Sos varón?\n\nDe 0 a 2 respuestas afirmativas el riesgo es bajo, de 3 a 4 es intermedio y de 5 a 8 es alto. Con 3 o más conviene consultarlo con tu médico. El test orienta, no diagnostica: un puntaje bajo no la descarta y uno alto no la confirma."
+            },
+            {
+                "title": "Cómo se confirma: el estudio del sueño",
+                "content": "El diagnóstico lo hace un médico con un estudio del sueño. Hay dos: la polisomnografía, que habitualmente se hace en un laboratorio o clínica del sueño, y la poligrafía respiratoria, que se hace en tu casa. Cuál corresponde lo decide tu médico.\n\nEl estudio mide cuántas veces por hora se interrumpe o se reduce la respiración. Ese número es el índice de apnea-hipopnea (IAH), y con él tu médico define si hay apnea, de qué grado y qué tratamiento corresponde.\n\nEn Córdoba hacemos la [poligrafía respiratoria a domicilio](/estudio-del-sueno-cordoba): se entrega el polígrafo, dormís una noche con él en tu cama y se devuelve al día siguiente. Del registro sale el informe para tu médico. El precio y el turno se piden por WhatsApp."
+            },
+            {
+                "title": "Por qué conviene no dejarlo pasar",
+                "content": "La apnea no tratada se asocia a hipertensión arterial y, en los casos severos, a mayor riesgo de eventos cardiovasculares. La somnolencia de día además aumenta el riesgo de accidentes de tránsito y laborales.\n\nTiene tratamiento. En la apnea obstructiva moderada y severa el de referencia es el CPAP, según las guías de la Academia Americana de Medicina del Sueño (AASM). Podés leer más en [tratamiento de la apnea del sueño](/patologia/apnea-del-sueno)."
+            },
+            {
+                "title": "Qué hacer si te reconocés en estas señales",
+                "content": "Consultá con tu médico clínico, con un neumonólogo o con un especialista en sueño, y contale lo que notás vos y lo que nota quien duerme con vos. Si te indica una poligrafía respiratoria, en Córdoba la hacemos en tu casa.\n\nSi ya tenés el diagnóstico y la indicación del equipo, mirá los [CPAP y AutoCPAP con precio](/comprar-cpap-argentina) o, en Córdoba, el [alquiler de CPAP](/alquiler-cpap-cordoba).\n\nEsta guía es informativa y no reemplaza la consulta médica."
+            }
+        ],
+        "faq": [
+            {
+                "q": "¿Roncar es tener apnea del sueño?",
+                "a": "No siempre: mucha gente ronca sin tener apnea. El ronquido fuerte y habitual, sobre todo si viene con pausas en la respiración o con sueño de día, es motivo para consultar a un médico."
+            },
+            {
+                "q": "¿Puedo saber si tengo apnea sin hacerme un estudio?",
+                "a": "No. Las señales y los cuestionarios orientan, pero el diagnóstico se hace con un estudio del sueño indicado por un médico."
+            },
+            {
+                "q": "¿El estudio del sueño se puede hacer en casa?",
+                "a": "Sí. La poligrafía respiratoria se hace en tu casa, durmiendo una noche con el polígrafo. En Córdoba Capital y alrededores la hacemos a domicilio; el precio y el turno se piden por WhatsApp."
+            },
+            {
+                "q": "¿Qué tratamiento tiene la apnea del sueño?",
+                "a": "Lo define tu médico según el resultado del estudio. En la apnea obstructiva moderada y severa el tratamiento de referencia es el CPAP. Según el caso, el médico también puede indicar bajar de peso, evitar el alcohol de noche, no dormir boca arriba o un dispositivo oral."
+            },
+            {
+                "q": "¿A qué médico tengo que consultar?",
+                "a": "Podés empezar por tu médico clínico. Los especialistas que estudian y tratan la apnea son los neumonólogos y los médicos especialistas en sueño."
+            }
+        ],
+        "related": [
+            {
+                "label": "Poligrafía respiratoria a domicilio en Córdoba",
+                "href": "/estudio-del-sueno-cordoba"
+            },
+            {
+                "label": "Oximetría nocturna a domicilio en Córdoba",
+                "href": "/oximetria-nocturna-cordoba"
+            },
+            {
+                "label": "Tratamiento de la apnea del sueño",
+                "href": "/patologia/apnea-del-sueno"
+            },
+            {
+                "label": "Precio de CPAP y AutoCPAP",
+                "href": "/comprar-cpap-argentina"
+            },
+            {
+                "label": "Curso gratuito (ebook): Apnea del sueño en adultos",
+                "href": "/academia/ebook/apnea-del-sueno"
+            }
+        ]
+    },
+    {
+        "slug": "diferencia-cpap-autocpap-bipap",
+        "guia": true,
+        "h1": "CPAP, AutoCPAP y BiPAP: diferencias y para qué sirve cada uno",
+        "metaTitle": "CPAP, AutoCPAP y BiPAP: diferencias y usos | INSER",
+        "metaTitleSalud": "CPAP, AutoCPAP y BiPAP: diferencias y usos | INSER",
+        "description": "Diferencias entre CPAP, AutoCPAP (APAP) y BiPAP: cuántas presiones entrega cada uno, para qué se indica y qué tienen en común. Guía clara para pacientes.",
+        "heroImg": "/artifacts/products/resmed_airsense10_1.jpg",
+        "intro": "Los tres son equipos de presión positiva: envían aire a presión por una máscara para mantener abierta la vía aérea o para ayudar a respirar. La diferencia está en cuántas presiones entregan y cómo las ajustan. Cuál corresponde lo define tu médico; acá te explicamos qué hace cada uno.",
+        "ctaSanti": "Hola Santi, me indicaron un equipo de presión positiva y quiero saber cuál es. ¿Me ayudás?",
+        "sections": [
+            {
+                "title": "CPAP: una presión fija",
+                "content": "El CPAP entrega toda la noche la misma presión: la que indicó tu médico a partir de tu estudio del sueño. Esa presión mantiene abierta la vía aérea mientras dormís.\n\nEs el tratamiento de referencia de la apnea obstructiva del sueño moderada y severa, según las guías de la Academia Americana de Medicina del Sueño (AASM)."
+            },
+            {
+                "title": "AutoCPAP (APAP): la presión se ajusta sola",
+                "content": "El AutoCPAP trabaja dentro de un rango: mide tu respiración y sube o baja la presión según lo que vas necesitando en cada momento de la noche. Si tu indicación dice AutoCPAP o dice APAP, es el mismo tipo de equipo con dos nombres.\n\nNinguno es mejor que el otro en abstracto. En la práctica el AutoCPAP se suele indicar cuando la presión que necesitás varía según la posición o la etapa del sueño, o cuando cuesta adaptarse a una presión fija."
+            },
+            {
+                "title": "BiPAP: dos presiones",
+                "content": "El BiPAP entrega una presión más alta al inhalar (IPAP) y otra más baja al exhalar (EPAP). Esa diferencia ayuda a mover el aire, por eso se usa cuando además de mantener abierta la vía aérea hace falta asistir la respiración.\n\nSe indica en EPOC con retención de dióxido de carbono (hipercapnia), en enfermedades neuromusculares como la ELA, en hipoventilación y en la apnea compleja. Los modelos S/T suman una frecuencia respiratoria de respaldo."
+            },
+            {
+                "title": "Las diferencias, lado a lado",
+                "content": "Presiones: el CPAP entrega una, fija. El AutoCPAP entrega una, que varía dentro de un rango. El BiPAP entrega dos, una para inhalar y otra para exhalar.\nPara qué se indica: CPAP y AutoCPAP, para la apnea obstructiva del sueño. BiPAP, cuando además hay que asistir la ventilación.\nQuién lo define: en los tres casos, tu médico, a partir de tus estudios."
+            },
+            {
+                "title": "Lo que tienen en común",
+                "content": "Los tres se usan con indicación médica y con una máscara, que se elige según cómo respirás al dormir y el talle de tu cara. En nuestro catálogo la [máscara](/mascaras-cpap) se compra aparte del equipo.\n\nLos equipos que vendemos llegan configurados según tu indicación médica. En Córdoba la instalación la hace personal profesional en tu domicilio; al resto del país los enviamos ya configurados y te guiamos la puesta en marcha por WhatsApp.\n\nEl resultado depende de la constancia: el equipo sirve si se usa todas las noches."
+            },
+            {
+                "title": "Modelos y precios",
+                "content": "Los precios de cada modelo están publicados en [CPAP y AutoCPAP](/comprar-cpap-argentina) y en [BiPAP](/comprar-bipap-argentina), con envío a todo el país.\n\nEn Córdoba también se alquilan, con entrega e instalación a domicilio: [alquiler de CPAP en Córdoba](/alquiler-cpap-cordoba) y [BiPAP en Córdoba](/bipap-cordoba)."
+            }
+        ],
+        "faq": [
+            {
+                "q": "¿El BiPAP es mejor que el CPAP?",
+                "a": "No es mejor ni peor: es otro equipo para otra indicación. El CPAP es el tratamiento estándar de la apnea obstructiva del sueño; el BiPAP se usa cuando además hace falta asistir la ventilación. Cuál corresponde lo define tu médico."
+            },
+            {
+                "q": "¿Qué significa APAP?",
+                "a": "Es otra forma de llamar al AutoCPAP: un equipo que ajusta la presión de forma automática dentro de un rango."
+            },
+            {
+                "q": "¿Los tres usan la misma máscara?",
+                "a": "Usan los mismos tipos de máscara (nasal, almohadillas nasales o nasobucal), con la conexión estándar de 22 mm. La que te corresponde depende de cómo respirás al dormir, de la presión indicada y del talle de tu cara."
+            },
+            {
+                "q": "¿Necesito un estudio del sueño para saber cuál me corresponde?",
+                "a": "El tipo de equipo y los valores salen de tus estudios y de la evaluación de tu médico. En la apnea del sueño, el punto de partida es el estudio del sueño."
+            },
+            {
+                "q": "¿Puedo cambiar de CPAP a AutoCPAP por mi cuenta?",
+                "a": "No conviene: el equipo, el modo y las presiones son parte de la indicación médica. Si no te adaptás a tu equipo, consultalo con tu médico."
+            }
+        ],
+        "related": [
+            {
+                "label": "Precio de CPAP y AutoCPAP",
+                "href": "/comprar-cpap-argentina"
+            },
+            {
+                "label": "Comprar BiPAP en Argentina",
+                "href": "/comprar-bipap-argentina"
+            },
+            {
+                "label": "Máscaras para CPAP y BiPAP",
+                "href": "/mascaras-cpap"
+            },
+            {
+                "label": "¿Cómo saber si tengo apnea del sueño?",
+                "href": "/como-saber-si-tengo-apnea-del-sueno"
+            },
+            {
+                "label": "Curso gratuito (ebook): Ventilación no invasiva (CPAP y BiPAP)",
+                "href": "/academia/ebook/ventilacion-no-invasiva"
+            }
+        ]
+    },
+    {
+        "slug": "concentrador-o-tubo-de-oxigeno",
+        "guia": true,
+        "h1": "Concentrador o tubo de oxígeno: diferencias y cuál se usa en casa",
+        "metaTitle": "Concentrador o tubo de oxígeno: diferencias | INSER",
+        "metaTitleSalud": "Concentrador o tubo de oxígeno: diferencias | INSER",
+        "description": "Concentrador o tubo de oxígeno: cómo funciona cada uno, cuándo se usa, qué pasa si se corta la luz y cuidados en casa. Guía clara para pacientes y familias.",
+        "heroImg": "/artifacts/products/concentrador_bmc_1.jpg",
+        "intro": "Los dos entregan oxígeno medicinal, pero funcionan distinto: el concentrador lo produce a partir del aire del ambiente mientras está enchufado; el tubo trae una carga fija y hay que recargarlo. Qué equipo, qué flujo y cuántas horas lo define tu médico; acá te explicamos las diferencias prácticas.",
+        "ctaSanti": "Hola Santi, me indicaron oxígeno en casa y no sé si necesito concentrador o tubo. ¿Me ayudás?",
+        "sections": [
+            {
+                "title": "Concentrador de oxígeno: produce oxígeno mientras está enchufado",
+                "content": "El concentrador toma el aire del ambiente, le extrae el nitrógeno y entrega oxígeno concentrado. No se agota ni se recarga: funciona mientras tenga electricidad.\n\nLos concentradores estacionarios de uso en casa cubren hasta 5 litros por minuto, y hay equipos de alto flujo que llegan a 10 L/min. El mantenimiento es simple: el filtro externo se limpia con agua una vez por mes y se deja secar."
+            },
+            {
+                "title": "Tubo de oxígeno: una carga fija, sin electricidad",
+                "content": "El tubo guarda oxígeno comprimido. No necesita electricidad ni batería, pero la carga se termina: cuánto dura depende del tamaño del tubo y del flujo indicado, y después hay que recargarlo.\n\nLa versión para salir es la mochila de oxígeno: un tubo portátil con regulador y bolso de transporte, que rinde entre 1 y 3 horas según el flujo indicado."
+            },
+            {
+                "title": "Cuándo se usa cada uno",
+                "content": "Para muchas horas por día en casa, el concentrador suele ser la opción más práctica: no hay recargas ni que estar pendiente de que se termine.\nPara salir, las opciones son un [concentrador portátil](/comprar-concentrador-oxigeno-portatil-argentina) con batería, si pasás buena parte del día fuera de casa, o una mochila de oxígeno para salidas cortas o un turno médico.\nPara un corte de luz: el concentrador depende de la electricidad. Preguntale a tu médico si en tu caso corresponde tener un tubo de respaldo."
+            },
+            {
+                "title": "El flujo y las horas los define tu médico",
+                "content": "El oxígeno es un medicamento: el flujo, en litros por minuto, y las horas de uso salen de tu indicación médica, según tus estudios de saturación y gases en sangre. En oxigenoterapia domiciliaria las indicaciones suelen ser de muchas horas por día.\n\nNo cambies el flujo por tu cuenta. Si sentís que no te alcanza, consultalo con tu médico."
+            },
+            {
+                "title": "Cuidados en casa",
+                "content": "No se fuma ni se acerca una llama al equipo ni a quien lo está usando.\nEl concentrador va en un lugar ventilado, separado de cortinas, paredes y fuentes de calor.\nLos tubos se guardan sujetos y parados, para que no se caigan.\nTené a mano el teléfono de tu médico y el del servicio de emergencias."
+            },
+            {
+                "title": "En Córdoba, a domicilio; al resto del país, con envío",
+                "content": "En Córdoba Capital y alrededores llevamos el equipo a tu casa, normalmente en el día, lo instalamos y te explicamos el uso seguro. Está disponible en alquiler y en venta: mirá [alquiler de concentrador de oxígeno en Córdoba](/alquiler-concentrador-oxigeno-cordoba) y [oxígeno a domicilio en Córdoba](/oxigeno-a-domicilio-cordoba).\n\nAl resto del país vendemos con envío: [concentradores de oxígeno](/comprar-concentrador-oxigeno-argentina) con precio publicado.\n\nRespondemos por WhatsApp todos los días de 8 a 20 hs. No hay guardia técnica ni atención de urgencias."
+            }
+        ],
+        "faq": [
+            {
+                "q": "¿El concentrador reemplaza al tubo de oxígeno?",
+                "a": "Para el uso diario en casa, en muchas indicaciones sí: produce oxígeno mientras está enchufado, sin recargas. Si corresponde en tu caso y si conviene sumar un tubo de respaldo lo define tu médico."
+            },
+            {
+                "q": "¿Qué pasa con el concentrador si se corta la luz?",
+                "a": "Deja de funcionar, porque depende de la electricidad. Hablá con tu médico sobre si necesitás un tubo de respaldo. Ante una emergencia hay que llamar al servicio de emergencias: INSER SALUD no atiende urgencias."
+            },
+            {
+                "q": "¿Cuánto dura un tubo de oxígeno?",
+                "a": "Depende del tamaño del tubo y del flujo indicado. Una mochila de oxígeno portátil rinde entre 1 y 3 horas según el flujo."
+            },
+            {
+                "q": "¿Se puede viajar con oxígeno?",
+                "a": "Con un concentrador portátil con batería y la autorización de tu médico, sí. Los portátiles de nuestro catálogo son aptos para vuelos; las aerolíneas suelen pedir aviso previo y batería suficiente, así que consultá los requisitos de la tuya antes de viajar."
+            },
+            {
+                "q": "¿Conviene alquilar o comprar el concentrador?",
+                "a": "Depende de cuánto tiempo lo vas a usar y de si tu cobertura lo va a proveer. En Córdoba Capital y alrededores hay alquiler y venta; el alquiler se cotiza por WhatsApp. Al resto del país vendemos con envío."
+            }
+        ],
+        "related": [
+            {
+                "label": "Alquiler de concentrador de oxígeno en Córdoba",
+                "href": "/alquiler-concentrador-oxigeno-cordoba"
+            },
+            {
+                "label": "Oxígeno a domicilio en Córdoba",
+                "href": "/oxigeno-a-domicilio-cordoba"
+            },
+            {
+                "label": "Comprar concentrador de oxígeno",
+                "href": "/comprar-concentrador-oxigeno-argentina"
+            },
+            {
+                "label": "Concentradores de oxígeno portátiles",
+                "href": "/comprar-concentrador-oxigeno-portatil-argentina"
+            },
+            {
+                "label": "Reintegro por obra social o prepaga",
+                "href": "/reintegro-obra-social-cpap-oxigeno"
+            }
+        ]
+    },
 ];
 
 // FAQ compartida: reintegro por obra social (trabajamos particular, NO facturacion
@@ -1325,7 +1666,7 @@ const FAQ_CUOTAS = {
     q: '¿Se puede pagar en cuotas?',
     a: 'Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+17%), 6 cuotas (+29%) o 9 cuotas (+44%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.',
 };
-for (const p of localPages) p.faq.push(FAQ_OBRA_SOCIAL, FAQ_CUOTAS);
+for (const p of localPages) if (!p.guia) p.faq.push(FAQ_OBRA_SOCIAL, FAQ_CUOTAS);
 
 export const getLocalPageBySlug = (slug) => localPages.find((p) => p.slug === slug);
 

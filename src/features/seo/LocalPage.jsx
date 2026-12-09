@@ -197,14 +197,15 @@ const LocalPage = ({ slug }) => {
             {/* TRUST BAR */}
             <div style={c.trust}>
                 <div style={c.trustInner}>
-                    <span style={c.trustItem}><ShieldCheck size={16} /> Aprobado por ANMAT</span>
-                    <span style={c.trustItem}><Truck size={16} /> {data.national ? 'Envío a todo el país' : 'Entrega a domicilio en el día en Córdoba'}</span>
+                    {/* Las guias para pacientes (data.guia) son informativas: sin franja comercial. */}
+                    {!data.guia && <span style={c.trustItem}><ShieldCheck size={16} /> Aprobado por ANMAT</span>}
+                    {!data.guia && <span style={c.trustItem}><Truck size={16} /> {data.national ? 'Envío a todo el país' : 'Entrega a domicilio en el día en Córdoba'}</span>}
                     {/* La garantia se muestra SOLO si la landing la declara. No hay
                         default: prometer "2 años" en paginas cuyos productos no lo
                         declaran seria un compromiso comercial que no podemos sostener.
                         Hoy la declaran las 2 landings de mascaras. */}
                     {data.garantia && <span style={c.trustItem}><Clock size={16} /> {data.garantia}</span>}
-                    <span style={c.trustItem}><Star size={16} /> {data.national ? '+500 pacientes' : '+500 pacientes en Córdoba'}</span>
+                    {!data.guia && <span style={c.trustItem}><Star size={16} /> {data.national ? '+500 pacientes' : '+500 pacientes en Córdoba'}</span>}
                     <a href="/sobre-nosotros" style={{ ...c.trustItem, color: 'inherit', textDecoration: 'underline' }}><CheckCircle size={16} /> Dirige: Lic. Sergio Giorda, kinesiólogo (MP 2123)</a>
                 </div>
             </div>
@@ -258,8 +259,8 @@ const LocalPage = ({ slug }) => {
                     </section>
                 )}
 
-                {/* COMO FUNCIONA */}
-                <section>
+                {/* COMO FUNCIONA (solo paginas de compra y alquiler) */}
+                {!data.guia && <section>
                     <h2 style={c.h2}>Cómo funciona</h2>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '0.75rem' }}>
                         {[['1','Nos contactás','WhatsApp, teléfono o formulario. Respondemos todos los días, también fines de semana.'],['2','Te asesoramos','Elegimos el equipo según tu prescripción médica.'],['3','Entregamos','En Córdoba con instalación en el día; al país, envío con puesta en marcha guiada y seguimiento.']].map(([n,t,d]) => (
@@ -269,7 +270,7 @@ const LocalPage = ({ slug }) => {
                             </div>
                         ))}
                     </div>
-                </section>
+                </section>}
 
                 {/* FAQ */}
                 <section>

@@ -42,6 +42,12 @@ export const config = {
         '/ventilador-stellar-150',
         '/comprar-poligrafo-argentina',
         '/cough-assist-asistente-de-tos',
+        // Guias para pacientes (dic 2026). TODA landing nueva de localPages.js va aca: sin esto
+        // Vercel sirve la variante vieja con canonical a inser.ar (el build lo controla y corta).
+        '/reintegro-obra-social-cpap-oxigeno',
+        '/como-saber-si-tengo-apnea-del-sueno',
+        '/diferencia-cpap-autocpap-bipap',
+        '/concentrador-o-tubo-de-oxigeno',
         // La ruta interna /insersalud/... (variante domiciliaria) no debe verse desde afuera:
         // si alguien la pide directo se redirige 301 a la URL publica equivalente.
         '/insersalud',
