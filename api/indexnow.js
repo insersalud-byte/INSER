@@ -32,15 +32,20 @@ module.exports = async (req, res) => {
         const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/g)]
             .filter((m) => m[2] >= desde && m[1].startsWith(SITIO + '/'))
             .map((m) => m[1]);
-        if (!urls.length) return res.status(200).json({ ok: true, avisadas: 0 });
+        if (!urls.length) {
+            console.log('[indexnow] sin cambios recientes: nada para avisar');
+            return res.status(200).json({ ok: true, avisadas: 0 });
+        }
         const envio = await fetch('https://api.indexnow.org/indexnow', {
             method: 'POST',
             signal: AbortSignal.timeout(8000),
             headers: { 'content-type': 'application/json; charset=utf-8' },
             body: JSON.stringify({ host: 'insersalud.com', key: CLAVE, keyLocation: `${SITIO}/${CLAVE}.txt`, urlList: urls }),
         });
+        console.log(`[indexnow] ${urls.length} URLs avisadas, respuesta HTTP ${envio.status}`);
         return res.status(200).json({ ok: envio.status >= 200 && envio.status < 300, avisadas: urls.length, indexnow: envio.status });
     } catch (e) {
+        console.error('[indexnow] fallo:', (e && e.message) || e);
         return res.status(200).json({ ok: false, error: String((e && e.message) || e) });
     }
 };
