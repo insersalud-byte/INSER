@@ -79,9 +79,9 @@ export const localPages = [
         h1: 'Alquiler de CPAP y AutoCPAP en Córdoba',
         metaTitle: 'Alquiler de CPAP en Córdoba | Entrega a Domicilio en el Día | INSER SALUD',
         metaTitleSalud: 'Alquiler de CPAP y AutoCPAP a Domicilio en Córdoba | INSER',
-        description: 'Alquilá un CPAP o AutoCPAP en Córdoba con entrega e instalación a domicilio en el día. Equipos ANMAT con máscara y humidificador, sin depósito.',
+        description: 'Alquilá un CPAP o AutoCPAP en Córdoba con entrega e instalación a domicilio en el día. Equipos ANMAT con humidificador, sin depósito.',
         heroImg: '/artifacts/products/resmed_airsense10_1.jpg',
-        intro: '¿Necesitás un CPAP por un tiempo o querés probarlo antes de comprarlo? En INSER SALUD alquilamos CPAP y AutoCPAP en Córdoba con entrega e instalación a domicilio en el día. Equipos aprobados por ANMAT, con máscara, humidificador y soporte técnico incluidos.',
+        intro: '¿Necesitás un CPAP por un tiempo o querés probarlo antes de comprarlo? En INSER SALUD alquilamos CPAP y AutoCPAP en Córdoba con entrega e instalación a domicilio en el día. Equipos aprobados por ANMAT, con humidificador y soporte técnico incluidos. La máscara se cobra aparte y te ayudamos a elegirla.',
         ctaSanti: 'Hola Santi, quiero alquilar un CPAP en Córdoba. ¿Cómo es el alquiler y cuánto cuesta por mes?',
         sections: [
             {
@@ -94,7 +94,7 @@ export const localPages = [
             },
             {
                 title: '¿Qué incluye?',
-                content: 'El alquiler incluye el equipo CPAP o AutoCPAP, la [máscara (nasal o nasobucal según tu caso)](/mascaras-cpap), el humidificador, la tubuladura, la instalación a domicilio y el seguimiento. Aparatología aprobada por ANMAT. Si más adelante querés comprar tu propio equipo, te asesoramos para pasar de alquiler a compra.',
+                content: 'El alquiler incluye el equipo CPAP o AutoCPAP, el humidificador, la tubuladura, la instalación a domicilio y el seguimiento. La [máscara (nasal o nasobucal según tu caso)](/mascaras-cpap) se cobra aparte, y te asesoramos para elegirla. Aparatología aprobada por ANMAT. Si más adelante querés comprar tu propio equipo, te asesoramos para pasar de alquiler a compra.',
             },
             {
                 title: 'Los primeros días con el equipo',
@@ -124,12 +124,12 @@ export const localPages = [
         ],
         faq: [
             { q: '¿Cuánto cuesta alquilar un CPAP en Córdoba?', a: 'El valor mensual depende del equipo y del plazo. Escribinos por WhatsApp y te pasamos el precio actualizado; incluye entrega, instalación y soporte técnico.' },
-            { q: '¿El alquiler incluye la máscara?', a: 'Sí. El alquiler incluye la máscara, el humidificador y la tubuladura, además del equipo.' },
+            { q: '¿El alquiler incluye la máscara?', a: 'No. El alquiler incluye el equipo, el humidificador y la tubuladura; la máscara se cobra aparte y te ayudamos a elegir el tipo y el talle.' },
             { q: '¿Entregan a domicilio?', a: 'Sí, hacemos entrega e instalación a domicilio en Córdoba Capital y alrededores, normalmente en el día.' },
             { q: '¿Puedo comprar el equipo después de alquilarlo?', a: 'Sí. Vendemos equipos nuevos aprobados por ANMAT y te asesoramos para pasar del alquiler a la compra cuando quieras. Si alquilaste un CPAP o AutoCPAP, el primer mes de alquiler se descuenta del precio de venta.' },
             { q: '¿Necesito estudio del sueño para alquilar?', a: 'Sí, hace falta la indicación médica: el equipo se configura con la presión que definió tu médico a partir del estudio. Si todavía no lo hiciste, en Córdoba hacemos la [poligrafía respiratoria domiciliaria](/estudio-del-sueno-cordoba), el estudio del sueño en tu casa.' },
             { q: '¿Qué pasa si me voy de viaje?', a: 'El equipo es transportable y podés llevarlo. Avisanos si vas a viajar para orientarte con el traslado.' },
-            { q: '¿Y si no me adapto al equipo?', a: 'Antes de entregártelo te asesoramos para elegir la máscara adecuada, que es donde está la mayoría de los problemas de adaptación. Si aun así necesitás cambiar de máscara, la nueva se cobra aparte, pero primero te ayudamos a ajustar la que tenés. Justamente para eso sirve alquilar antes de comprar.' },
+            { q: '¿Y si no me adapto al equipo?', a: 'Antes de entregártelo te asesoramos para elegir la máscara adecuada, que es donde está la mayoría de los problemas de adaptación. Si aun así necesitás cambiar de máscara, primero te ayudamos a ajustar la que tenés; si hace falta otra, también se cobra aparte. Justamente para eso sirve alquilar antes de comprar.' },
         ],
         related: [
             { label: 'Todo el alquiler de equipos respiratorios en Córdoba', href: '/alquiler-equipos-respiratorios-cordoba' },
@@ -447,7 +447,7 @@ export const localPages = [
         sections: [
             { title: '¿Qué es un BiPAP y cuándo se usa?', content: 'El BiPAP (o BPAP) entrega dos niveles de presión: uno mayor al inhalar (IPAP) y otro menor al exhalar (EPAP), lo que facilita la respiración. Puede incluir frecuencia respiratoria de respaldo (modo S/T).\n\nSe indica en EPOC, enfermedades neuromusculares (ELA, AME), síndrome de hipoventilación y en apnea del sueño compleja que no responde al CPAP.' },
             { title: 'BiPAP o CPAP: ¿cuál necesito?', content: 'El CPAP entrega una sola presión continua y es el tratamiento estándar de la apnea del sueño. El BiPAP entrega dos presiones y se usa cuando hace falta asistir tanto la inhalación como la exhalación, o cuando se necesitan presiones altas que con CPAP serían incómodas.\n\nLa indicación la define tu médico; nosotros te ayudamos a elegir el equipo correcto.' },
-            { title: 'Venta y alquiler con soporte', content: 'Vendemos y alquilamos BiPAP en Córdoba con entrega e instalación a domicilio, configuración según tu prescripción, [máscara adecuada](/mascaras-cpap) y soporte técnico continuo. Aparatología aprobada por ANMAT con garantía. Si estás fuera de Córdoba, [comprá tu BiPAP con envío a todo el país](/comprar-bipap-argentina).' },
+            { title: 'Venta y alquiler con soporte', content: 'Vendemos y alquilamos BiPAP en Córdoba con entrega e instalación a domicilio, configuración según tu prescripción, asesoramiento para elegir la [máscara adecuada](/mascaras-cpap) (se cobra aparte, tanto en la venta como en el alquiler) y soporte técnico continuo. Aparatología aprobada por ANMAT con garantía. Si estás fuera de Córdoba, [comprá tu BiPAP con envío a todo el país](/comprar-bipap-argentina).' },
             {
                 title: 'Evidencia científica: la ventilación no invasiva en EPOC y enfermedades neuromusculares',
                 content: 'La ventilación no invasiva (VNI) con dos niveles de presión es uno de los tratamientos con mayor respaldo en medicina respiratoria. En las exacerbaciones de EPOC con retención de dióxido de carbono, la VNI reduce la necesidad de intubación y la mortalidad, y es el estándar de cuidado recomendado por las guías internacionales (GOLD).\n\nEn EPOC estable con hipercapnia crónica, el ensayo de Köhnlein y colaboradores (2014) mostró que la VNI domiciliaria bien configurada mejora la sobrevida, y el ensayo HOT-HMV (Murphy y col., 2017) demostró que sumar VNI al oxígeno domiciliario tras una exacerbación prolonga el tiempo libre de reinternaciones.\n\nEn enfermedades neuromusculares como la ELA, el trabajo de Bourke y colaboradores (2006) demostró que la VNI mejora tanto la sobrevida como la calidad de vida, y las guías la recomiendan de forma temprana cuando aparecen signos de hipoventilación. Para estos pacientes es clave que el equipo cuente con frecuencia respiratoria de respaldo (modo S/T), como el BiPAP BMC G3.\n\nNota: la indicación de VNI, los modos y las presiones los define siempre el médico tratante. Esta reseña es informativa. Revisada por el Lic. Sergio Giorda (MP 2123), kinesiólogo con 25 años en terapia intensiva y director de INSER SALUD. Última revisión: agosto 2026.',
@@ -464,7 +464,7 @@ export const localPages = [
         faq: [
             { q: '¿Cuánto cuesta un BiPAP en Córdoba?', a: 'El BiPAP BMC G3 está en $1.300.000. También hay opciones de alta gama y alquiler. Confirmá el precio del día por WhatsApp.' },
             { q: '¿Cuál es la diferencia entre BiPAP y CPAP?', a: 'El CPAP da una presión fija continua; el BiPAP da dos presiones (inhalación y exhalación) y se usa en EPOC, enfermedades neuromusculares e hipoventilación.' },
-            { q: '¿Alquilan BiPAP?', a: 'Sí, ofrecemos venta y alquiler de BiPAP en Córdoba con entrega a domicilio y soporte técnico.' },
+            { q: '¿Alquilan BiPAP?', a: 'Sí, ofrecemos venta y alquiler de BiPAP en Córdoba con entrega a domicilio y soporte técnico. Tanto en la compra como en el alquiler, la máscara se cobra aparte, y te asesoramos para elegirla.' },
             { q: '¿Sirve para EPOC y ELA?', a: 'Sí. El BiPAP es uno de los tratamientos de referencia en EPOC, ELA y otras enfermedades neuromusculares, siempre según indicación médica.' },
         ],
         related: [
@@ -677,7 +677,7 @@ export const localPages = [
             },
             { q: '¿Puedo pagar el CPAP en cuotas?', a: 'Sí, en cuotas fijas con Banco Galicia: 3 cuotas con 17% de recargo, 6 cuotas con 29% o 9 cuotas con 44%, con el recargo ya incluido en la cuota. Por ejemplo, el CPAP BMC G2S de $520.000 queda en 6 cuotas de unos $111.800.' },
             { q: '¿La obra social cubre el CPAP?', a: 'Depende de tu obra social o prepaga y de tu plan. Nosotros vendemos de forma particular y te damos presupuesto formal y factura oficial para que pidas el reintegro. Antes de comprar, consultá con ellos qué parte cubren y qué documentación te piden.' },
-            { q: '¿El CPAP viene con máscara?', a: 'No. El CPAP y el AutoCPAP se venden con humidificador y tubuladura, y la máscara se compra aparte. Te ayudamos a elegir el tipo y el talle: las nasales arrancan en U$S 35 y la nasobucal BMC F6 sale U$S 124. Si alquilás en Córdoba, el alquiler sí incluye la máscara.' },
+            { q: '¿El CPAP viene con máscara?', a: 'No. El CPAP y el AutoCPAP se venden con humidificador y tubuladura, y la máscara se compra aparte. Te ayudamos a elegir el tipo y el talle: las nasales arrancan en U$S 35 y la nasobucal BMC F6 sale U$S 124. En el alquiler en Córdoba la máscara también se cobra aparte.' },
             { q: '¿Envían CPAP a todo el país?', a: 'Sí. Vendemos con envío a cualquier provincia de Argentina (Buenos Aires, Rosario, Salta, etc.). Coordinamos el envío por WhatsApp.' },
             { q: '¿Cuánto cuesta un CPAP en Argentina?', a: 'En INSER el CPAP arranca en $520.000 (CPAP BMC G2S con humidificador). El AutoCPAP BMC G2S con humidificador sale $630.000 y el ResMed AirSense 10 $974.000. Por la oferta vigente, el CPAP y el AutoCPAP BMC G2S se envían sin cargo a todo el país. Confirmá disponibilidad por WhatsApp.' },
             { q: '¿Cuánto sale un CPAP para la apnea del sueño?', a: 'El equipo que se usa para tratar la apnea del sueño es el CPAP o el AutoCPAP: en nuestro catálogo van de $520.000 (CPAP BMC G2S) a $974.000 (ResMed AirSense 10), y el AutoCPAP BMC G2S sale $630.000. Cuál te corresponde y con qué presión lo define tu médico a partir de tu estudio de sueño; nosotros te lo entregamos configurado según esa indicación.' },
@@ -1364,7 +1364,7 @@ export const localPages = [
             },
             {
                 title: 'Alquiler o compra',
-                content: 'Alquilar conviene al salir de una internación, mientras la obra social gestiona su propio equipo, o cuando el médico todavía está definiendo el tratamiento. En el alquiler en Córdoba el soporte técnico está incluido durante todo el período. Por la máscara, consultanos al pedir la cotización.\n\nComprar conviene cuando la VNI es un tratamiento de largo plazo. El BiPAP BMC G3 con frecuencia respiratoria está en $1.300.000, con cuotas fijas con Banco Galicia. La máscara se compra aparte: las buconasales arrancan en U$S 52. Si estás fuera de Córdoba, [comprá tu BiPAP con envío a todo el país](/comprar-bipap-argentina).\n\nAtendemos de 8 a 20 todos los días. No somos un servicio de emergencias: ante una falta de aire grave o una urgencia, llamá al servicio de emergencias de tu zona.',
+                content: 'Alquilar conviene al salir de una internación, mientras la obra social gestiona su propio equipo, o cuando el médico todavía está definiendo el tratamiento. En el alquiler en Córdoba el soporte técnico está incluido durante todo el período. En el alquiler, la máscara se cobra aparte, sea BiPAP o ventilador.\n\nComprar conviene cuando la VNI es un tratamiento de largo plazo. El BiPAP BMC G3 con frecuencia respiratoria está en $1.300.000, con cuotas fijas con Banco Galicia. La máscara se compra aparte: las buconasales arrancan en U$S 52. Si estás fuera de Córdoba, [comprá tu BiPAP con envío a todo el país](/comprar-bipap-argentina).\n\nAtendemos de 8 a 20 todos los días. No somos un servicio de emergencias: ante una falta de aire grave o una urgencia, llamá al servicio de emergencias de tu zona.',
             },
         ],
         products: [
@@ -1375,7 +1375,7 @@ export const localPages = [
         ],
         faq: [
             { q: '¿Alquilan equipos de ventilación no invasiva en Córdoba?', a: 'Sí. Alquilamos BiPAP y ventiladores domiciliarios en Córdoba, con entrega e instalación a domicilio. El alquiler se cotiza según el equipo y el plazo: escribinos por WhatsApp con la indicación médica y te pasamos la cotización en el día.' },
-            { q: '¿Qué necesito para empezar la VNI en casa?', a: 'La indicación de tu médico con el modo y las presiones. Con eso te llevamos el equipo configurado, te ayudamos a elegir la máscara del talle correcto y te enseñamos a usarlo. En la compra, la máscara se suma aparte; en el alquiler, consultanos por la máscara al pedir la cotización.' },
+            { q: '¿Qué necesito para empezar la VNI en casa?', a: 'La indicación de tu médico con el modo y las presiones. Con eso te llevamos el equipo configurado, te ayudamos a elegir la máscara del talle correcto y te enseñamos a usarlo. Tanto si comprás como si alquilás el equipo, la máscara se cobra aparte.' },
             { q: '¿La VNI es lo mismo que un CPAP?', a: 'No exactamente. El CPAP da una sola presión continua y se usa sobre todo en la apnea del sueño. En casa, cuando se habla de VNI se usa un equipo de dos presiones (más alta al inhalar y más baja al exhalar) y ayuda a ventilar: se indica en EPOC con dióxido de carbono alto, enfermedades neuromusculares e hipoventilación.' },
             { q: '¿Cuánto cuesta un equipo de VNI?', a: 'Para comprar, el BiPAP BMC G3 con frecuencia respiratoria está en $1.300.000 y el ventilador ResMed STELLAR 150 en U$S 7.342. El alquiler se cotiza por WhatsApp según el equipo y el plazo.' },
             { q: '¿En cuánto tiempo lo instalan?', a: 'En Córdoba coordinamos la entrega e instalación a domicilio, normalmente en el día. La hace personal profesional especializado.' },
@@ -1424,7 +1424,7 @@ export const localPages = [
             },
             {
                 title: 'Compatibilidad, reposición y envío',
-                content: 'Todas usan la conexión estándar de 22 mm. Salvo la BMC F2 codo azul, que es sin fuga y solo para terapia intensiva, todas son ventiladas y sirven para CPAP, AutoCPAP y BiPAP de cualquier marca (BMC, ResMed, Philips, Yuwell y otras). Si comprás un CPAP, tené en cuenta que la máscara se compra aparte; en el alquiler de CPAP en Córdoba viene incluida.\n\nLa almohadilla conviene renovarla cada 2 a 4 semanas y la máscara completa cada 6 a 12 meses, según uso e higiene. En Córdoba Capital la entrega es sin cargo y en el día; al resto del país el envío tiene costo y tarda de 3 a 7 días hábiles.',
+                content: 'Todas usan la conexión estándar de 22 mm. Salvo la BMC F2 codo azul, que es sin fuga y solo para terapia intensiva, todas son ventiladas y sirven para CPAP, AutoCPAP y BiPAP de cualquier marca (BMC, ResMed, Philips, Yuwell y otras). Tené en cuenta que la máscara se cobra aparte, tanto si comprás como si alquilás el equipo.\n\nLa almohadilla conviene renovarla cada 2 a 4 semanas y la máscara completa cada 6 a 12 meses, según uso e higiene. En Córdoba Capital la entrega es sin cargo y en el día; al resto del país el envío tiene costo y tarda de 3 a 7 días hábiles.',
             },
         ],
         products: [

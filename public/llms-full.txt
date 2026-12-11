@@ -139,11 +139,11 @@ Cubre solo la nariz, con un arnés liviano. Es la más usada y la que mejor tole
 
 **A tener en cuenta:** Si dormís con la boca abierta se escapa el aire y perdés presión. En ese caso conviene una nasobucal o sumar una mentonera.
 
-- Máscara Nasal RESCOMF — U$S 35 (≈ $57.750)
-- Máscara Nasal BMC N4 con apoya frente — U$S 36 (≈ $59.400)
-- Máscara Nasal BMC N5a sin apoya frente — U$S 60 (≈ $99.000)
-- Máscara Nasal AirFit mínimo contacto ResMed — U$S 157 (≈ $259.050)
-- Mascarilla Nasal DreamWear Philips — U$S 153 (≈ $252.450)
+- Máscara Nasal RESCOMF — U$S 35 (≈ $57.925)
+- Máscara Nasal BMC N4 con apoya frente — U$S 36 (≈ $59.580)
+- Máscara Nasal BMC N5a sin apoya frente — U$S 60 (≈ $99.300)
+- Máscara Nasal AirFit mínimo contacto ResMed — U$S 157 (≈ $259.835)
+- Mascarilla Nasal DreamWear Philips — U$S 153 (≈ $253.215)
 
 ### Máscara Nasobucal (full face)
 
@@ -153,11 +153,11 @@ Cubre nariz y boca a la vez, con un sellado más amplio sobre la cara.
 
 **A tener en cuenta:** Pesa y apoya más que la nasal, así que el talle correcto es clave: una nasobucal grande de más pierde aire y marca la cara.
 
-- Máscara Nasobucal BMC F6 multitalle — U$S 124 (≈ $204.600)
-- Mascarilla Nasobucal DreamWear Philips — U$S 157 (≈ $259.050)
-- Buconasal BMC F5A sin apoya frente — U$S 52 (≈ $85.800)
-- Buconasal Yuwell con apoya frente — U$S 52 (≈ $85.800)
-- Nasobucal AirFit F30 ResMed — U$S 212 (≈ $349.800)
+- Máscara Nasobucal BMC F6 multitalle — U$S 124 (≈ $205.220)
+- Mascarilla Nasobucal DreamWear Philips — U$S 157 (≈ $259.835)
+- Buconasal BMC F5A sin apoya frente — U$S 52 (≈ $86.060)
+- Buconasal Yuwell con apoya frente — U$S 52 (≈ $86.060)
+- Nasobucal AirFit F30 ResMed — U$S 212 (≈ $350.860)
 
 ### Máscara Almohadillas nasales
 
@@ -167,7 +167,7 @@ No cubren la nariz: apoyan directamente en las fosas nasales con dos almohadilla
 
 **A tener en cuenta:** Al ser el contacto más chico, en presiones altas puede molestar el chorro de aire directo en la nariz.
 
-- Máscara Pillow nasal Yuwell YP-01 — U$S 42 (≈ $69.300)
+- Máscara Pillow nasal Yuwell YP-01 — U$S 42 (≈ $69.510)
 
 ### Máscara Pediátricas
 
@@ -177,9 +177,9 @@ Diseñadas con medidas y materiales para bebés y chicos, no son máscaras de ad
 
 **A tener en cuenta:** La Philips Wisp pediátrica es la que más eligen los padres, y se reconoce por su funda con estampado de jirafa: en un nene, que acepte la máscara es la mitad del tratamiento, y una máscara que no le da miedo se tolera mucho mejor noche tras noche. Tiene armazón compacto y almohadilla de silicona hipoalergénica que apoya solo sobre la nariz, compatible con CPAP y BiPAP. La línea pediátrica es difícil de conseguir en el país; tenemos tres opciones y talles desde neonatal, y el talle no se elige por catálogo: se asesora según la edad, la anatomía del paciente y la indicación médica.
 
-- Máscara Nasal Pediátrica HSINER Cirri Mini — U$S 105 (≈ $173.250)
-- Máscara Nasal Pediátrica Philips Wisp (jirafa) — U$S 227 (≈ $374.550)
-- Infant CPAP Kit neonatal (talles 00 a 5) — U$S 97 (≈ $160.050)
+- Máscara Nasal Pediátrica HSINER Cirri Mini — U$S 105 (≈ $173.775)
+- Máscara Nasal Pediátrica Philips Wisp (jirafa) — U$S 227 (≈ $375.685)
+- Infant CPAP Kit neonatal (talles 00 a 5) — U$S 97 (≈ $160.535)
 
 ### Máscara Sin fuga (terapia intensiva)
 
@@ -199,75 +199,75 @@ El talle importa tanto como el tipo: una máscara del talle equivocado pierde ai
 
 - **AutoCPAP BMC G2S con humidificador** — $630.000 — presión automática, equipo completo con bolso; oferta vigente: envío sin cargo a todo el país
 
-- **AutoCPAP BMC G2S Mini** — U$S 1.400 (≈ $2.310.000) — presión automática, formato mini con humidificador p2H
+- **AutoCPAP BMC G2S Mini** — U$S 1.400 (≈ $2.317.000) — presión automática, formato mini con humidificador p2H
 
-- **CPAP Philips DreamStation** — U$S 579 (≈ $955.350) — CPAP fijo con humidificador y conectividad
+- **CPAP Philips DreamStation** — U$S 579 (≈ $958.245) — CPAP fijo con humidificador y conectividad
 
-- **AutoCPAP Philips DreamStation** — U$S 758 (≈ $1.250.700) — con humidificador y conectividad
+- **AutoCPAP Philips DreamStation** — U$S 758 (≈ $1.254.490) — con humidificador y conectividad
 
 - **CPAP ResMed AirSense 10** — $974.000 — oferta, equipo completo, el CPAP de gama alta de nuestro catálogo
 
-- **AutoCPAP ResMed AirSense 10** — U$S 907 (≈ $1.496.550) — presión automática, app myAir
+- **AutoCPAP ResMed AirSense 10** — U$S 907 (≈ $1.501.085) — presión automática, app myAir
 
-- **CPAP Yuwell YH-360** — U$S 416 (≈ $686.400) — con humidificador, silencioso
+- **CPAP Yuwell YH-360** — U$S 416 (≈ $688.480) — con humidificador, silencioso
 
 - **BiPAP BMC G3 con frecuencia respiratoria** — $1.300.000 — para EPOC y enfermedades neuromusculares
 
-- **Ventilador STELLAR 150 ResMed** — U$S 7.342 (≈ $12.114.300) — ventilación de alta gama con batería
+- **Ventilador STELLAR 150 ResMed** — U$S 7.342 (≈ $12.151.010) — ventilación de alta gama con batería
 
-- **Cough Assist (asistente de tos)** — U$S 9.084 (≈ $14.988.600) — insuflación-exuflación para tos débil
+- **Cough Assist (asistente de tos)** — U$S 9.084 (≈ $15.034.020) — insuflación-exuflación para tos débil
 
 - **Concentrador de oxígeno BMC estacionario** — $999.000 — con control remoto y medidor de O₂
 
 - **Concentrador de oxígeno YUWELL 10 litros (alto flujo)** — $2.800.000 — hasta 10 L/min, para alta demanda de oxígeno y centros de rehabilitación pulmonar
 
-- **Concentrador estacionario Yuwell 5 L/min** — U$S 713 (≈ $1.176.450) — para uso domiciliario continuo
+- **Concentrador estacionario Yuwell 5 L/min** — U$S 713 (≈ $1.180.015) — para uso domiciliario continuo
 
 - **Concentrador estacionario Yuwell 7F-5B de 5 litros** — $1.170.000 — con humidificador incorporado, flujo continuo de 0,5 a 5 L/min — oferta puntual: 6 cuotas sin interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock
 
-- **Concentrador portátil GCE Zen-O** — U$S 3.747 (≈ $6.182.550) — 2 baterías + carro, homologado para vuelos
+- **Concentrador portátil GCE Zen-O** — U$S 3.747 (≈ $6.201.285) — 2 baterías + carro, homologado para vuelos
 
-- **Concentrador portátil Philips SimplyGo** — U$S 3.887 (≈ $6.413.550) — continuo + pulso, apto vuelos
+- **Concentrador portátil Philips SimplyGo** — U$S 3.887 (≈ $6.432.985) — continuo + pulso, apto vuelos
 
-- **Mochila de oxígeno** — U$S 270 (≈ $445.500) — tubo 0,415 + regulador + bolso, para traslados
+- **Mochila de oxígeno** — U$S 270 (≈ $446.850) — tubo 0,415 + regulador + bolso, para traslados
 
-- **Máscara nasal DreamWear** — U$S 153 (≈ $252.450) — mínimo contacto, CPAP/BiPAP
+- **Máscara nasal DreamWear** — U$S 153 (≈ $253.215) — mínimo contacto, CPAP/BiPAP
 
-- **Máscara nasal RESCOMF** — U$S 35 (≈ $57.750) — la más económica de nuestro catálogo, multitalle
+- **Máscara nasal RESCOMF** — U$S 35 (≈ $57.925) — la más económica de nuestro catálogo, multitalle
 
-- **Máscara nasal BMC N4** — U$S 36 (≈ $59.400) — con apoya frente, económica
+- **Máscara nasal BMC N4** — U$S 36 (≈ $59.580) — con apoya frente, económica
 
-- **Máscara nasal BMC N5a** — U$S 60 (≈ $99.000) — sin apoya frente, campo visual amplio
+- **Máscara nasal BMC N5a** — U$S 60 (≈ $99.300) — sin apoya frente, campo visual amplio
 
-- **Máscara nasal BMC multitalle** — U$S 89,50 (≈ $147.675) — compatible CPAP/BiPAP
+- **Máscara nasal BMC multitalle** — U$S 89,50 (≈ $148.123) — compatible CPAP/BiPAP
 
-- **Máscara nasal AirFit mínimo contacto ResMed** — U$S 157 (≈ $259.050) — sin apoya frente
+- **Máscara nasal AirFit mínimo contacto ResMed** — U$S 157 (≈ $259.835) — sin apoya frente
 
-- **Máscara almohadilla nasal Pillow Yuwell YP-01** — U$S 42 (≈ $69.300) — mínima presencia facial
+- **Máscara almohadilla nasal Pillow Yuwell YP-01** — U$S 42 (≈ $69.510) — mínima presencia facial
 
-- **Máscara nasobucal DreamWear Philips** — U$S 157 (≈ $259.050) — full face, cubre nariz y boca
+- **Máscara nasobucal DreamWear Philips** — U$S 157 (≈ $259.835) — full face, cubre nariz y boca
 
-- **Máscara nasobucal BMC F6 multitalle** — U$S 124 (≈ $204.600) — tan cómoda como la DreamWear, más económica
+- **Máscara nasobucal BMC F6 multitalle** — U$S 124 (≈ $205.220) — tan cómoda como la DreamWear, más económica
 
-- **Máscara buconasal Yuwell con apoya frente** — U$S 52 (≈ $85.800) — full face estándar
+- **Máscara buconasal Yuwell con apoya frente** — U$S 52 (≈ $86.060) — full face estándar
 
-- **Máscara buconasal Yuwell YF02** — U$S 55 (≈ $90.750) — sin apoya frente
+- **Máscara buconasal Yuwell YF02** — U$S 55 (≈ $91.025) — sin apoya frente
 
-- **Máscara buconasal BMC F5A** — U$S 52 (≈ $85.800) — sin apoya frente
+- **Máscara buconasal BMC F5A** — U$S 52 (≈ $86.060) — sin apoya frente
 
 - **Máscara buconasal BMC F2 codo azul (terapia intensiva)** — $68.000 — SIN FUGA, para respiradores / VNI con válvula espiratoria
 
-- **Máscara nasobucal ResMed AirFit F20 / F30** — U$S 189,50 (≈ $312.675) / U$S 212 (≈ $349.800) — full face premium
+- **Máscara nasobucal ResMed AirFit F20 / F30** — U$S 189,50 (≈ $313.623) / U$S 212 (≈ $350.860) — full face premium
 
-- **Máscara pediátrica HSINER Cirri Mini** — U$S 105 (≈ $173.250) — nasal pediátrica XS/S/M/L
+- **Máscara pediátrica HSINER Cirri Mini** — U$S 105 (≈ $173.775) — nasal pediátrica XS/S/M/L
 
-- **Máscara pediátrica Philips Wisp (jirafa)** — U$S 227 (≈ $374.550) — nasal pediátrica, diseño amigable
+- **Máscara pediátrica Philips Wisp (jirafa)** — U$S 227 (≈ $375.685) — nasal pediátrica, diseño amigable
 
-- **Infant CPAP Kit neonatal** — U$S 97 (≈ $160.050) — tallas 00 a 5
+- **Infant CPAP Kit neonatal** — U$S 97 (≈ $160.535) — tallas 00 a 5
 
-- **Polígrafo BMC YH-600B PRO** — U$S 1.570 (≈ $2.590.500) — equipo para profesionales; no es el precio del estudio
+- **Polígrafo BMC YH-600B PRO** — U$S 1.570 (≈ $2.598.350) — equipo para profesionales; no es el precio del estudio
 
-- **Polígrafo BMC YH-600B PRO + 30 cánulas Luer Lock** — U$S 1.794 (≈ $2.960.100) — con insumos incluidos para arrancar
+- **Polígrafo BMC YH-600B PRO + 30 cánulas Luer Lock** — U$S 1.794 (≈ $2.969.070) — con insumos incluidos para arrancar
 
 - **Tubuladura para CPAP / BiPAP** — $50.000 — repuesto universal
 
@@ -538,15 +538,15 @@ Si la máscara que tenés no te resulta cómoda, o tenés escapes, presión en e
 
 - ![BiPAP BMC G3 (con FR y humidificador)](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) BiPAP BMC G3 (con FR y humidificador) — $1.300.000
 
-- ![AUTOCPAP PHILIPS DREAMSTATION](https://insersalud.com/artifacts/products/bbb738c4-8671-4228-b86d-6f1ffd179569.jpg) AUTOCPAP PHILIPS DREAMSTATION — U$S 758 (≈ $1.250.700)
+- ![AUTOCPAP PHILIPS DREAMSTATION](https://insersalud.com/artifacts/products/bbb738c4-8671-4228-b86d-6f1ffd179569.jpg) AUTOCPAP PHILIPS DREAMSTATION — U$S 758 (≈ $1.254.490)
 
 - ![CPAP RESMED AIRSENSE 10](https://insersalud.com/artifacts/products/resmed_airsense10_3.jpg) CPAP RESMED AIRSENSE 10 — $974.000
 
-- ![Máscara Nasal DreamWear (mínimo contacto)](https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg) Máscara Nasal DreamWear (mínimo contacto) — U$S 153 (≈ $252.450)
+- ![Máscara Nasal DreamWear (mínimo contacto)](https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg) Máscara Nasal DreamWear (mínimo contacto) — U$S 153 (≈ $253.215)
 
-- ![Máscara Nasobucal DreamWear Philips](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) Máscara Nasobucal DreamWear Philips — U$S 157 (≈ $259.050)
+- ![Máscara Nasobucal DreamWear Philips](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) Máscara Nasobucal DreamWear Philips — U$S 157 (≈ $259.835)
 
-- ![Máscara Nasal RESCOMF CPAP/BIPAP](https://insersalud.com/artifacts/products/1751037583753-1000306949.jpg) Máscara Nasal RESCOMF CPAP/BIPAP — U$S 35 (≈ $57.750)
+- ![Máscara Nasal RESCOMF CPAP/BIPAP](https://insersalud.com/artifacts/products/1751037583753-1000306949.jpg) Máscara Nasal RESCOMF CPAP/BIPAP — U$S 35 (≈ $57.925)
 
 ## Preguntas frecuentes sobre Apnea del Sueño
 
@@ -564,7 +564,7 @@ En Córdoba sí: [alquilamos CPAP](https://insersalud.com/alquiler-cpap-cordoba)
 
 ### ¿Cada cuánto se cambia la máscara del CPAP?
 
-La máscara es el consumible que más se recambia y su duración depende del uso y de la limpieza. Cuando pierde sello o marca la piel, conviene cambiarla. Tenemos [máscaras nasales desde U$S 35 (≈ $57.750) y nasobucales](https://insersalud.com/mascaras-cpap), con asesoramiento para elegir la talla correcta.
+La máscara es el consumible que más se recambia y su duración depende del uso y de la limpieza. Cuando pierde sello o marca la piel, conviene cambiarla. Tenemos [máscaras nasales desde U$S 35 (≈ $57.925) y nasobucales](https://insersalud.com/mascaras-cpap), con asesoramiento para elegir la talla correcta.
 
 ## Para profesionales: formación gratuita sobre Apnea del Sueño
 
@@ -685,12 +685,12 @@ Tipos de sistemas de oxígeno disponibles en Inser Salud:
 • Produce oxígeno a partir del aire ambiente
 • Flujo continuo sin costo de recarga
 • Modelos hasta 5 L/min — YUWELL y otras marcas
-• Precio referencia: U$S 713 (≈ $1.176.450)
+• Precio referencia: U$S 713 (≈ $1.180.015)
 
 🎒 Concentrador portátil (para salir de casa):
 • Permite mantener la actividad diaria y la autonomía
-• GCE Zen-O: pulso y flujo continuo de 0,5 a 2 L/min, con carrito y 2 baterías (U$S 3.747 (≈ $6.182.550))
-• Philips SimplyGo: pulso y flujo continuo de 0,5 a 2 L/min (U$S 3.887 (≈ $6.413.550))
+• GCE Zen-O: pulso y flujo continuo de 0,5 a 2 L/min, con carrito y 2 baterías (U$S 3.747 (≈ $6.201.285))
+• Philips SimplyGo: pulso y flujo continuo de 0,5 a 2 L/min (U$S 3.887 (≈ $6.432.985))
 
 💧 Oxígeno líquido:
 • Mayor autonomía en menor peso
@@ -751,11 +751,11 @@ En Inser Salud te orientamos sobre cómo acceder a programas de rehabilitación 
 
 ## Equipos para EPOC
 
-- ![GCE Zen-O (2 baterías + carro)](https://insersalud.com/artifacts/products/47b7a3ad-17b0-41c1-a9a9-0b26530f595e.jpg) GCE Zen-O (2 baterías + carro) — U$S 3.747 (≈ $6.182.550)
+- ![GCE Zen-O (2 baterías + carro)](https://insersalud.com/artifacts/products/47b7a3ad-17b0-41c1-a9a9-0b26530f595e.jpg) GCE Zen-O (2 baterías + carro) — U$S 3.747 (≈ $6.201.285)
 
-- ![Concentrador de Oxígeno YUWELL Estacionario](https://insersalud.com/artifacts/products/b9875919-47d8-482e-ba62-800aff89739d.jpeg) Concentrador de Oxígeno YUWELL Estacionario — U$S 713 (≈ $1.176.450)
+- ![Concentrador de Oxígeno YUWELL Estacionario](https://insersalud.com/artifacts/products/b9875919-47d8-482e-ba62-800aff89739d.jpeg) Concentrador de Oxígeno YUWELL Estacionario — U$S 713 (≈ $1.180.015)
 
-- ![Mochila de Oxígeno Portátil](https://insersalud.com/artifacts/products/c1aa3c71-a9fb-422a-82ac-222625d0bd3a.jpg) Mochila de Oxígeno Portátil — U$S 270 (≈ $445.500)
+- ![Mochila de Oxígeno Portátil](https://insersalud.com/artifacts/products/c1aa3c71-a9fb-422a-82ac-222625d0bd3a.jpg) Mochila de Oxígeno Portátil — U$S 270 (≈ $446.850)
 
 ## Preguntas frecuentes sobre EPOC
 
@@ -862,7 +862,7 @@ Ventajas del concentrador estacionario:
 ✅ Disponible en alquiler con entrega e instalación en el día en Córdoba
 
 Modelos en venta (el alquiler se cotiza por WhatsApp, solo en Córdoba):
-• YUWELL Estacionario 5L — U$S 713 (≈ $1.176.450)
+• YUWELL Estacionario 5L — U$S 713 (≈ $1.180.015)
 • Otros modelos según disponibilidad
 
 El concentrador estacionario es la opción ideal para usar durante la noche y en las horas en que el paciente está en el hogar. Para salir, se complementa con concentrador portátil o mochila.
@@ -876,14 +876,14 @@ Los concentradores portátiles te permiten mantener la actividad diaria fuera de
 Modelos disponibles en Inser Salud:
 
 👑 GCE Zen-O — Premium con carrito y 2 baterías
-• Precio: U$S 3.747 (≈ $6.182.550)
+• Precio: U$S 3.747 (≈ $6.201.285)
 • Pulso y flujo continuo de 0,5 a 2 L/min
 • Incluye carrito y 2 baterías para máxima autonomía
 • Homologado para vuelos comerciales
 • La opción premium para el paciente más activo
 
 💨 Philips SimplyGo — Pulso y flujo continuo
-• Precio: U$S 3.887 (≈ $6.413.550)
+• Precio: U$S 3.887 (≈ $6.432.985)
 • Flujo continuo de 0,5 a 2 L/min, además del modo pulso
 • Apto para viajes
 
@@ -898,7 +898,7 @@ Contenido del kit mochila de Inser Salud:
 • 1 regulador de flujo
 • 1 bolso transportador especializado
 • Carga de oxígeno incluida
-• Precio referencia: U$S 270 (≈ $445.500)
+• Precio referencia: U$S 270 (≈ $446.850)
 
 ¿Cuándo conviene la mochila de oxígeno?
 • Salidas de 2 a 4 horas fuera del hogar
@@ -949,11 +949,11 @@ Importante: el ejercicio debe realizarse siempre con oxígeno suplementario si e
 
 ## Equipos para Fibrosis Pulmonar
 
-- ![GCE Zen-O (2 baterías + carro)](https://insersalud.com/artifacts/products/47b7a3ad-17b0-41c1-a9a9-0b26530f595e.jpg) GCE Zen-O (2 baterías + carro) — U$S 3.747 (≈ $6.182.550)
+- ![GCE Zen-O (2 baterías + carro)](https://insersalud.com/artifacts/products/47b7a3ad-17b0-41c1-a9a9-0b26530f595e.jpg) GCE Zen-O (2 baterías + carro) — U$S 3.747 (≈ $6.201.285)
 
-- ![Concentrador YUWELL Estacionario](https://insersalud.com/artifacts/products/b9875919-47d8-482e-ba62-800aff89739d.jpeg) Concentrador YUWELL Estacionario — U$S 713 (≈ $1.176.450)
+- ![Concentrador YUWELL Estacionario](https://insersalud.com/artifacts/products/b9875919-47d8-482e-ba62-800aff89739d.jpeg) Concentrador YUWELL Estacionario — U$S 713 (≈ $1.180.015)
 
-- ![Mochila de Oxígeno Portátil](https://insersalud.com/artifacts/products/c1aa3c71-a9fb-422a-82ac-222625d0bd3a.jpg) Mochila de Oxígeno Portátil — U$S 270 (≈ $445.500)
+- ![Mochila de Oxígeno Portátil](https://insersalud.com/artifacts/products/c1aa3c71-a9fb-422a-82ac-222625d0bd3a.jpg) Mochila de Oxígeno Portátil — U$S 270 (≈ $446.850)
 
 ## Preguntas frecuentes sobre Fibrosis Pulmonar
 
@@ -1097,7 +1097,7 @@ Beneficios demostrados:
 ✅ Puede usarse de forma segura en domicilio (familiar capacitado)
 ✅ Mejora el bienestar y la tranquilidad del paciente y la familia
 
-Precio referencia: U$S 9.084 (≈ $14.988.600)
+Precio referencia: U$S 9.084 (≈ $15.034.020)
 Consultanos disponibilidad y financiación.
 
 ## 🛠️ ¿Cuándo Iniciar la Ventilación No Invasiva (VNI)?
@@ -1121,7 +1121,7 @@ Equipo de elección para ELA:
 BiPAP con frecuencia respiratoria de respaldo (FR): esencial porque garantiza un número mínimo de respiraciones por minuto aunque el paciente no inicie el ciclo inspiratorio.
 
 • BiPAP BMC G3 con FR y humidificador — $1.300.000
-• STELLAR 150 RESMED con humidificador y batería — U$S 7.342 (≈ $12.114.300) (etapas avanzadas)
+• STELLAR 150 RESMED con humidificador y batería — U$S 7.342 (≈ $12.151.010) (etapas avanzadas)
 
 Adaptarse al BiPAP, paso a paso:
 
@@ -1148,13 +1148,13 @@ En enfermedades neuromusculares, saber cuándo comenzar a ventilar puede ser det
 
 ## Equipos para Esclerosis Lateral Amiotrófica
 
-- ![COUGH ASSIST — Asistente de Tos](https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg) COUGH ASSIST — Asistente de Tos — U$S 9.084 (≈ $14.988.600)
+- ![COUGH ASSIST — Asistente de Tos](https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg) COUGH ASSIST — Asistente de Tos — U$S 9.084 (≈ $15.034.020)
 
 - ![BiPAP BMC G3 (con FR y humidificador)](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) BiPAP BMC G3 (con FR y humidificador) — $1.300.000
 
-- ![STELLAR 150 RESMED (con humidificador y batería)](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) STELLAR 150 RESMED (con humidificador y batería) — U$S 7.342 (≈ $12.114.300)
+- ![STELLAR 150 RESMED (con humidificador y batería)](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) STELLAR 150 RESMED (con humidificador y batería) — U$S 7.342 (≈ $12.151.010)
 
-- ![Máscara Nasobucal DreamWear Philips](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) Máscara Nasobucal DreamWear Philips — U$S 157 (≈ $259.050)
+- ![Máscara Nasobucal DreamWear Philips](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) Máscara Nasobucal DreamWear Philips — U$S 157 (≈ $259.835)
 
 ## Preguntas frecuentes sobre Esclerosis Lateral Amiotrófica
 
@@ -1314,7 +1314,7 @@ El Cough Assist puede usarlo la familia en domicilio con entrenamiento previo. E
 
 Frecuencia de uso: según indicación médica, generalmente 2-3 sesiones/día de 5 ciclos cada una. En infecciones respiratorias, puede aumentarse la frecuencia.
 
-Precio referencia: U$S 9.084 (≈ $14.988.600)
+Precio referencia: U$S 9.084 (≈ $15.034.020)
 
 ## Máscaras Pediátricas y de Adultos para BiPAP
 
@@ -1323,13 +1323,13 @@ La elección correcta de la máscara es fundamental para la adherencia al tratam
 Máscaras pediátricas disponibles:
 
 👶 HSINER Cirri Mini — Máscara nasal pediátrica
-• Precio: U$S 105 (≈ $173.250)
+• Precio: U$S 105 (≈ $173.775)
 • Talles XS, S, M, L para niños desde recién nacidos
 • Diseño ergonómico adaptado al rostro pediátrico
 • Máxima comodidad para uso continuo
 
 🦒 Máscara Philips Wisp pediátrica (jirafa)
-• Precio: U$S 227 (≈ $374.550)
+• Precio: U$S 227 (≈ $375.685)
 • Diseño lúdico para facilitar la aceptación en niños
 • Talles infantiles
 
@@ -1337,7 +1337,7 @@ Máscaras de adultos para AME tipo 2 y 3:
 
 👃 Nasales: DreamWear (mínimo contacto), BMC N4, BMC N5a, RESMED AirFit N20
 😮 Nasobucales: DreamWear Full Face, BMC F6, RESMED AirFit F20/F30
-🌟 DreamWear (mínimo contacto nasal): U$S 153 (≈ $252.450)
+🌟 DreamWear (mínimo contacto nasal): U$S 153 (≈ $253.215)
 
 Importante: si la máscara actual no es cómoda, hay muchas alternativas. Trabajamos con interfaces de todos los tipos y talles. El incumplimiento del tratamiento muchas veces se debe a una máscara inadecuada.
 
@@ -1345,11 +1345,11 @@ Importante: si la máscara actual no es cómoda, hay muchas alternativas. Trabaj
 
 - ![BiPAP BMC G3 (con FR y humidificador)](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) BiPAP BMC G3 (con FR y humidificador) — $1.300.000
 
-- ![COUGH ASSIST — Asistente de Tos](https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg) COUGH ASSIST — Asistente de Tos — U$S 9.084 (≈ $14.988.600)
+- ![COUGH ASSIST — Asistente de Tos](https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg) COUGH ASSIST — Asistente de Tos — U$S 9.084 (≈ $15.034.020)
 
-- ![Máscara Nasal DreamWear (talles S/M/L)](https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg) Máscara Nasal DreamWear (talles S/M/L) — U$S 153 (≈ $252.450)
+- ![Máscara Nasal DreamWear (talles S/M/L)](https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg) Máscara Nasal DreamWear (talles S/M/L) — U$S 153 (≈ $253.215)
 
-- ![Máscara Nasobucal DreamWear Philips](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) Máscara Nasobucal DreamWear Philips — U$S 157 (≈ $259.050)
+- ![Máscara Nasobucal DreamWear Philips](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) Máscara Nasobucal DreamWear Philips — U$S 157 (≈ $259.835)
 
 ## Preguntas frecuentes sobre Atrofia Muscular Espinal
 
@@ -1453,25 +1453,25 @@ Principales problemas respiratorios en PC:
 Trabajamos con máscaras para BiPAP y CPAP en todos los tipos y talles: nasales, nasobucales, de almohadillas y pediátricas. La elección correcta de la interfaz es fundamental: una máscara inadecuada puede arruinar el tratamiento aunque el equipo sea excelente.
 
 👃 Máscaras Nasales (cubren solo la nariz):
-• DreamWear Philips — Mínimo contacto — U$S 153 (≈ $252.450)
+• DreamWear Philips — Mínimo contacto — U$S 153 (≈ $253.215)
 • BMC N4 — Diseño ergonómico — Consultá precio
 • BMC N5a — Ultra-slim — Consultá precio
 • RESMED AirFit N20 — Sellado silicona suave — Consultá precio
 • YUWELL — Opción económica — Consultá precio
 
 😮 Máscaras Nasobucales / Full-Face (cubren nariz y boca):
-• DreamWear Full Face Philips — Mínimo contacto — U$S 157 (≈ $259.050)
+• DreamWear Full Face Philips — Mínimo contacto — U$S 157 (≈ $259.835)
 • BMC F6 — Amplia visibilidad — Consultá precio
 • RESMED AirFit F20 — Mayor sellado — Consultá precio
 • RESMED AirFit F30 — Mínimo contacto nasobucal — Consultá precio
 • YUWELL YF02 — Opción económica — Consultá precio
 
 👶 Máscaras Pediátricas:
-• HSINER Cirri Mini — Talles XS/S/M/L — U$S 105 (≈ $173.250)
-• Máscara Philips Wisp pediátrica (jirafa) — Diseño infantil — U$S 227 (≈ $374.550)
+• HSINER Cirri Mini — Talles XS/S/M/L — U$S 105 (≈ $173.775)
+• Máscara Philips Wisp pediátrica (jirafa) — Diseño infantil — U$S 227 (≈ $375.685)
 
 💰 Opción económica:
-• Máscara Nasal RESCOMF — U$S 35 (≈ $57.750)
+• Máscara Nasal RESCOMF — U$S 35 (≈ $57.925)
 
 Si la máscara que tenés no te resulta cómoda, o presenta escapes, presión en la piel o intolerancia, tenemos alternativas para encontrar la indicada.
 
@@ -1548,22 +1548,22 @@ Beneficios en PC:
 ✅ Puede usarlo la familia en domicilio con entrenamiento
 ✅ Mejora el bienestar general del paciente
 
-Precio referencia: U$S 9.084 (≈ $14.988.600)
+Precio referencia: U$S 9.084 (≈ $15.034.020)
 Consultanos disponibilidad y opciones de financiación.
 
 ## Equipos para Parálisis Cerebral
 
 - ![BiPAP BMC G3 (con FR y humidificador)](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) BiPAP BMC G3 (con FR y humidificador) — $1.300.000
 
-- ![Máscara Nasal DreamWear (mínimo contacto)](https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg) Máscara Nasal DreamWear (mínimo contacto) — U$S 153 (≈ $252.450)
+- ![Máscara Nasal DreamWear (mínimo contacto)](https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg) Máscara Nasal DreamWear (mínimo contacto) — U$S 153 (≈ $253.215)
 
-- ![Máscara Nasobucal DreamWear Philips](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) Máscara Nasobucal DreamWear Philips — U$S 157 (≈ $259.050)
+- ![Máscara Nasobucal DreamWear Philips](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) Máscara Nasobucal DreamWear Philips — U$S 157 (≈ $259.835)
 
-- ![Máscara Nasal RESCOMF CPAP/BIPAP](https://insersalud.com/artifacts/products/1751037583753-1000306949.jpg) Máscara Nasal RESCOMF CPAP/BIPAP — U$S 35 (≈ $57.750)
+- ![Máscara Nasal RESCOMF CPAP/BIPAP](https://insersalud.com/artifacts/products/1751037583753-1000306949.jpg) Máscara Nasal RESCOMF CPAP/BIPAP — U$S 35 (≈ $57.925)
 
-- ![Máscara Nasal Philips Wisp pediátrica (jirafa)](https://insersalud.com/artifacts/products/876bc618-e07c-4007-8341-8660f0226cb4.jpg) Máscara Nasal Philips Wisp pediátrica (jirafa) — U$S 227 (≈ $374.550)
+- ![Máscara Nasal Philips Wisp pediátrica (jirafa)](https://insersalud.com/artifacts/products/876bc618-e07c-4007-8341-8660f0226cb4.jpg) Máscara Nasal Philips Wisp pediátrica (jirafa) — U$S 227 (≈ $375.685)
 
-- ![COUGH ASSIST — Asistente de Tos](https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg) COUGH ASSIST — Asistente de Tos — U$S 9.084 (≈ $14.988.600)
+- ![COUGH ASSIST — Asistente de Tos](https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg) COUGH ASSIST — Asistente de Tos — U$S 9.084 (≈ $15.034.020)
 
 ## Preguntas frecuentes sobre Parálisis Cerebral
 
@@ -1738,7 +1738,7 @@ INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me
 
 ---
 title: "Alquiler de CPAP y AutoCPAP a Domicilio en Córdoba | INSER"
-description: "Alquilá un CPAP o AutoCPAP en Córdoba con entrega e instalación a domicilio en el día. Equipos ANMAT con máscara y humidificador, sin depósito."
+description: "Alquilá un CPAP o AutoCPAP en Córdoba con entrega e instalación a domicilio en el día. Equipos ANMAT con humidificador, sin depósito."
 url: https://insersalud.com/alquiler-cpap-cordoba
 canonical: https://insersalud.com/alquiler-cpap-cordoba
 author: "Lic. Sergio Giorda, Kinesiólogo y Fisioterapeuta, MP 2123 (director de INSER SALUD)"
@@ -1751,7 +1751,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 ![Alquiler de CPAP y AutoCPAP en Córdoba](https://insersalud.com/artifacts/products/resmed_airsense10_1.jpg)
 
-¿Necesitás un CPAP por un tiempo o querés probarlo antes de comprarlo? En INSER SALUD alquilamos CPAP y AutoCPAP en Córdoba con entrega e instalación a domicilio en el día. Equipos aprobados por ANMAT, con máscara, humidificador y soporte técnico incluidos.
+¿Necesitás un CPAP por un tiempo o querés probarlo antes de comprarlo? En INSER SALUD alquilamos CPAP y AutoCPAP en Córdoba con entrega e instalación a domicilio en el día. Equipos aprobados por ANMAT, con humidificador y soporte técnico incluidos. La máscara se cobra aparte y te ayudamos a elegirla.
 
 [Pedir precio de alquiler por WhatsApp](https://wa.me/5493512065320?text=Hola%2C%20quiero%20saber%20el%20precio%20del%20alquiler%20de%20un%20CPAP%20en%20C%C3%B3rdoba.)
 
@@ -1769,7 +1769,7 @@ El alquiler de CPAP es ideal para quienes fueron diagnosticados recién y quiere
 
 ## ¿Qué incluye?
 
-El alquiler incluye el equipo CPAP o AutoCPAP, la [máscara (nasal o nasobucal según tu caso)](https://insersalud.com/mascaras-cpap), el humidificador, la tubuladura, la instalación a domicilio y el seguimiento. Aparatología aprobada por ANMAT. Si más adelante querés comprar tu propio equipo, te asesoramos para pasar de alquiler a compra.
+El alquiler incluye el equipo CPAP o AutoCPAP, el humidificador, la tubuladura, la instalación a domicilio y el seguimiento. La [máscara (nasal o nasobucal según tu caso)](https://insersalud.com/mascaras-cpap) se cobra aparte, y te asesoramos para elegirla. Aparatología aprobada por ANMAT. Si más adelante querés comprar tu propio equipo, te asesoramos para pasar de alquiler a compra.
 
 ## Los primeros días con el equipo
 
@@ -1827,7 +1827,7 @@ El valor mensual depende del equipo y del plazo. Escribinos por WhatsApp y te pa
 
 ### ¿El alquiler incluye la máscara?
 
-Sí. El alquiler incluye la máscara, el humidificador y la tubuladura, además del equipo.
+No. El alquiler incluye el equipo, el humidificador y la tubuladura; la máscara se cobra aparte y te ayudamos a elegir el tipo y el talle.
 
 ### ¿Entregan a domicilio?
 
@@ -1847,7 +1847,7 @@ El equipo es transportable y podés llevarlo. Avisanos si vas a viajar para orie
 
 ### ¿Y si no me adapto al equipo?
 
-Antes de entregártelo te asesoramos para elegir la máscara adecuada, que es donde está la mayoría de los problemas de adaptación. Si aun así necesitás cambiar de máscara, la nueva se cobra aparte, pero primero te ayudamos a ajustar la que tenés. Justamente para eso sirve alquilar antes de comprar.
+Antes de entregártelo te asesoramos para elegir la máscara adecuada, que es donde está la mayoría de los problemas de adaptación. Si aun así necesitás cambiar de máscara, primero te ayudamos a ajustar la que tenés; si hace falta otra, también se cobra aparte. Justamente para eso sirve alquilar antes de comprar.
 
 ### ¿Trabajan con obras sociales o prepagas?
 
@@ -2625,7 +2625,7 @@ La indicación la define tu médico; nosotros te ayudamos a elegir el equipo cor
 
 ## Venta y alquiler con soporte
 
-Vendemos y alquilamos BiPAP en Córdoba con entrega e instalación a domicilio, configuración según tu prescripción, [máscara adecuada](https://insersalud.com/mascaras-cpap) y soporte técnico continuo. Aparatología aprobada por ANMAT con garantía. Si estás fuera de Córdoba, [comprá tu BiPAP con envío a todo el país](https://insersalud.com/comprar-bipap-argentina).
+Vendemos y alquilamos BiPAP en Córdoba con entrega e instalación a domicilio, configuración según tu prescripción, asesoramiento para elegir la [máscara adecuada](https://insersalud.com/mascaras-cpap) (se cobra aparte, tanto en la venta como en el alquiler) y soporte técnico continuo. Aparatología aprobada por ANMAT con garantía. Si estás fuera de Córdoba, [comprá tu BiPAP con envío a todo el país](https://insersalud.com/comprar-bipap-argentina).
 
 ## Evidencia científica: la ventilación no invasiva en EPOC y enfermedades neuromusculares
 
@@ -2649,7 +2649,7 @@ Esto vale tanto si comprás como si alquilás. Es la diferencia entre recibir un
 
 - ![BiPAP BMC G3 con frecuencia respiratoria y humidificador](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) [BiPAP BMC G3 con frecuencia respiratoria y humidificador](https://insersalud.com/producto/bipap-bmc-g3) — $1.300.000
 
-- ![Ventilador STELLAR 150 ResMed con humidificador y batería](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) Ventilador STELLAR 150 ResMed con humidificador y batería — U$S 7.342 (≈ $12.114.300)
+- ![Ventilador STELLAR 150 ResMed con humidificador y batería](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) Ventilador STELLAR 150 ResMed con humidificador y batería — U$S 7.342 (≈ $12.151.010)
 
 ## Preguntas frecuentes
 
@@ -2663,7 +2663,7 @@ El CPAP da una presión fija continua; el BiPAP da dos presiones (inhalación y 
 
 ### ¿Alquilan BiPAP?
 
-Sí, ofrecemos venta y alquiler de BiPAP en Córdoba con entrega a domicilio y soporte técnico.
+Sí, ofrecemos venta y alquiler de BiPAP en Córdoba con entrega a domicilio y soporte técnico. Tanto en la compra como en el alquiler, la máscara se cobra aparte, y te asesoramos para elegirla.
 
 ### ¿Sirve para EPOC y ELA?
 
@@ -3043,7 +3043,7 @@ Confirmá el precio del día y el plan de cuotas por WhatsApp antes de pagar.
 
 ## El CPAP no trae máscara: sumala al presupuesto
 
-Los CPAP y AutoCPAP que vendemos traen el equipo, el humidificador y la tubuladura, pero no la máscara: se compra aparte y la elegimos con vos según cómo respirás al dormir y el talle de tu cara. Cuando armes el presupuesto del tratamiento, sumá la [máscara](https://insersalud.com/mascaras-cpap). Es la pieza que más influye en que te adaptes: una máscara del tipo o del talle equivocado pierde aire y te despierta. En nuestro catálogo las nasales arrancan en U$S 35 (≈ $57.750) y la nasobucal BMC F6 sale U$S 124 (≈ $204.600).
+Los CPAP y AutoCPAP que vendemos traen el equipo, el humidificador y la tubuladura, pero no la máscara: se compra aparte y la elegimos con vos según cómo respirás al dormir y el talle de tu cara. Cuando armes el presupuesto del tratamiento, sumá la [máscara](https://insersalud.com/mascaras-cpap). Es la pieza que más influye en que te adaptes: una máscara del tipo o del talle equivocado pierde aire y te despierta. En nuestro catálogo las nasales arrancan en U$S 35 (≈ $57.925) y la nasobucal BMC F6 sale U$S 124 (≈ $205.220).
 
 Con el uso también se reponen los filtros, la almohadilla de la máscara y la tubuladura (la tubuladura universal sale $50.000). Conviene comprar el equipo donde después consigas esos repuestos sin tener que importarlos.
 
@@ -3154,7 +3154,7 @@ Depende de tu obra social o prepaga y de tu plan. Nosotros vendemos de forma par
 
 ### ¿El CPAP viene con máscara?
 
-No. El CPAP y el AutoCPAP se venden con humidificador y tubuladura, y la máscara se compra aparte. Te ayudamos a elegir el tipo y el talle: las nasales arrancan en U$S 35 (≈ $57.750) y la nasobucal BMC F6 sale U$S 124 (≈ $204.600). Si alquilás en Córdoba, el alquiler sí incluye la máscara.
+No. El CPAP y el AutoCPAP se venden con humidificador y tubuladura, y la máscara se compra aparte. Te ayudamos a elegir el tipo y el talle: las nasales arrancan en U$S 35 (≈ $57.925) y la nasobucal BMC F6 sale U$S 124 (≈ $205.220). En el alquiler en Córdoba la máscara también se cobra aparte.
 
 ### ¿Envían CPAP a todo el país?
 
@@ -3238,7 +3238,7 @@ Aparatología aprobada por ANMAT · Envío a todo el país · +500 pacientes · 
 
 Este es el precio del BiPAP de nuestro catálogo, con venta y envío a todo el país. Te lo mostramos antes de que preguntes.
 BiPAP BMC G3 con frecuencia respiratoria y humidificador: $1.300.000. Es un BiPAP S/T con modos CPAP, S, T y S/T, IPAP de 4 a 25 cm H₂O, EPAP de 4 a 20 cm H₂O, frecuencia respiratoria de respaldo de 4 a 40 rpm y humidificador calefactado integrado.
-Ventilador ResMed STELLAR 150 con humidificador y batería: U$S 7.342 (≈ $12.114.300) (precio de referencia). Es un ventilador de alta gama para dependencia ventilatoria de mayor complejidad, cuando lo indica el médico tratante: mirá el detalle en [ventilador ResMed STELLAR 150](https://insersalud.com/ventilador-stellar-150).
+Ventilador ResMed STELLAR 150 con humidificador y batería: U$S 7.342 (≈ $12.151.010) (precio de referencia). Es un ventilador de alta gama para dependencia ventilatoria de mayor complejidad, cuando lo indica el médico tratante: mirá el detalle en [ventilador ResMed STELLAR 150](https://insersalud.com/ventilador-stellar-150).
 
 Financiación: cuotas fijas con Banco Galicia en 3 (+17%), 6 (+29%) o 9 (+44%), con el recargo incluido en la cuota y sujeto a condiciones del banco.
 
@@ -3312,13 +3312,13 @@ En Córdoba la instalación la hace personal profesional en tu domicilio. Al res
 
 - ![BiPAP BMC G3 con frecuencia respiratoria y humidificador](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) [BiPAP BMC G3 con frecuencia respiratoria y humidificador](https://insersalud.com/producto/bipap-bmc-g3) — $1.300.000
 
-- ![Ventilador STELLAR 150 ResMed con humidificador y batería](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) Ventilador STELLAR 150 ResMed con humidificador y batería — U$S 7.342 (≈ $12.114.300)
+- ![Ventilador STELLAR 150 ResMed con humidificador y batería](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) Ventilador STELLAR 150 ResMed con humidificador y batería — U$S 7.342 (≈ $12.151.010)
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta un BiPAP en Argentina?
 
-En nuestro catálogo el BiPAP BMC G3 con frecuencia respiratoria y humidificador sale $1.300.000, con venta y envío a todo el país. Si el médico indicó un ventilador de mayor complejidad, el [ResMed STELLAR 150](https://insersalud.com/ventilador-stellar-150) tiene un precio de referencia de U$S 7.342 (≈ $12.114.300). El costo del envío depende del destino. Los precios se actualizan: confirmá el valor del día por WhatsApp.
+En nuestro catálogo el BiPAP BMC G3 con frecuencia respiratoria y humidificador sale $1.300.000, con venta y envío a todo el país. Si el médico indicó un ventilador de mayor complejidad, el [ResMed STELLAR 150](https://insersalud.com/ventilador-stellar-150) tiene un precio de referencia de U$S 7.342 (≈ $12.151.010). El costo del envío depende del destino. Los precios se actualizan: confirmá el valor del día por WhatsApp.
 
 ### ¿El envío del BiPAP tiene costo?
 
@@ -3676,15 +3676,15 @@ Todas nuestras máscaras son compatibles con equipos CPAP, AutoCPAP y BiPAP de c
 
 ## Precios de máscaras (referencia)
 
-Nasales: [RESCOMF multitalle](https://insersalud.com/producto/mascara-nasal-rescomf) U$S 35 (≈ $57.750) (la más económica de nuestro catálogo) · [BMC N4](https://insersalud.com/producto/mascara-nasal-bmc-n4) U$S 36 (≈ $59.400) · [BMC N5a sin apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n5a) U$S 60 (≈ $99.000) · [BMC multitalle](https://insersalud.com/producto/mascara-nasal-bmc-multitalle) U$S 89,50 (≈ $147.675) · [Philips DreamWear mínimo contacto](https://insersalud.com/producto/mascara-nasal-philips-dreamwear) U$S 153 (≈ $252.450) · [ResMed AirFit](https://insersalud.com/producto/mascara-nasal-resmed-airfit-minimo-contacto) U$S 157 (≈ $259.050) · [Almohadillas Yuwell YP-01](https://insersalud.com/producto/mascara-almohadillas-yuwell-yp-01) U$S 42 (≈ $69.300).
+Nasales: [RESCOMF multitalle](https://insersalud.com/producto/mascara-nasal-rescomf) U$S 35 (≈ $57.925) (la más económica de nuestro catálogo) · [BMC N4](https://insersalud.com/producto/mascara-nasal-bmc-n4) U$S 36 (≈ $59.580) · [BMC N5a sin apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n5a) U$S 60 (≈ $99.300) · [BMC multitalle](https://insersalud.com/producto/mascara-nasal-bmc-multitalle) U$S 89,50 (≈ $148.123) · [Philips DreamWear mínimo contacto](https://insersalud.com/producto/mascara-nasal-philips-dreamwear) U$S 153 (≈ $253.215) · [ResMed AirFit](https://insersalud.com/producto/mascara-nasal-resmed-airfit-minimo-contacto) U$S 157 (≈ $259.835) · [Almohadillas Yuwell YP-01](https://insersalud.com/producto/mascara-almohadillas-yuwell-yp-01) U$S 42 (≈ $69.510).
 
-Nasobucales (full face): [BMC F6 multitalle](https://insersalud.com/producto/mascara-nasobucal-bmc-f6) U$S 124 (≈ $204.600) (oferta, tan cómoda como la DreamWear) · [Philips DreamWear Full Face](https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear) U$S 157 (≈ $259.050) · [BMC F2 codo azul](https://insersalud.com/producto/mascara-buconasal-bmc-f2-codo-azul) SIN FUGA para respiradores de terapia intensiva $68.000 (oferta) · [Yuwell con apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-apoya-frente) U$S 52 (≈ $85.800) · [Yuwell YF02](https://insersalud.com/producto/mascara-buconasal-yuwell-yf02) U$S 55 (≈ $90.750) · [BMC F5A](https://insersalud.com/producto/mascara-buconasal-bmc-f5a) U$S 52 (≈ $85.800) · [ResMed AirFit F20](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f20) U$S 189,50 (≈ $312.675) · [AirFit F30](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f30) U$S 212 (≈ $349.800).
+Nasobucales (full face): [BMC F6 multitalle](https://insersalud.com/producto/mascara-nasobucal-bmc-f6) U$S 124 (≈ $205.220) (oferta, tan cómoda como la DreamWear) · [Philips DreamWear Full Face](https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear) U$S 157 (≈ $259.835) · [BMC F2 codo azul](https://insersalud.com/producto/mascara-buconasal-bmc-f2-codo-azul) SIN FUGA para respiradores de terapia intensiva $68.000 (oferta) · [Yuwell con apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-apoya-frente) U$S 52 (≈ $86.060) · [Yuwell YF02](https://insersalud.com/producto/mascara-buconasal-yuwell-yf02) U$S 55 (≈ $91.025) · [BMC F5A](https://insersalud.com/producto/mascara-buconasal-bmc-f5a) U$S 52 (≈ $86.060) · [ResMed AirFit F20](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f20) U$S 189,50 (≈ $313.623) · [AirFit F30](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f30) U$S 212 (≈ $350.860).
 
 Los precios se actualizan; confirmá el valor del día por WhatsApp.
 
 ## Máscaras pediátricas
 
-Contamos con línea pediátrica completa, algo poco frecuente en el país: HSINER Cirri Mini nasal XS/S/M/L (U$S 105 (≈ $173.250)), máscara Philips Wisp pediátrica con su diseño de jirafa (U$S 227 (≈ $374.550)) e Infant CPAP Kit neonatal tallas 00 a 5 (U$S 97 (≈ $160.050)). Fundamentales en AME, [parálisis cerebral](https://insersalud.com/patologia/paralisis-cerebral) y cuadros respiratorios pediátricos, siempre con indicación médica.
+Contamos con línea pediátrica completa, algo poco frecuente en el país: HSINER Cirri Mini nasal XS/S/M/L (U$S 105 (≈ $173.775)), máscara Philips Wisp pediátrica con su diseño de jirafa (U$S 227 (≈ $375.685)) e Infant CPAP Kit neonatal tallas 00 a 5 (U$S 97 (≈ $160.535)). Fundamentales en AME, [parálisis cerebral](https://insersalud.com/patologia/paralisis-cerebral) y cuadros respiratorios pediátricos, siempre con indicación médica.
 
 Si buscás específicamente para un chico, tenemos una página aparte con los tres modelos en detalle: [máscaras pediátricas para CPAP y BiPAP](https://insersalud.com/mascaras-pediatricas).
 
@@ -3696,17 +3696,17 @@ Enviamos repuestos y máscaras a todo el país, y por WhatsApp te confirmamos co
 
 ## Equipos relacionados
 
-- ![Máscara nasal RESCOMF multitalle (la más económica de nuestro catálogo)](https://insersalud.com/artifacts/products/1751037583753-1000306949.jpg) [Máscara nasal RESCOMF multitalle (la más económica de nuestro catálogo)](https://insersalud.com/producto/mascara-nasal-rescomf) — U$S 35 (≈ $57.750)
+- ![Máscara nasal RESCOMF multitalle (la más económica de nuestro catálogo)](https://insersalud.com/artifacts/products/1751037583753-1000306949.jpg) [Máscara nasal RESCOMF multitalle (la más económica de nuestro catálogo)](https://insersalud.com/producto/mascara-nasal-rescomf) — U$S 35 (≈ $57.925)
 
-- ![Máscara nasal Philips DreamWear — mínimo contacto](https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg) [Máscara nasal Philips DreamWear — mínimo contacto](https://insersalud.com/producto/mascara-nasal-philips-dreamwear) — U$S 153 (≈ $252.450)
+- ![Máscara nasal Philips DreamWear — mínimo contacto](https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg) [Máscara nasal Philips DreamWear — mínimo contacto](https://insersalud.com/producto/mascara-nasal-philips-dreamwear) — U$S 153 (≈ $253.215)
 
-- ![Máscara nasobucal BMC F6 multitalle (oferta)](https://insersalud.com/artifacts/products/bmc_f2_1.jpg) [Máscara nasobucal BMC F6 multitalle (oferta)](https://insersalud.com/producto/mascara-nasobucal-bmc-f6) — U$S 124 (≈ $204.600)
+- ![Máscara nasobucal BMC F6 multitalle (oferta)](https://insersalud.com/artifacts/products/bmc_f2_1.jpg) [Máscara nasobucal BMC F6 multitalle (oferta)](https://insersalud.com/producto/mascara-nasobucal-bmc-f6) — U$S 124 (≈ $205.220)
 
-- ![Máscara nasobucal Philips DreamWear Full Face](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) [Máscara nasobucal Philips DreamWear Full Face](https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear) — U$S 157 (≈ $259.050)
+- ![Máscara nasobucal Philips DreamWear Full Face](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) [Máscara nasobucal Philips DreamWear Full Face](https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear) — U$S 157 (≈ $259.835)
 
 - ![Máscara buconasal BMC F2 codo azul — SIN FUGA, para respiradores de terapia intensiva](https://insersalud.com/artifacts/products/bmc_f2_codo_azul_2.jpg) [Máscara buconasal BMC F2 codo azul — SIN FUGA, para respiradores de terapia intensiva](https://insersalud.com/producto/mascara-buconasal-bmc-f2-codo-azul) — $68.000
 
-- Máscaras pediátricas (Cirri Mini, Philips Wisp, Infant CPAP Kit) — desde U$S 97 (≈ $160.050)
+- Máscaras pediátricas (Cirri Mini, Philips Wisp, Infant CPAP Kit) — desde U$S 97 (≈ $160.535)
 
 - ![Tubuladura para CPAP / BiPAP](https://insersalud.com/artifacts/products/tubuladura_cpap_bipap.jpg) [Tubuladura para CPAP / BiPAP](https://insersalud.com/producto/tubuladura-cpap-bipap) — $50.000
 
@@ -3718,15 +3718,15 @@ En Córdoba Capital la entrega es sin cargo y en el día. Al resto del país el 
 
 ### ¿Qué máscara elijo si respiro por la boca?
 
-Una nasobucal (full face) que cubre nariz y boca: DreamWear Full Face (U$S 157 (≈ $259.050)), BMC F6 (U$S 124 (≈ $204.600)) o ResMed AirFit F20/F30. Si respirás por la nariz, una nasal alcanza y es más liviana.
+Una nasobucal (full face) que cubre nariz y boca: DreamWear Full Face (U$S 157 (≈ $259.835)), BMC F6 (U$S 124 (≈ $205.220)) o ResMed AirFit F20/F30. Si respirás por la nariz, una nasal alcanza y es más liviana.
 
 ### ¿Cuánto cuesta una máscara nasobucal?
 
-La nasobucal BMC F6 multitalle está en oferta a U$S 124 (≈ $204.600) y la Philips DreamWear Full Face sale U$S 157 (≈ $259.050), con envío a todo el país. La BMC F2 codo azul ($68.000) es sin fuga, para respiradores de terapia intensiva: no sirve para un CPAP o BiPAP domiciliario. Cuál te corresponde depende de tu equipo y de si respirás por la boca: te asesoramos por WhatsApp.
+La nasobucal BMC F6 multitalle está en oferta a U$S 124 (≈ $205.220) y la Philips DreamWear Full Face sale U$S 157 (≈ $259.835), con envío a todo el país. La BMC F2 codo azul ($68.000) es sin fuga, para respiradores de terapia intensiva: no sirve para un CPAP o BiPAP domiciliario. Cuál te corresponde depende de tu equipo y de si respirás por la boca: te asesoramos por WhatsApp.
 
 ### ¿Cuánto cuesta una máscara para CPAP?
 
-Desde U$S 35 (≈ $57.750) (nasal RESCOMF multitalle). La DreamWear de Philips está a U$S 153 (≈ $252.450) y las nasobucales desde U$S 52 (≈ $85.800). Enviamos a todo el país.
+Desde U$S 35 (≈ $57.925) (nasal RESCOMF multitalle). La DreamWear de Philips está a U$S 153 (≈ $253.215) y las nasobucales desde U$S 52 (≈ $86.060). Enviamos a todo el país.
 
 ### ¿Son compatibles con cualquier equipo CPAP o BiPAP?
 
@@ -3804,13 +3804,13 @@ Ese detalle no es decorativo, es la parte funcional del diseño: en un chico, qu
 
 Tiene armazón compacto y almohadilla de silicona hipoalergénica que apoya solo sobre la nariz, y es compatible con equipos de CPAP, AutoCPAP y BiPAP.
 
-Precio: U$S 227 (≈ $374.550), con envío a todo el país.
+Precio: U$S 227 (≈ $375.685), con envío a todo el país.
 
 ## Los otros dos modelos, y cuándo conviene cada uno
 
-HSINER Cirri Mini — nasal pediátrica en cuatro talles (XS, S, M y L). U$S 105 (≈ $173.250). Es la opción más accesible de la línea y la que da más margen para acertar el talle sin cambiar de modelo.
+HSINER Cirri Mini — nasal pediátrica en cuatro talles (XS, S, M y L). U$S 105 (≈ $173.775). Es la opción más accesible de la línea y la que da más margen para acertar el talle sin cambiar de modelo.
 
-Infant CPAP Kit neonatal — un kit con las tallas 00, 0, 1, 2, 3, 4 y 5, para neonatos, lactantes y niños. Desde U$S 97 (≈ $160.050). Es la respuesta cuando el paciente es muy chico y ninguna máscara nasal común le sirve.
+Infant CPAP Kit neonatal — un kit con las tallas 00, 0, 1, 2, 3, 4 y 5, para neonatos, lactantes y niños. Desde U$S 97 (≈ $160.535). Es la respuesta cuando el paciente es muy chico y ninguna máscara nasal común le sirve.
 
 Las tres son compatibles con equipos de CPAP, AutoCPAP y BiPAP. Antes de comprar te confirmamos por WhatsApp que la máscara le entre a tu equipo.
 
@@ -3840,11 +3840,11 @@ Enviamos repuestos y máscaras a todo el país, y por WhatsApp te confirmamos la
 
 ## Equipos relacionados
 
-- ![Máscara Nasal Pediátrica Philips Wisp (la de la jirafa)](https://insersalud.com/artifacts/products/876bc618-e07c-4007-8341-8660f0226cb4.jpg) [Máscara Nasal Pediátrica Philips Wisp (la de la jirafa)](https://insersalud.com/producto/mascara-pediatrica-philips-wisp) — U$S 227 (≈ $374.550)
+- ![Máscara Nasal Pediátrica Philips Wisp (la de la jirafa)](https://insersalud.com/artifacts/products/876bc618-e07c-4007-8341-8660f0226cb4.jpg) [Máscara Nasal Pediátrica Philips Wisp (la de la jirafa)](https://insersalud.com/producto/mascara-pediatrica-philips-wisp) — U$S 227 (≈ $375.685)
 
-- ![Máscara Nasal Pediátrica HSINER Cirri Mini (XS/S/M/L)](https://insersalud.com/artifacts/products/0714643b-30ed-48d5-bf66-1d41dbfd5805.jpg) [Máscara Nasal Pediátrica HSINER Cirri Mini (XS/S/M/L)](https://insersalud.com/producto/mascara-pediatrica-hsiner-cirri-mini) — U$S 105 (≈ $173.250)
+- ![Máscara Nasal Pediátrica HSINER Cirri Mini (XS/S/M/L)](https://insersalud.com/artifacts/products/0714643b-30ed-48d5-bf66-1d41dbfd5805.jpg) [Máscara Nasal Pediátrica HSINER Cirri Mini (XS/S/M/L)](https://insersalud.com/producto/mascara-pediatrica-hsiner-cirri-mini) — U$S 105 (≈ $173.775)
 
-- ![Infant CPAP Kit neonatal (tallas 00 a 5)](https://insersalud.com/artifacts/products/7ed94670-d1a4-4454-8f1a-71ce4cf90af6.jpg) [Infant CPAP Kit neonatal (tallas 00 a 5)](https://insersalud.com/producto/infant-cpap-kit-neonatal) — U$S 97 (≈ $160.050)
+- ![Infant CPAP Kit neonatal (tallas 00 a 5)](https://insersalud.com/artifacts/products/7ed94670-d1a4-4454-8f1a-71ce4cf90af6.jpg) [Infant CPAP Kit neonatal (tallas 00 a 5)](https://insersalud.com/producto/infant-cpap-kit-neonatal) — U$S 97 (≈ $160.535)
 
 - ![Tubuladura para CPAP / BiPAP (repuesto universal)](https://insersalud.com/artifacts/products/tubuladura_cpap_bipap.jpg) [Tubuladura para CPAP / BiPAP (repuesto universal)](https://insersalud.com/producto/tubuladura-cpap-bipap) — $50.000
 
@@ -3860,7 +3860,7 @@ No es recomendable. La cara de un chico tiene proporciones distintas, no es una 
 
 ### ¿Cuál es la máscara pediátrica más elegida?
 
-La Philips Wisp, que viene con la funda estampada de jirafa (U$S 227 (≈ $374.550)). Ese diseño ayuda a que el chico la acepte, que es la mitad del tratamiento. También tenemos la HSINER Cirri Mini (U$S 105 (≈ $173.250)) y el Infant CPAP Kit neonatal (desde U$S 97 (≈ $160.050)).
+La Philips Wisp, que viene con la funda estampada de jirafa (U$S 227 (≈ $375.685)). Ese diseño ayuda a que el chico la acepte, que es la mitad del tratamiento. También tenemos la HSINER Cirri Mini (U$S 105 (≈ $173.775)) y el Infant CPAP Kit neonatal (desde U$S 97 (≈ $160.535)).
 
 ### ¿Tienen máscaras para bebés y recién nacidos?
 
@@ -3939,8 +3939,8 @@ Para demanda muy alta, se pueden combinar dos equipos o complementar con tubos d
 ## Complementos: ventilación, máscaras e insumos
 
 BiPAP BMC G3 con frecuencia respiratoria ($1.300.000) para ventilación no invasiva en sesiones y titulación.
-Ventilador ResMed STELLAR 150 (U$S 7.342 (≈ $12.114.300)) para soporte ventilatorio invasivo/no invasivo de mayor complejidad.
-Máscaras nasales y nasobucales en todos los talles (desde U$S 35 (≈ $57.750)), incluida línea pediátrica, e insumos de reposición: tubuladuras, filtros y cánulas.
+Ventilador ResMed STELLAR 150 (U$S 7.342 (≈ $12.151.010)) para soporte ventilatorio invasivo/no invasivo de mayor complejidad.
+Máscaras nasales y nasobucales en todos los talles (desde U$S 35 (≈ $57.925)), incluida línea pediátrica, e insumos de reposición: tubuladuras, filtros y cánulas.
 
 ## Compra institucional
 
@@ -3954,7 +3954,7 @@ Para los pacientes de mayor demanda, el concentrador de alto flujo es el que da 
 
 Donde el requerimiento de flujo es menor, un estacionario de 5 L/min cubre y baja bastante la inversión: el BMC estacionario está a $999.000, con flujo de 0,5 a 5 L/min, pureza ≥93%, uso continuo y 2 años de garantía. Trae medidor de oxígeno integrado y display digital de pureza, flujo y horas, dos cosas que en una institución sirven para verificar la concentración entregada y llevar el control del mantenimiento.
 
-El esquema habitual es mixto: uno o dos equipos de alto flujo para los pacientes de alta demanda y estacionarios de 5 L para el resto. Como respaldo para salidas cortas y traslados, la mochila de oxígeno (tubo de 0,415 m³ con regulador, bolso y carga inicial, U$S 270 (≈ $445.500)) da entre 1 y 3 horas según el flujo.
+El esquema habitual es mixto: uno o dos equipos de alto flujo para los pacientes de alta demanda y estacionarios de 5 L para el resto. Como respaldo para salidas cortas y traslados, la mochila de oxígeno (tubo de 0,415 m³ con regulador, bolso y carga inicial, U$S 270 (≈ $446.850)) da entre 1 y 3 horas según el flujo.
 
 ## Qué preguntar antes de comprar equipamiento institucional
 
@@ -3972,7 +3972,7 @@ Un equipo que trabaja toda la jornada exige más que uno domiciliario. Estas son
 
 El equipo se compra una vez; las máscaras, las tubuladuras y los filtros se renuevan todo el tiempo. En un centro con rotación de pacientes, ese es el rubro que conviene tener resuelto de entrada.
 
-Nasales desde U$S 35 (≈ $57.750) (RESCOMF multitalle) y nasobucales desde U$S 52 (≈ $85.800) (Yuwell con apoya frente y BMC F5A); la BMC F6 multitalle está a U$S 124 (≈ $204.600). En pediátrico, la HSINER Cirri Mini en talles XS/S/M/L (U$S 105 (≈ $173.250)) y el Infant CPAP Kit con tallas 00 a 5 (U$S 97 (≈ $160.050)), una línea difícil de conseguir en el país. El listado completo con precios está en [máscaras para CPAP y BiPAP](https://insersalud.com/mascaras-cpap).
+Nasales desde U$S 35 (≈ $57.925) (RESCOMF multitalle) y nasobucales desde U$S 52 (≈ $86.060) (Yuwell con apoya frente y BMC F5A); la BMC F6 multitalle está a U$S 124 (≈ $205.220). En pediátrico, la HSINER Cirri Mini en talles XS/S/M/L (U$S 105 (≈ $173.775)) y el Infant CPAP Kit con tallas 00 a 5 (U$S 97 (≈ $160.535)), una línea difícil de conseguir en el país. El listado completo con precios está en [máscaras para CPAP y BiPAP](https://insersalud.com/mascaras-cpap).
 
 Como referencia de recambio: la almohadilla de silicona conviene renovarla cada 2 a 4 semanas y la máscara completa cada 6 a 12 meses, según uso e higiene. En una institución eso es lo que define el volumen de reposición.
 
@@ -3984,9 +3984,9 @@ La tubuladura de recambio para CPAP/BiPAP está a $50.000: 22 mm de diámetro es
 
 Si el centro también atiende sospecha de apnea del sueño, el polígrafo respiratorio permite hacer el estudio en el domicilio del paciente, sin laboratorio.
 
-El BMC YH-600B PRO (U$S 1.570 (≈ $2.590.500)) registra 4 canales: flujo aéreo nasal, ronquido, saturación de oxígeno y frecuencia cardíaca, con software de descarga y análisis para armar el informe. Es un equipo pensado para rotar entre pacientes: se entrega a la noche, se retira a la mañana y queda listo para el siguiente estudio.
+El BMC YH-600B PRO (U$S 1.570 (≈ $2.598.350)) registra 4 canales: flujo aéreo nasal, ronquido, saturación de oxígeno y frecuencia cardíaca, con software de descarga y análisis para armar el informe. Es un equipo pensado para rotar entre pacientes: se entrega a la noche, se retira a la mañana y queda listo para el siguiente estudio.
 
-También está la versión con 30 cánulas Luer Lock incluidas, a U$S 1.794 (≈ $2.960.100). La cánula es descartable y se cambia en cada estudio, así que sirve para arrancar sin depender de otra compra.
+También está la versión con 30 cánulas Luer Lock incluidas, a U$S 1.794 (≈ $2.969.070). La cánula es descartable y se cambia en cada estudio, así que sirve para arrancar sin depender de otra compra.
 
 La capacitación de uso del equipo y del software está incluida (presencial en Córdoba, guiada a distancia en el resto del país) y la interpretación del estudio la hace el médico. El detalle completo está en [comprar polígrafo respiratorio](https://insersalud.com/comprar-poligrafo-argentina).
 
@@ -3996,9 +3996,9 @@ La capacitación de uso del equipo y del software está incluida (presencial en 
 
 - ![BiPAP BMC G3 con frecuencia respiratoria](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) BiPAP BMC G3 con frecuencia respiratoria — $1.300.000
 
-- ![Ventilador ResMed STELLAR 150](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) Ventilador ResMed STELLAR 150 — U$S 7.342 (≈ $12.114.300)
+- ![Ventilador ResMed STELLAR 150](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) Ventilador ResMed STELLAR 150 — U$S 7.342 (≈ $12.151.010)
 
-- Máscaras e insumos de reposición — desde U$S 35 (≈ $57.750)
+- Máscaras e insumos de reposición — desde U$S 35 (≈ $57.925)
 
 ## Preguntas frecuentes
 
@@ -4032,7 +4032,7 @@ Depende de cuántos pacientes trabajen en simultáneo y de los flujos que indiqu
 
 ### ¿Se puede sumar el estudio del sueño al centro?
 
-Sí. El polígrafo respiratorio BMC YH-600B PRO (U$S 1.570 (≈ $2.590.500)) registra 4 canales — flujo aéreo nasal, ronquido, saturación de oxígeno y frecuencia cardíaca — con software de descarga y análisis para el informe, y el paciente duerme en su casa. También hay una versión con 30 cánulas Luer Lock incluidas por U$S 1.794 (≈ $2.960.100). La capacitación de uso del equipo y del software está incluida (presencial en Córdoba, guiada a distancia en el resto del país); la interpretación del estudio la hace el médico.
+Sí. El polígrafo respiratorio BMC YH-600B PRO (U$S 1.570 (≈ $2.598.350)) registra 4 canales — flujo aéreo nasal, ronquido, saturación de oxígeno y frecuencia cardíaca — con software de descarga y análisis para el informe, y el paciente duerme en su casa. También hay una versión con 30 cánulas Luer Lock incluidas por U$S 1.794 (≈ $2.969.070). La capacitación de uso del equipo y del software está incluida (presencial en Córdoba, guiada a distancia en el resto del país); la interpretación del estudio la hace el médico.
 
 ### ¿Trabajan con obras sociales o prepagas?
 
@@ -4104,8 +4104,8 @@ Los dos modelos que vendemos, el GCE Zen-O y el Philips SimplyGo, tienen los dos
 
 ## Modelos y precios
 
-GCE Zen-O — U$S 3.747 (≈ $6.182.550): premium europeo, pulso y flujo continuo de 0,5 a 2 L/min, 2 baterías + carro, homologado para vuelos.
-Philips SimplyGo — U$S 3.887 (≈ $6.413.550): continuo + pulso, apto vuelos.
+GCE Zen-O — U$S 3.747 (≈ $6.201.285): premium europeo, pulso y flujo continuo de 0,5 a 2 L/min, 2 baterías + carro, homologado para vuelos.
+Philips SimplyGo — U$S 3.887 (≈ $6.432.985): continuo + pulso, apto vuelos.
 
 Precios de referencia; confirmá el valor del día por WhatsApp.
 
@@ -4139,7 +4139,7 @@ Muchos pacientes combinan los dos equipos: un concentrador estacionario para las
 
 El motivo es técnico. En modo pulso el portátil entrega oxígeno en demanda, cuando detecta la inspiración; en flujo continuo llega hasta 2 L/min y la batería dura menos. Para flujos continuos más altos o para el uso nocturno se recomienda complementar con un [concentrador estacionario](https://insersalud.com/comprar-concentrador-oxigeno-argentina), que entrega flujo constante y está pensado para funcionar de forma continua, de día y de noche. El BMC estacionario, por ejemplo, va de 0,5 a 5 L/min y está $999.000.
 
-Para salidas cortas hay además una opción más económica que un portátil: la mochila de oxígeno, con tubo, regulador, bolso y carga inicial, a U$S 270 (≈ $445.500). Pesa alrededor de 1,8 kg y rinde entre 1 y 3 horas según el flujo, así que sirve para un trámite o un turno médico, no para una jornada completa.
+Para salidas cortas hay además una opción más económica que un portátil: la mochila de oxígeno, con tubo, regulador, bolso y carga inicial, a U$S 270 (≈ $446.850). Pesa alrededor de 1,8 kg y rinde entre 1 y 3 horas según el flujo, así que sirve para un trámite o un turno médico, no para una jornada completa.
 
 Decinos cuántas horas por día te indicaron y cuántas de esas estás fuera de casa: con esos dos datos armamos la combinación que te sirve, sin que compres de más.
 
@@ -4155,9 +4155,9 @@ Respondemos por WhatsApp todos los días, también fines de semana.
 
 ## Equipos relacionados
 
-- ![GCE Zen-O (2 baterías + carro, apto vuelos)](https://insersalud.com/artifacts/products/47b7a3ad-17b0-41c1-a9a9-0b26530f595e.jpg) [GCE Zen-O (2 baterías + carro, apto vuelos)](https://insersalud.com/producto/gce-zen-o) — U$S 3.747 (≈ $6.182.550)
+- ![GCE Zen-O (2 baterías + carro, apto vuelos)](https://insersalud.com/artifacts/products/47b7a3ad-17b0-41c1-a9a9-0b26530f595e.jpg) [GCE Zen-O (2 baterías + carro, apto vuelos)](https://insersalud.com/producto/gce-zen-o) — U$S 3.747 (≈ $6.201.285)
 
-- ![Philips SimplyGo (continuo + pulso)](https://insersalud.com/artifacts/products/e5627e6c-819d-40b2-8c96-9d96340f5ebc.jpg) [Philips SimplyGo (continuo + pulso)](https://insersalud.com/producto/philips-simplygo) — U$S 3.887 (≈ $6.413.550)
+- ![Philips SimplyGo (continuo + pulso)](https://insersalud.com/artifacts/products/e5627e6c-819d-40b2-8c96-9d96340f5ebc.jpg) [Philips SimplyGo (continuo + pulso)](https://insersalud.com/producto/philips-simplygo) — U$S 3.887 (≈ $6.432.985)
 
 ## Preguntas frecuentes
 
@@ -4167,7 +4167,7 @@ En Córdoba Capital la entrega es sin cargo y en el día. Al resto del país el 
 
 ### ¿Qué concentradores portátiles tienen y cuánto salen?
 
-El GCE Zen-O, con 2 baterías y carro, a U$S 3.747 (≈ $6.182.550), y el Philips SimplyGo, a U$S 3.887 (≈ $6.413.550). Los dos entregan pulso y flujo continuo de 0,5 a 2 L/min. Los dos son aptos para vuelos y tienen 3 años de garantía oficial.
+El GCE Zen-O, con 2 baterías y carro, a U$S 3.747 (≈ $6.201.285), y el Philips SimplyGo, a U$S 3.887 (≈ $6.432.985). Los dos entregan pulso y flujo continuo de 0,5 a 2 L/min. Los dos son aptos para vuelos y tienen 3 años de garantía oficial.
 
 ### ¿Puedo viajar en avión con un concentrador portátil?
 
@@ -4253,9 +4253,9 @@ SIEMPRE con prescripción y configuración indicada por el médico tratante: nos
 
 ## Precio y qué incluye
 
-Precio de referencia: U$S 7.342 (≈ $12.114.300) (consultá la cotización del día por WhatsApp). Incluye humidificador y batería interna. Aprobado por ANMAT, con garantía oficial del fabricante y acceso a servicio técnico y repuestos.
+Precio de referencia: U$S 7.342 (≈ $12.151.010) (consultá la cotización del día por WhatsApp). Incluye humidificador y batería interna. Aprobado por ANMAT, con garantía oficial del fabricante y acceso a servicio técnico y repuestos.
 
-Complementos habituales: Cough Assist (asistente de tos, U$S 9.084 (≈ $14.988.600)) para el manejo de secreciones en ELA/AME, y máscaras de ventilación no invasiva en todos los talles.
+Complementos habituales: Cough Assist (asistente de tos, U$S 9.084 (≈ $15.034.020)) para el manejo de secreciones en ELA/AME, y máscaras de ventilación no invasiva en todos los talles.
 
 ## Compra con acompañamiento
 
@@ -4273,7 +4273,7 @@ Los modos, las presiones y las horas de uso los define el médico tratante, siem
 
 ## STELLAR 150 o BiPAP: cómo se decide
 
-Es la pregunta que ordena la compra, porque entre las dos opciones hay una diferencia de precio grande: el [BiPAP BMC G3](https://insersalud.com/bipap-cordoba) está en $1.300.000 y el STELLAR 150 en U$S 7.342 (≈ $12.114.300).
+Es la pregunta que ordena la compra, porque entre las dos opciones hay una diferencia de precio grande: el [BiPAP BMC G3](https://insersalud.com/bipap-cordoba) está en $1.300.000 y el STELLAR 150 en U$S 7.342 (≈ $12.151.010).
 
 En números: el G3 trabaja con modos CPAP, S, T y S/T, llega hasta 25 cm H₂O de IPAP y 20 de EPAP, con frecuencia respiratoria de respaldo de 4 a 40 rpm, y está indicado en EPOC, enfermedades neuromusculares e hipoventilación. El STELLAR 150 suma modos (PAC e iVAPS además de CPAP, S, ST y T), llega hasta 40 cm H₂O, trae humidificador H4i y batería interna, y su uso previsto es continuo, de día y de noche, en adultos y pediátricos, con indicación en ELA, AME, fibrosis y EPOC severa.
 
@@ -4293,7 +4293,7 @@ Una aclaración para que no te lleves una sorpresa. Dos horas son una autonomía
 
 Con un ventilador la interfaz no es un detalle de confort, es parte del circuito. Hay dos familias de máscaras y no son intercambiables.
 
-Las máscaras ventiladas tienen orificios de fuga controlada (puertos de exhalación) y son las que corresponden a un CPAP o BiPAP domiciliario estándar: la BMC F6 multitalle a U$S 124 (≈ $204.600) o las DreamWear de Philips, entre otras.
+Las máscaras ventiladas tienen orificios de fuga controlada (puertos de exhalación) y son las que corresponden a un CPAP o BiPAP domiciliario estándar: la BMC F6 multitalle a U$S 124 (≈ $205.220) o las DreamWear de Philips, entre otras.
 
 Las máscaras no ventiladas no tienen puertos de exhalación y se reconocen por el codo azul. Son la interfaz correcta para respiradores de terapia intensiva y para ventilación no invasiva con circuito de doble rama o válvula espiratoria, donde la exhalación se maneja por el circuito y no por la máscara. En nuestro catálogo es la BMC F2 codo azul, a $68.000, con conexión estándar de 22 mm.
 
@@ -4301,13 +4301,13 @@ Cuál de las dos corresponde depende del circuito con el que se configure el equ
 
 ## Equipos relacionados
 
-- ![Ventilador ResMed STELLAR 150 (humidificador + batería)](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) Ventilador ResMed STELLAR 150 (humidificador + batería) — U$S 7.342 (≈ $12.114.300)
+- ![Ventilador ResMed STELLAR 150 (humidificador + batería)](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) Ventilador ResMed STELLAR 150 (humidificador + batería) — U$S 7.342 (≈ $12.151.010)
 
-- ![Cough Assist — asistente de tos (complemento ELA/AME)](https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg) Cough Assist — asistente de tos (complemento ELA/AME) — U$S 9.084 (≈ $14.988.600)
+- ![Cough Assist — asistente de tos (complemento ELA/AME)](https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg) Cough Assist — asistente de tos (complemento ELA/AME) — U$S 9.084 (≈ $15.034.020)
 
 - ![BiPAP BMC G3 con frecuencia respiratoria (alternativa no invasiva)](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) BiPAP BMC G3 con frecuencia respiratoria (alternativa no invasiva) — $1.300.000
 
-- Máscaras de ventilación no invasiva — desde U$S 35 (≈ $57.750)
+- Máscaras de ventilación no invasiva — desde U$S 35 (≈ $57.925)
 
 ## Preguntas frecuentes
 
@@ -4321,7 +4321,7 @@ Sí, soporta ambas: por traqueostomía (invasiva) y por máscara (no invasiva), 
 
 ### ¿Cuánto cuesta el STELLAR 150 en Argentina?
 
-Precio de referencia U$S 7.342 (≈ $12.114.300), con humidificador y batería interna incluidos. Confirmá la cotización del día por WhatsApp. Aprobado por ANMAT, con garantía oficial del fabricante.
+Precio de referencia U$S 7.342 (≈ $12.151.010), con humidificador y batería interna incluidos. Confirmá la cotización del día por WhatsApp. Aprobado por ANMAT, con garantía oficial del fabricante.
 
 ### ¿Necesito prescripción médica?
 
@@ -4409,7 +4409,7 @@ Es un equipo robusto pensado para rotar entre pacientes: se entrega a la noche, 
 
 ## Precio y compra
 
-Precio de referencia: U$S 1.570 (≈ $2.590.500) (consultá la cotización del día por WhatsApp). Aprobado por ANMAT, con garantía oficial del fabricante.
+Precio de referencia: U$S 1.570 (≈ $2.598.350) (consultá la cotización del día por WhatsApp). Aprobado por ANMAT, con garantía oficial del fabricante.
 
 Enviamos a todo el país, con capacitación de uso y del software incluida (presencial en Córdoba, guiada a distancia en el resto del país), y quedamos como soporte técnico permanente. Emitimos factura y presupuesto formal para instituciones.
 
@@ -4423,17 +4423,17 @@ El polígrafo se puede comprar solo o con 30 cánulas Luer Lock incluidas.
 
 La cánula es el insumo descartable que va en cada estudio: se cambia por paciente, así que si vas a empezar a hacer estudios de entrada, la opción con 30 unidades te evita tener que conseguirlas por separado en las primeras semanas.
 
-El equipo solo cuesta U$S 1.570 (≈ $2.590.500). La versión con las 30 cánulas Luer Lock incluidas cuesta U$S 1.794 (≈ $2.960.100). Consultanos por WhatsApp y te confirmamos el valor en pesos del día.
+El equipo solo cuesta U$S 1.570 (≈ $2.598.350). La versión con las 30 cánulas Luer Lock incluidas cuesta U$S 1.794 (≈ $2.969.070). Consultanos por WhatsApp y te confirmamos el valor en pesos del día.
 
 ## Equipos relacionados
 
-- ![Polígrafo BMC YH-600B PRO (4 canales + software)](https://insersalud.com/artifacts/products/1752508033704-poligrafobmc.jpg) Polígrafo BMC YH-600B PRO (4 canales + software) — U$S 1.570 (≈ $2.590.500)
+- ![Polígrafo BMC YH-600B PRO (4 canales + software)](https://insersalud.com/artifacts/products/1752508033704-poligrafobmc.jpg) Polígrafo BMC YH-600B PRO (4 canales + software) — U$S 1.570 (≈ $2.598.350)
 
 - ![CPAP BMC G2S (tratamiento post-diagnóstico)](https://insersalud.com/artifacts/products/1752160942319-bmcg2.2.jpg) CPAP BMC G2S (tratamiento post-diagnóstico) — $520.000
 
 - ![CPAP ResMed AirSense 10 (equipo completo)](https://insersalud.com/artifacts/products/resmed_airsense10_3.jpg) CPAP ResMed AirSense 10 (equipo completo) — $974.000
 
-- ![Polígrafo BMC YH-600B PRO + 30 cánulas Luer Lock](https://insersalud.com/artifacts/products/1752508033704-poligrafobmc.jpg) Polígrafo BMC YH-600B PRO + 30 cánulas Luer Lock — U$S 1.794 (≈ $2.960.100)
+- ![Polígrafo BMC YH-600B PRO + 30 cánulas Luer Lock](https://insersalud.com/artifacts/products/1752508033704-poligrafobmc.jpg) Polígrafo BMC YH-600B PRO + 30 cánulas Luer Lock — U$S 1.794 (≈ $2.969.070)
 
 ## Preguntas frecuentes
 
@@ -4455,7 +4455,7 @@ En esta página vendemos el equipo, para profesionales y centros. Si lo que busc
 
 ### ¿Cuánto cuesta el polígrafo?
 
-Precio de referencia U$S 1.570 (≈ $2.590.500), aprobado por ANMAT y con garantía oficial del fabricante. Confirmá la cotización del día por WhatsApp. Emitimos factura para instituciones.
+Precio de referencia U$S 1.570 (≈ $2.598.350), aprobado por ANMAT y con garantía oficial del fabricante. Confirmá la cotización del día por WhatsApp. Emitimos factura para instituciones.
 
 ### ¿Incluye capacitación?
 
@@ -4463,7 +4463,7 @@ Sí: capacitación de uso del equipo y del software, presencial en Córdoba o gu
 
 ### ¿El polígrafo viene con cánulas?
 
-Hay dos opciones: el equipo solo, o el equipo con 30 cánulas Luer Lock incluidas por U$S 1.794 (≈ $2.960.100). La cánula es descartable y se cambia en cada estudio, así que la versión con insumos sirve para arrancar sin depender de otra compra.
+Hay dos opciones: el equipo solo, o el equipo con 30 cánulas Luer Lock incluidas por U$S 1.794 (≈ $2.969.070). La cánula es descartable y se cambia en cada estudio, así que la versión con insumos sirve para arrancar sin depender de otra compra.
 
 ### ¿Trabajan con obras sociales o prepagas?
 
@@ -4525,13 +4525,13 @@ Los consensos internacionales de cuidado respiratorio en enfermedades neuromuscu
 
 ## Precio y compra
 
-Precio de referencia: U$S 9.084 (≈ $14.988.600) (consultá la cotización del día por WhatsApp). Aprobado por ANMAT, con garantía oficial del fabricante.
+Precio de referencia: U$S 9.084 (≈ $15.034.020) (consultá la cotización del día por WhatsApp). Aprobado por ANMAT, con garantía oficial del fabricante.
 
 Enviamos a todo el país y capacitamos a la familia y a los cuidadores en el uso seguro del equipo (presencial en Córdoba, guiada a distancia en el resto del país). Entregamos presupuesto formal y factura para gestionar el reintegro o la cobertura con la obra social.
 
 ## El circuito completo para el paciente neuromuscular
 
-El Cough Assist suele combinarse con ventilación no invasiva: BiPAP con frecuencia respiratoria de respaldo ($1.300.000) en etapas iniciales, o ventilador ResMed STELLAR 150 (U$S 7.342 (≈ $12.114.300)) cuando la dependencia ventilatoria es mayor, más las máscaras adecuadas en cada etapa, incluida la línea pediátrica para AME. Podemos equipar el cuidado respiratorio completo con un solo proveedor.
+El Cough Assist suele combinarse con ventilación no invasiva: BiPAP con frecuencia respiratoria de respaldo ($1.300.000) en etapas iniciales, o ventilador ResMed STELLAR 150 (U$S 7.342 (≈ $12.151.010)) cuando la dependencia ventilatoria es mayor, más las máscaras adecuadas en cada etapa, incluida la línea pediátrica para AME. Podemos equipar el cuidado respiratorio completo con un solo proveedor.
 
 ## Cuándo se indica: los valores que mira el equipo médico
 
@@ -4565,13 +4565,13 @@ Es habitual que el asistente de tos se combine con ventilación no invasiva. Si 
 
 ## Equipos relacionados
 
-- ![Cough Assist — asistente de tos mecánico](https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg) Cough Assist — asistente de tos mecánico — U$S 9.084 (≈ $14.988.600)
+- ![Cough Assist — asistente de tos mecánico](https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg) Cough Assist — asistente de tos mecánico — U$S 9.084 (≈ $15.034.020)
 
 - ![BiPAP BMC G3 con frecuencia respiratoria](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) BiPAP BMC G3 con frecuencia respiratoria — $1.300.000
 
-- ![Ventilador ResMed STELLAR 150](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) Ventilador ResMed STELLAR 150 — U$S 7.342 (≈ $12.114.300)
+- ![Ventilador ResMed STELLAR 150](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) Ventilador ResMed STELLAR 150 — U$S 7.342 (≈ $12.151.010)
 
-- Máscaras de ventilación (adultos y pediátricas) — desde U$S 35 (≈ $57.750)
+- Máscaras de ventilación (adultos y pediátricas) — desde U$S 35 (≈ $57.925)
 
 ## Preguntas frecuentes
 
@@ -4589,7 +4589,7 @@ Para tos débil o ineficaz por enfermedades neuromusculares: ELA, AME, distrofia
 
 ### ¿Cuánto cuesta el Cough Assist en Argentina?
 
-Precio de referencia U$S 9.084 (≈ $14.988.600), aprobado por ANMAT, con garantía oficial del fabricante. Confirmá la cotización del día por WhatsApp. Entregamos presupuesto y factura para el reintegro de la obra social.
+Precio de referencia U$S 9.084 (≈ $15.034.020), aprobado por ANMAT, con garantía oficial del fabricante. Confirmá la cotización del día por WhatsApp. Entregamos presupuesto y factura para el reintegro de la obra social.
 
 ### ¿La familia puede aprender a usarlo?
 
@@ -4689,9 +4689,9 @@ La instalación la hace personal profesional especializado. Te muestra cómo col
 
 ## Alquiler o compra
 
-Alquilar conviene al salir de una internación, mientras la obra social gestiona su propio equipo, o cuando el médico todavía está definiendo el tratamiento. En el alquiler en Córdoba el soporte técnico está incluido durante todo el período. Por la máscara, consultanos al pedir la cotización.
+Alquilar conviene al salir de una internación, mientras la obra social gestiona su propio equipo, o cuando el médico todavía está definiendo el tratamiento. En el alquiler en Córdoba el soporte técnico está incluido durante todo el período. En el alquiler, la máscara se cobra aparte, sea BiPAP o ventilador.
 
-Comprar conviene cuando la VNI es un tratamiento de largo plazo. El BiPAP BMC G3 con frecuencia respiratoria está en $1.300.000, con cuotas fijas con Banco Galicia. La máscara se compra aparte: las buconasales arrancan en U$S 52 (≈ $85.800). Si estás fuera de Córdoba, [comprá tu BiPAP con envío a todo el país](https://insersalud.com/comprar-bipap-argentina).
+Comprar conviene cuando la VNI es un tratamiento de largo plazo. El BiPAP BMC G3 con frecuencia respiratoria está en $1.300.000, con cuotas fijas con Banco Galicia. La máscara se compra aparte: las buconasales arrancan en U$S 52 (≈ $86.060). Si estás fuera de Córdoba, [comprá tu BiPAP con envío a todo el país](https://insersalud.com/comprar-bipap-argentina).
 
 Atendemos de 8 a 20 todos los días. No somos un servicio de emergencias: ante una falta de aire grave o una urgencia, llamá al servicio de emergencias de tu zona.
 
@@ -4699,9 +4699,9 @@ Atendemos de 8 a 20 todos los días. No somos un servicio de emergencias: ante u
 
 - ![BiPAP BMC G3 con frecuencia respiratoria y humidificador](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) [BiPAP BMC G3 con frecuencia respiratoria y humidificador](https://insersalud.com/producto/bipap-bmc-g3) — $1.300.000
 
-- ![Ventilador ResMed STELLAR 150 con humidificador y batería](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) Ventilador ResMed STELLAR 150 con humidificador y batería — U$S 7.342 (≈ $12.114.300)
+- ![Ventilador ResMed STELLAR 150 con humidificador y batería](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) Ventilador ResMed STELLAR 150 con humidificador y batería — U$S 7.342 (≈ $12.151.010)
 
-- Máscaras buconasales para VNI — desde U$S 52 (≈ $85.800)
+- Máscaras buconasales para VNI — desde U$S 52 (≈ $86.060)
 
 - Alquiler de BiPAP o ventilador en Córdoba — consultar alquiler
 
@@ -4713,7 +4713,7 @@ Sí. Alquilamos BiPAP y ventiladores domiciliarios en Córdoba, con entrega e in
 
 ### ¿Qué necesito para empezar la VNI en casa?
 
-La indicación de tu médico con el modo y las presiones. Con eso te llevamos el equipo configurado, te ayudamos a elegir la máscara del talle correcto y te enseñamos a usarlo. En la compra, la máscara se suma aparte; en el alquiler, consultanos por la máscara al pedir la cotización.
+La indicación de tu médico con el modo y las presiones. Con eso te llevamos el equipo configurado, te ayudamos a elegir la máscara del talle correcto y te enseñamos a usarlo. Tanto si comprás como si alquilás el equipo, la máscara se cobra aparte.
 
 ### ¿La VNI es lo mismo que un CPAP?
 
@@ -4721,7 +4721,7 @@ No exactamente. El CPAP da una sola presión continua y se usa sobre todo en la 
 
 ### ¿Cuánto cuesta un equipo de VNI?
 
-Para comprar, el BiPAP BMC G3 con frecuencia respiratoria está en $1.300.000 y el ventilador ResMed STELLAR 150 en U$S 7.342 (≈ $12.114.300). El alquiler se cotiza por WhatsApp según el equipo y el plazo.
+Para comprar, el BiPAP BMC G3 con frecuencia respiratoria está en $1.300.000 y el ventilador ResMed STELLAR 150 en U$S 7.342 (≈ $12.151.010). El alquiler se cotiza por WhatsApp según el equipo y el plazo.
 
 ### ¿En cuánto tiempo lo instalan?
 
@@ -4793,13 +4793,13 @@ Lo que se busca es menos boca seca y menos despertares por fugas a la mañana, y
 
 ## Precios de máscaras buconasales
 
-Económicas: [BMC F5A sin apoya frente](https://insersalud.com/producto/mascara-buconasal-bmc-f5a) U$S 52 (≈ $85.800) · [Yuwell con apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-apoya-frente) U$S 52 (≈ $85.800) · [Yuwell YF02 sin apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-yf02) U$S 55 (≈ $90.750).
+Económicas: [BMC F5A sin apoya frente](https://insersalud.com/producto/mascara-buconasal-bmc-f5a) U$S 52 (≈ $86.060) · [Yuwell con apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-apoya-frente) U$S 52 (≈ $86.060) · [Yuwell YF02 sin apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-yf02) U$S 55 (≈ $91.025).
 
-Multitalle: [BMC F6](https://insersalud.com/producto/mascara-nasobucal-bmc-f6), en oferta, U$S 124 (≈ $204.600). No tiene apoya frente y la caja trae las tres almohadillas, S, M y L, así que no hace falta adivinar el talle.
+Multitalle: [BMC F6](https://insersalud.com/producto/mascara-nasobucal-bmc-f6), en oferta, U$S 124 (≈ $205.220). No tiene apoya frente y la caja trae las tres almohadillas, S, M y L, así que no hace falta adivinar el talle.
 
-Mínimo contacto: [Philips DreamWear Full Face](https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear) U$S 157 (≈ $259.050) · [ResMed AirFit F30](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f30) U$S 212 (≈ $349.800).
+Mínimo contacto: [Philips DreamWear Full Face](https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear) U$S 157 (≈ $259.835) · [ResMed AirFit F30](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f30) U$S 212 (≈ $350.860).
 
-Clásica ResMed: [ResMed AirFit F20](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f20) U$S 189,50 (≈ $312.675).
+Clásica ResMed: [ResMed AirFit F20](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f20) U$S 189,50 (≈ $313.623).
 
 Para terapia intensiva: [BMC F2 codo azul](https://insersalud.com/producto/mascara-buconasal-bmc-f2-codo-azul) $68.000 (oferta). Es SIN FUGA, solo para respiradores de terapia intensiva: no sirve para un CPAP, un BiPAP ni un ventilador domiciliario.
 
@@ -4819,25 +4819,25 @@ Si dudás entre dos talles, la BMC F6 trae las tres almohadillas en la caja. Por
 
 ## Compatibilidad, reposición y envío
 
-Todas usan la conexión estándar de 22 mm. Salvo la BMC F2 codo azul, que es sin fuga y solo para terapia intensiva, todas son ventiladas y sirven para CPAP, AutoCPAP y BiPAP de cualquier marca (BMC, ResMed, Philips, Yuwell y otras). Si comprás un CPAP, tené en cuenta que la máscara se compra aparte; en el alquiler de CPAP en Córdoba viene incluida.
+Todas usan la conexión estándar de 22 mm. Salvo la BMC F2 codo azul, que es sin fuga y solo para terapia intensiva, todas son ventiladas y sirven para CPAP, AutoCPAP y BiPAP de cualquier marca (BMC, ResMed, Philips, Yuwell y otras). Tené en cuenta que la máscara se cobra aparte, tanto si comprás como si alquilás el equipo.
 
 La almohadilla conviene renovarla cada 2 a 4 semanas y la máscara completa cada 6 a 12 meses, según uso e higiene. En Córdoba Capital la entrega es sin cargo y en el día; al resto del país el envío tiene costo y tarda de 3 a 7 días hábiles.
 
 ## Equipos relacionados
 
-- [Buconasal BMC F5A sin Apoya Frente (S/M/L)](https://insersalud.com/producto/mascara-buconasal-bmc-f5a) — U$S 52 (≈ $85.800)
+- [Buconasal BMC F5A sin Apoya Frente (S/M/L)](https://insersalud.com/producto/mascara-buconasal-bmc-f5a) — U$S 52 (≈ $86.060)
 
-- [Buconasal YUWELL con Apoya Frente CPAP/BiPAP](https://insersalud.com/producto/mascara-buconasal-yuwell-apoya-frente) — U$S 52 (≈ $85.800)
+- [Buconasal YUWELL con Apoya Frente CPAP/BiPAP](https://insersalud.com/producto/mascara-buconasal-yuwell-apoya-frente) — U$S 52 (≈ $86.060)
 
-- [Buconasal YUWELL YF02 sin Apoya Frente](https://insersalud.com/producto/mascara-buconasal-yuwell-yf02) — U$S 55 (≈ $90.750)
+- [Buconasal YUWELL YF02 sin Apoya Frente](https://insersalud.com/producto/mascara-buconasal-yuwell-yf02) — U$S 55 (≈ $91.025)
 
-- ![Máscara Nasobucal BMC F6 Multitalle (oferta)](https://insersalud.com/artifacts/products/bmc_f2_1.jpg) [Máscara Nasobucal BMC F6 Multitalle (oferta)](https://insersalud.com/producto/mascara-nasobucal-bmc-f6) — U$S 124 (≈ $204.600)
+- ![Máscara Nasobucal BMC F6 Multitalle (oferta)](https://insersalud.com/artifacts/products/bmc_f2_1.jpg) [Máscara Nasobucal BMC F6 Multitalle (oferta)](https://insersalud.com/producto/mascara-nasobucal-bmc-f6) — U$S 124 (≈ $205.220)
 
-- ![Mascarilla Nasobucal DreamWear Philips CPAP (Full Face)](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) [Mascarilla Nasobucal DreamWear Philips CPAP (Full Face)](https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear) — U$S 157 (≈ $259.050)
+- ![Mascarilla Nasobucal DreamWear Philips CPAP (Full Face)](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) [Mascarilla Nasobucal DreamWear Philips CPAP (Full Face)](https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear) — U$S 157 (≈ $259.835)
 
-- [Nasobucal AirFit F20 RESMED (S/M/L)](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f20) — U$S 189,50 (≈ $312.675)
+- [Nasobucal AirFit F20 RESMED (S/M/L)](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f20) — U$S 189,50 (≈ $313.623)
 
-- [Nasobucal AirFit F30 RESMED CPAP/BiPAP](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f30) — U$S 212 (≈ $349.800)
+- [Nasobucal AirFit F30 RESMED CPAP/BiPAP](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f30) — U$S 212 (≈ $350.860)
 
 - ![Máscara Buconasal BMC F2 Codo Azul (SIN FUGA, para respiradores de terapia intensiva)](https://insersalud.com/artifacts/products/bmc_f2_codo_azul_2.jpg) [Máscara Buconasal BMC F2 Codo Azul (SIN FUGA, para respiradores de terapia intensiva)](https://insersalud.com/producto/mascara-buconasal-bmc-f2-codo-azul) — $68.000
 
@@ -4849,7 +4849,7 @@ Es la máscara que cubre nariz y boca. También se la llama nasobucal, oronasal 
 
 ### ¿Cuánto cuesta una máscara buconasal?
 
-Desde U$S 52 (≈ $85.800), con la BMC F5A o la Yuwell con apoya frente. La BMC F6 multitalle está en oferta a U$S 124 (≈ $204.600), la Philips DreamWear Full Face a U$S 157 (≈ $259.050) y las ResMed AirFit F20 y F30 a U$S 189,50 (≈ $312.675) y U$S 212 (≈ $349.800). Los dólares se pasan a pesos al dólar oficial del día.
+Desde U$S 52 (≈ $86.060), con la BMC F5A o la Yuwell con apoya frente. La BMC F6 multitalle está en oferta a U$S 124 (≈ $205.220), la Philips DreamWear Full Face a U$S 157 (≈ $259.835) y las ResMed AirFit F20 y F30 a U$S 189,50 (≈ $313.623) y U$S 212 (≈ $350.860). Los dólares se pasan a pesos al dólar oficial del día.
 
 ### ¿Buconasal o nasal?
 
@@ -5319,7 +5319,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # Máscara nasal Philips DreamWear de mínimo contacto
 
-**Precio:** U$S 153 (≈ $252.450). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 153 (≈ $253.215). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Categoría: [Máscaras para CPAP y BiPAP](https://insersalud.com/mascaras-cpap) · Marca: Philips Respironics
 
@@ -5347,7 +5347,7 @@ Una máscara nasal cubre solo la nariz: es la indicada si respirás por la nariz
 
 El talle importa tanto como el tipo: una máscara del talle equivocado pierde aire y te despierta. Contanos por WhatsApp cómo dormís y qué equipo usás, y te ayudamos a elegir el modelo y el talle antes de comprar.
 
-La máscara se vende por separado del equipo. Si alquilás un CPAP en Córdoba, [el alquiler ya incluye la máscara](https://insersalud.com/alquiler-cpap-cordoba).
+La máscara se vende por separado del equipo, y también se cobra aparte si [alquilás un CPAP en Córdoba](https://insersalud.com/alquiler-cpap-cordoba).
 
 ## Cambio y cuidado
 
@@ -5369,7 +5369,7 @@ La almohadilla de silicona conviene renovarla cada 2 a 4 semanas y la máscara c
 
 ### ¿Cuánto cuesta la máscara nasal Philips DreamWear de mínimo contacto?
 
-U$S 153 (≈ $252.450). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 153 (≈ $253.215). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿En qué talles viene?
 
@@ -5385,13 +5385,13 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otras máscaras e insumos
 
-- [Máscara nasal RESCOMF con apoya frente](https://insersalud.com/producto/mascara-nasal-rescomf): U$S 35 (≈ $57.750)
+- [Máscara nasal RESCOMF con apoya frente](https://insersalud.com/producto/mascara-nasal-rescomf): U$S 35 (≈ $57.925)
 
-- [Máscara nasal BMC N4 con apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n4): U$S 36 (≈ $59.400)
+- [Máscara nasal BMC N4 con apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n4): U$S 36 (≈ $59.580)
 
-- [Máscara nasal BMC N5a sin apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n5a): U$S 60 (≈ $99.000)
+- [Máscara nasal BMC N5a sin apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n5a): U$S 60 (≈ $99.300)
 
-- [Máscara nasal BMC multitalle](https://insersalud.com/producto/mascara-nasal-bmc-multitalle): U$S 89,50 (≈ $147.675)
+- [Máscara nasal BMC multitalle](https://insersalud.com/producto/mascara-nasal-bmc-multitalle): U$S 89,50 (≈ $148.123)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -5414,7 +5414,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # Máscara nasal RESCOMF con apoya frente
 
-**Precio:** U$S 35 (≈ $57.750). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 35 (≈ $57.925). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Categoría: [Máscaras para CPAP y BiPAP](https://insersalud.com/mascaras-cpap) · Marca: RESCOMF
 
@@ -5444,7 +5444,7 @@ Una máscara nasal cubre solo la nariz: es la indicada si respirás por la nariz
 
 El talle importa tanto como el tipo: una máscara del talle equivocado pierde aire y te despierta. Contanos por WhatsApp cómo dormís y qué equipo usás, y te ayudamos a elegir el modelo y el talle antes de comprar.
 
-La máscara se vende por separado del equipo. Si alquilás un CPAP en Córdoba, [el alquiler ya incluye la máscara](https://insersalud.com/alquiler-cpap-cordoba).
+La máscara se vende por separado del equipo, y también se cobra aparte si [alquilás un CPAP en Córdoba](https://insersalud.com/alquiler-cpap-cordoba).
 
 ## Cambio y cuidado
 
@@ -5466,7 +5466,7 @@ La almohadilla de silicona conviene renovarla cada 2 a 4 semanas y la máscara c
 
 ### ¿Cuánto cuesta la máscara nasal RESCOMF con apoya frente?
 
-U$S 35 (≈ $57.750). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 35 (≈ $57.925). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿En qué talles viene?
 
@@ -5482,13 +5482,13 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otras máscaras e insumos
 
-- [Máscara nasal BMC N4 con apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n4): U$S 36 (≈ $59.400)
+- [Máscara nasal BMC N4 con apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n4): U$S 36 (≈ $59.580)
 
-- [Máscara nasal BMC N5a sin apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n5a): U$S 60 (≈ $99.000)
+- [Máscara nasal BMC N5a sin apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n5a): U$S 60 (≈ $99.300)
 
-- [Máscara nasal BMC multitalle](https://insersalud.com/producto/mascara-nasal-bmc-multitalle): U$S 89,50 (≈ $147.675)
+- [Máscara nasal BMC multitalle](https://insersalud.com/producto/mascara-nasal-bmc-multitalle): U$S 89,50 (≈ $148.123)
 
-- [Máscara nasal ResMed AirFit de mínimo contacto](https://insersalud.com/producto/mascara-nasal-resmed-airfit-minimo-contacto): U$S 157 (≈ $259.050)
+- [Máscara nasal ResMed AirFit de mínimo contacto](https://insersalud.com/producto/mascara-nasal-resmed-airfit-minimo-contacto): U$S 157 (≈ $259.835)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -5511,7 +5511,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # Máscara nasal BMC N4 con apoya frente
 
-**Precio:** U$S 36 (≈ $59.400). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 36 (≈ $59.580). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Categoría: [Máscaras para CPAP y BiPAP](https://insersalud.com/mascaras-cpap) · Marca: BMC Medical
 
@@ -5537,7 +5537,7 @@ Una máscara nasal cubre solo la nariz: es la indicada si respirás por la nariz
 
 El talle importa tanto como el tipo: una máscara del talle equivocado pierde aire y te despierta. Contanos por WhatsApp cómo dormís y qué equipo usás, y te ayudamos a elegir el modelo y el talle antes de comprar.
 
-La máscara se vende por separado del equipo. Si alquilás un CPAP en Córdoba, [el alquiler ya incluye la máscara](https://insersalud.com/alquiler-cpap-cordoba).
+La máscara se vende por separado del equipo, y también se cobra aparte si [alquilás un CPAP en Córdoba](https://insersalud.com/alquiler-cpap-cordoba).
 
 ## Cambio y cuidado
 
@@ -5559,7 +5559,7 @@ La almohadilla de silicona conviene renovarla cada 2 a 4 semanas y la máscara c
 
 ### ¿Cuánto cuesta la máscara nasal BMC N4 con apoya frente?
 
-U$S 36 (≈ $59.400). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 36 (≈ $59.580). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿En qué talles viene?
 
@@ -5575,13 +5575,13 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otras máscaras e insumos
 
-- [Máscara nasal BMC N5a sin apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n5a): U$S 60 (≈ $99.000)
+- [Máscara nasal BMC N5a sin apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n5a): U$S 60 (≈ $99.300)
 
-- [Máscara nasal BMC multitalle](https://insersalud.com/producto/mascara-nasal-bmc-multitalle): U$S 89,50 (≈ $147.675)
+- [Máscara nasal BMC multitalle](https://insersalud.com/producto/mascara-nasal-bmc-multitalle): U$S 89,50 (≈ $148.123)
 
-- [Máscara nasal ResMed AirFit de mínimo contacto](https://insersalud.com/producto/mascara-nasal-resmed-airfit-minimo-contacto): U$S 157 (≈ $259.050)
+- [Máscara nasal ResMed AirFit de mínimo contacto](https://insersalud.com/producto/mascara-nasal-resmed-airfit-minimo-contacto): U$S 157 (≈ $259.835)
 
-- [Almohadillas nasales Yuwell YP-01 (pillow)](https://insersalud.com/producto/mascara-almohadillas-yuwell-yp-01): U$S 42 (≈ $69.300)
+- [Almohadillas nasales Yuwell YP-01 (pillow)](https://insersalud.com/producto/mascara-almohadillas-yuwell-yp-01): U$S 42 (≈ $69.510)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -5604,7 +5604,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # Máscara nasal BMC N5a sin apoya frente
 
-**Precio:** U$S 60 (≈ $99.000). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 60 (≈ $99.300). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Categoría: [Máscaras para CPAP y BiPAP](https://insersalud.com/mascaras-cpap) · Marca: BMC Medical
 
@@ -5630,7 +5630,7 @@ Una máscara nasal cubre solo la nariz: es la indicada si respirás por la nariz
 
 El talle importa tanto como el tipo: una máscara del talle equivocado pierde aire y te despierta. Contanos por WhatsApp cómo dormís y qué equipo usás, y te ayudamos a elegir el modelo y el talle antes de comprar.
 
-La máscara se vende por separado del equipo. Si alquilás un CPAP en Córdoba, [el alquiler ya incluye la máscara](https://insersalud.com/alquiler-cpap-cordoba).
+La máscara se vende por separado del equipo, y también se cobra aparte si [alquilás un CPAP en Córdoba](https://insersalud.com/alquiler-cpap-cordoba).
 
 ## Cambio y cuidado
 
@@ -5652,7 +5652,7 @@ La almohadilla de silicona conviene renovarla cada 2 a 4 semanas y la máscara c
 
 ### ¿Cuánto cuesta la máscara nasal BMC N5a sin apoya frente?
 
-U$S 60 (≈ $99.000). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 60 (≈ $99.300). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿En qué talles viene?
 
@@ -5668,13 +5668,13 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otras máscaras e insumos
 
-- [Máscara nasal BMC multitalle](https://insersalud.com/producto/mascara-nasal-bmc-multitalle): U$S 89,50 (≈ $147.675)
+- [Máscara nasal BMC multitalle](https://insersalud.com/producto/mascara-nasal-bmc-multitalle): U$S 89,50 (≈ $148.123)
 
-- [Máscara nasal ResMed AirFit de mínimo contacto](https://insersalud.com/producto/mascara-nasal-resmed-airfit-minimo-contacto): U$S 157 (≈ $259.050)
+- [Máscara nasal ResMed AirFit de mínimo contacto](https://insersalud.com/producto/mascara-nasal-resmed-airfit-minimo-contacto): U$S 157 (≈ $259.835)
 
-- [Almohadillas nasales Yuwell YP-01 (pillow)](https://insersalud.com/producto/mascara-almohadillas-yuwell-yp-01): U$S 42 (≈ $69.300)
+- [Almohadillas nasales Yuwell YP-01 (pillow)](https://insersalud.com/producto/mascara-almohadillas-yuwell-yp-01): U$S 42 (≈ $69.510)
 
-- [Máscara nasobucal Philips DreamWear Full Face](https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear): U$S 157 (≈ $259.050)
+- [Máscara nasobucal Philips DreamWear Full Face](https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear): U$S 157 (≈ $259.835)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -5697,7 +5697,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # Máscara nasal BMC multitalle
 
-**Precio:** U$S 89,50 (≈ $147.675). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 89,50 (≈ $148.123). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Categoría: [Máscaras para CPAP y BiPAP](https://insersalud.com/mascaras-cpap) · Marca: BMC Medical
 
@@ -5721,7 +5721,7 @@ Una máscara nasal cubre solo la nariz: es la indicada si respirás por la nariz
 
 El talle importa tanto como el tipo: una máscara del talle equivocado pierde aire y te despierta. Contanos por WhatsApp cómo dormís y qué equipo usás, y te ayudamos a elegir el modelo y el talle antes de comprar.
 
-La máscara se vende por separado del equipo. Si alquilás un CPAP en Córdoba, [el alquiler ya incluye la máscara](https://insersalud.com/alquiler-cpap-cordoba).
+La máscara se vende por separado del equipo, y también se cobra aparte si [alquilás un CPAP en Córdoba](https://insersalud.com/alquiler-cpap-cordoba).
 
 ## Cambio y cuidado
 
@@ -5743,7 +5743,7 @@ La almohadilla de silicona conviene renovarla cada 2 a 4 semanas y la máscara c
 
 ### ¿Cuánto cuesta la máscara nasal BMC multitalle?
 
-U$S 89,50 (≈ $147.675). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 89,50 (≈ $148.123). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿Es compatible con mi CPAP o BiPAP?
 
@@ -5755,13 +5755,13 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otras máscaras e insumos
 
-- [Máscara nasal ResMed AirFit de mínimo contacto](https://insersalud.com/producto/mascara-nasal-resmed-airfit-minimo-contacto): U$S 157 (≈ $259.050)
+- [Máscara nasal ResMed AirFit de mínimo contacto](https://insersalud.com/producto/mascara-nasal-resmed-airfit-minimo-contacto): U$S 157 (≈ $259.835)
 
-- [Almohadillas nasales Yuwell YP-01 (pillow)](https://insersalud.com/producto/mascara-almohadillas-yuwell-yp-01): U$S 42 (≈ $69.300)
+- [Almohadillas nasales Yuwell YP-01 (pillow)](https://insersalud.com/producto/mascara-almohadillas-yuwell-yp-01): U$S 42 (≈ $69.510)
 
-- [Máscara nasobucal Philips DreamWear Full Face](https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear): U$S 157 (≈ $259.050)
+- [Máscara nasobucal Philips DreamWear Full Face](https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear): U$S 157 (≈ $259.835)
 
-- [Máscara nasobucal BMC F6 multitalle](https://insersalud.com/producto/mascara-nasobucal-bmc-f6): U$S 124 (≈ $204.600)
+- [Máscara nasobucal BMC F6 multitalle](https://insersalud.com/producto/mascara-nasobucal-bmc-f6): U$S 124 (≈ $205.220)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -5784,7 +5784,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # Máscara nasal ResMed AirFit de mínimo contacto
 
-**Precio:** U$S 157 (≈ $259.050). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 157 (≈ $259.835). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Categoría: [Máscaras para CPAP y BiPAP](https://insersalud.com/mascaras-cpap) · Marca: ResMed
 
@@ -5810,7 +5810,7 @@ Una máscara nasal cubre solo la nariz: es la indicada si respirás por la nariz
 
 El talle importa tanto como el tipo: una máscara del talle equivocado pierde aire y te despierta. Contanos por WhatsApp cómo dormís y qué equipo usás, y te ayudamos a elegir el modelo y el talle antes de comprar.
 
-La máscara se vende por separado del equipo. Si alquilás un CPAP en Córdoba, [el alquiler ya incluye la máscara](https://insersalud.com/alquiler-cpap-cordoba).
+La máscara se vende por separado del equipo, y también se cobra aparte si [alquilás un CPAP en Córdoba](https://insersalud.com/alquiler-cpap-cordoba).
 
 ## Cambio y cuidado
 
@@ -5832,7 +5832,7 @@ La almohadilla de silicona conviene renovarla cada 2 a 4 semanas y la máscara c
 
 ### ¿Cuánto cuesta la máscara nasal ResMed AirFit de mínimo contacto?
 
-U$S 157 (≈ $259.050). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 157 (≈ $259.835). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿En qué talles viene?
 
@@ -5848,13 +5848,13 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otras máscaras e insumos
 
-- [Almohadillas nasales Yuwell YP-01 (pillow)](https://insersalud.com/producto/mascara-almohadillas-yuwell-yp-01): U$S 42 (≈ $69.300)
+- [Almohadillas nasales Yuwell YP-01 (pillow)](https://insersalud.com/producto/mascara-almohadillas-yuwell-yp-01): U$S 42 (≈ $69.510)
 
-- [Máscara nasobucal Philips DreamWear Full Face](https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear): U$S 157 (≈ $259.050)
+- [Máscara nasobucal Philips DreamWear Full Face](https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear): U$S 157 (≈ $259.835)
 
-- [Máscara nasobucal BMC F6 multitalle](https://insersalud.com/producto/mascara-nasobucal-bmc-f6): U$S 124 (≈ $204.600)
+- [Máscara nasobucal BMC F6 multitalle](https://insersalud.com/producto/mascara-nasobucal-bmc-f6): U$S 124 (≈ $205.220)
 
-- [Máscara buconasal Yuwell con apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-apoya-frente): U$S 52 (≈ $85.800)
+- [Máscara buconasal Yuwell con apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-apoya-frente): U$S 52 (≈ $86.060)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -5877,7 +5877,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # Almohadillas nasales Yuwell YP-01 (pillow)
 
-**Precio:** U$S 42 (≈ $69.300). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 42 (≈ $69.510). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Categoría: [Máscaras para CPAP y BiPAP](https://insersalud.com/mascaras-cpap) · Marca: Yuwell
 
@@ -5903,7 +5903,7 @@ Las almohadillas nasales apoyan directo en las fosas nasales, con mínima presen
 
 El talle importa tanto como el tipo: una máscara del talle equivocado pierde aire y te despierta. Contanos por WhatsApp cómo dormís y qué equipo usás, y te ayudamos a elegir el modelo y el talle antes de comprar.
 
-La máscara se vende por separado del equipo. Si alquilás un CPAP en Córdoba, [el alquiler ya incluye la máscara](https://insersalud.com/alquiler-cpap-cordoba).
+La máscara se vende por separado del equipo, y también se cobra aparte si [alquilás un CPAP en Córdoba](https://insersalud.com/alquiler-cpap-cordoba).
 
 ## Cambio y cuidado
 
@@ -5925,7 +5925,7 @@ La almohadilla de silicona conviene renovarla cada 2 a 4 semanas y la máscara c
 
 ### ¿Cuánto cuestan las almohadillas nasales Yuwell YP-01?
 
-U$S 42 (≈ $69.300). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 42 (≈ $69.510). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿En qué talles vienen?
 
@@ -5941,13 +5941,13 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otras máscaras e insumos
 
-- [Máscara nasobucal Philips DreamWear Full Face](https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear): U$S 157 (≈ $259.050)
+- [Máscara nasobucal Philips DreamWear Full Face](https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear): U$S 157 (≈ $259.835)
 
-- [Máscara nasobucal BMC F6 multitalle](https://insersalud.com/producto/mascara-nasobucal-bmc-f6): U$S 124 (≈ $204.600)
+- [Máscara nasobucal BMC F6 multitalle](https://insersalud.com/producto/mascara-nasobucal-bmc-f6): U$S 124 (≈ $205.220)
 
-- [Máscara buconasal Yuwell con apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-apoya-frente): U$S 52 (≈ $85.800)
+- [Máscara buconasal Yuwell con apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-apoya-frente): U$S 52 (≈ $86.060)
 
-- [Máscara buconasal Yuwell YF02 sin apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-yf02): U$S 55 (≈ $90.750)
+- [Máscara buconasal Yuwell YF02 sin apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-yf02): U$S 55 (≈ $91.025)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -5970,7 +5970,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # Máscara nasobucal Philips DreamWear Full Face
 
-**Precio:** U$S 157 (≈ $259.050). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 157 (≈ $259.835). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Categoría: [Máscaras para CPAP y BiPAP](https://insersalud.com/mascaras-cpap) · Marca: Philips Respironics
 
@@ -5998,7 +5998,7 @@ Una máscara nasobucal (también llamada buconasal o full face) cubre nariz y bo
 
 El talle importa tanto como el tipo: una máscara del talle equivocado pierde aire y te despierta. Contanos por WhatsApp cómo dormís y qué equipo usás, y te ayudamos a elegir el modelo y el talle antes de comprar.
 
-La máscara se vende por separado del equipo. Si alquilás un CPAP en Córdoba, [el alquiler ya incluye la máscara](https://insersalud.com/alquiler-cpap-cordoba).
+La máscara se vende por separado del equipo, y también se cobra aparte si [alquilás un CPAP en Córdoba](https://insersalud.com/alquiler-cpap-cordoba).
 
 ## Cambio y cuidado
 
@@ -6020,7 +6020,7 @@ La almohadilla de silicona conviene renovarla cada 2 a 4 semanas y la máscara c
 
 ### ¿Cuánto cuesta la máscara nasobucal Philips DreamWear Full Face?
 
-U$S 157 (≈ $259.050). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 157 (≈ $259.835). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿En qué talles viene?
 
@@ -6036,13 +6036,13 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otras máscaras e insumos
 
-- [Máscara nasobucal BMC F6 multitalle](https://insersalud.com/producto/mascara-nasobucal-bmc-f6): U$S 124 (≈ $204.600)
+- [Máscara nasobucal BMC F6 multitalle](https://insersalud.com/producto/mascara-nasobucal-bmc-f6): U$S 124 (≈ $205.220)
 
-- [Máscara buconasal Yuwell con apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-apoya-frente): U$S 52 (≈ $85.800)
+- [Máscara buconasal Yuwell con apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-apoya-frente): U$S 52 (≈ $86.060)
 
-- [Máscara buconasal Yuwell YF02 sin apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-yf02): U$S 55 (≈ $90.750)
+- [Máscara buconasal Yuwell YF02 sin apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-yf02): U$S 55 (≈ $91.025)
 
-- [Máscara buconasal BMC F5A sin apoya frente](https://insersalud.com/producto/mascara-buconasal-bmc-f5a): U$S 52 (≈ $85.800)
+- [Máscara buconasal BMC F5A sin apoya frente](https://insersalud.com/producto/mascara-buconasal-bmc-f5a): U$S 52 (≈ $86.060)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -6065,7 +6065,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # Máscara nasobucal BMC F6 multitalle
 
-**Precio:** U$S 124 (≈ $204.600). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 124 (≈ $205.220). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Categoría: [Máscaras para CPAP y BiPAP](https://insersalud.com/mascaras-cpap) · Marca: BMC Medical
 
@@ -6093,7 +6093,7 @@ Una máscara nasobucal (también llamada buconasal o full face) cubre nariz y bo
 
 El talle importa tanto como el tipo: una máscara del talle equivocado pierde aire y te despierta. Este modelo es multitalle: la caja trae las almohadillas S, M y L. Si tenés dudas sobre el modelo, contanos por WhatsApp cómo dormís y qué equipo usás.
 
-La máscara se vende por separado del equipo. Si alquilás un CPAP en Córdoba, [el alquiler ya incluye la máscara](https://insersalud.com/alquiler-cpap-cordoba).
+La máscara se vende por separado del equipo, y también se cobra aparte si [alquilás un CPAP en Córdoba](https://insersalud.com/alquiler-cpap-cordoba).
 
 ## Cambio y cuidado
 
@@ -6115,7 +6115,7 @@ La almohadilla de silicona conviene renovarla cada 2 a 4 semanas y la máscara c
 
 ### ¿Cuánto cuesta la máscara nasobucal BMC F6 multitalle?
 
-U$S 124 (≈ $204.600). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 124 (≈ $205.220). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿En qué talles viene?
 
@@ -6131,13 +6131,13 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otras máscaras e insumos
 
-- [Máscara buconasal Yuwell con apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-apoya-frente): U$S 52 (≈ $85.800)
+- [Máscara buconasal Yuwell con apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-apoya-frente): U$S 52 (≈ $86.060)
 
-- [Máscara buconasal Yuwell YF02 sin apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-yf02): U$S 55 (≈ $90.750)
+- [Máscara buconasal Yuwell YF02 sin apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-yf02): U$S 55 (≈ $91.025)
 
-- [Máscara buconasal BMC F5A sin apoya frente](https://insersalud.com/producto/mascara-buconasal-bmc-f5a): U$S 52 (≈ $85.800)
+- [Máscara buconasal BMC F5A sin apoya frente](https://insersalud.com/producto/mascara-buconasal-bmc-f5a): U$S 52 (≈ $86.060)
 
-- [Máscara nasobucal ResMed AirFit F20](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f20): U$S 189,50 (≈ $312.675)
+- [Máscara nasobucal ResMed AirFit F20](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f20): U$S 189,50 (≈ $313.623)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -6160,7 +6160,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # Máscara buconasal Yuwell con apoya frente
 
-**Precio:** U$S 52 (≈ $85.800). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 52 (≈ $86.060). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Categoría: [Máscaras para CPAP y BiPAP](https://insersalud.com/mascaras-cpap) · Marca: Yuwell
 
@@ -6184,7 +6184,7 @@ Una máscara nasobucal (también llamada buconasal o full face) cubre nariz y bo
 
 El talle importa tanto como el tipo: una máscara del talle equivocado pierde aire y te despierta. Contanos por WhatsApp cómo dormís y qué equipo usás, y te ayudamos a elegir el modelo y el talle antes de comprar.
 
-La máscara se vende por separado del equipo. Si alquilás un CPAP en Córdoba, [el alquiler ya incluye la máscara](https://insersalud.com/alquiler-cpap-cordoba).
+La máscara se vende por separado del equipo, y también se cobra aparte si [alquilás un CPAP en Córdoba](https://insersalud.com/alquiler-cpap-cordoba).
 
 ## Cambio y cuidado
 
@@ -6206,7 +6206,7 @@ La almohadilla de silicona conviene renovarla cada 2 a 4 semanas y la máscara c
 
 ### ¿Cuánto cuesta la máscara buconasal Yuwell con apoya frente?
 
-U$S 52 (≈ $85.800). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 52 (≈ $86.060). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿En qué talles viene?
 
@@ -6222,13 +6222,13 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otras máscaras e insumos
 
-- [Máscara buconasal Yuwell YF02 sin apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-yf02): U$S 55 (≈ $90.750)
+- [Máscara buconasal Yuwell YF02 sin apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-yf02): U$S 55 (≈ $91.025)
 
-- [Máscara buconasal BMC F5A sin apoya frente](https://insersalud.com/producto/mascara-buconasal-bmc-f5a): U$S 52 (≈ $85.800)
+- [Máscara buconasal BMC F5A sin apoya frente](https://insersalud.com/producto/mascara-buconasal-bmc-f5a): U$S 52 (≈ $86.060)
 
-- [Máscara nasobucal ResMed AirFit F20](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f20): U$S 189,50 (≈ $312.675)
+- [Máscara nasobucal ResMed AirFit F20](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f20): U$S 189,50 (≈ $313.623)
 
-- [Máscara nasobucal ResMed AirFit F30](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f30): U$S 212 (≈ $349.800)
+- [Máscara nasobucal ResMed AirFit F30](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f30): U$S 212 (≈ $350.860)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -6251,7 +6251,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # Máscara buconasal Yuwell YF02 sin apoya frente
 
-**Precio:** U$S 55 (≈ $90.750). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 55 (≈ $91.025). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Categoría: [Máscaras para CPAP y BiPAP](https://insersalud.com/mascaras-cpap) · Marca: Yuwell
 
@@ -6277,7 +6277,7 @@ Una máscara nasobucal (también llamada buconasal o full face) cubre nariz y bo
 
 El talle importa tanto como el tipo: una máscara del talle equivocado pierde aire y te despierta. Contanos por WhatsApp cómo dormís y qué equipo usás, y te ayudamos a elegir el modelo y el talle antes de comprar.
 
-La máscara se vende por separado del equipo. Si alquilás un CPAP en Córdoba, [el alquiler ya incluye la máscara](https://insersalud.com/alquiler-cpap-cordoba).
+La máscara se vende por separado del equipo, y también se cobra aparte si [alquilás un CPAP en Córdoba](https://insersalud.com/alquiler-cpap-cordoba).
 
 ## Cambio y cuidado
 
@@ -6299,7 +6299,7 @@ La almohadilla de silicona conviene renovarla cada 2 a 4 semanas y la máscara c
 
 ### ¿Cuánto cuesta la máscara buconasal Yuwell YF02 sin apoya frente?
 
-U$S 55 (≈ $90.750). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 55 (≈ $91.025). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿En qué talles viene?
 
@@ -6315,11 +6315,11 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otras máscaras e insumos
 
-- [Máscara buconasal BMC F5A sin apoya frente](https://insersalud.com/producto/mascara-buconasal-bmc-f5a): U$S 52 (≈ $85.800)
+- [Máscara buconasal BMC F5A sin apoya frente](https://insersalud.com/producto/mascara-buconasal-bmc-f5a): U$S 52 (≈ $86.060)
 
-- [Máscara nasobucal ResMed AirFit F20](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f20): U$S 189,50 (≈ $312.675)
+- [Máscara nasobucal ResMed AirFit F20](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f20): U$S 189,50 (≈ $313.623)
 
-- [Máscara nasobucal ResMed AirFit F30](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f30): U$S 212 (≈ $349.800)
+- [Máscara nasobucal ResMed AirFit F30](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f30): U$S 212 (≈ $350.860)
 
 - [Máscara buconasal BMC F2 codo azul (no ventilada)](https://insersalud.com/producto/mascara-buconasal-bmc-f2-codo-azul): $68.000
 
@@ -6344,7 +6344,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # Máscara buconasal BMC F5A sin apoya frente
 
-**Precio:** U$S 52 (≈ $85.800). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 52 (≈ $86.060). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Categoría: [Máscaras para CPAP y BiPAP](https://insersalud.com/mascaras-cpap) · Marca: BMC Medical
 
@@ -6370,7 +6370,7 @@ Una máscara nasobucal (también llamada buconasal o full face) cubre nariz y bo
 
 El talle importa tanto como el tipo: una máscara del talle equivocado pierde aire y te despierta. Contanos por WhatsApp cómo dormís y qué equipo usás, y te ayudamos a elegir el modelo y el talle antes de comprar.
 
-La máscara se vende por separado del equipo. Si alquilás un CPAP en Córdoba, [el alquiler ya incluye la máscara](https://insersalud.com/alquiler-cpap-cordoba).
+La máscara se vende por separado del equipo, y también se cobra aparte si [alquilás un CPAP en Córdoba](https://insersalud.com/alquiler-cpap-cordoba).
 
 ## Cambio y cuidado
 
@@ -6392,7 +6392,7 @@ La almohadilla de silicona conviene renovarla cada 2 a 4 semanas y la máscara c
 
 ### ¿Cuánto cuesta la máscara buconasal BMC F5A sin apoya frente?
 
-U$S 52 (≈ $85.800). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 52 (≈ $86.060). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿En qué talles viene?
 
@@ -6408,9 +6408,9 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otras máscaras e insumos
 
-- [Máscara nasobucal ResMed AirFit F20](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f20): U$S 189,50 (≈ $312.675)
+- [Máscara nasobucal ResMed AirFit F20](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f20): U$S 189,50 (≈ $313.623)
 
-- [Máscara nasobucal ResMed AirFit F30](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f30): U$S 212 (≈ $349.800)
+- [Máscara nasobucal ResMed AirFit F30](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f30): U$S 212 (≈ $350.860)
 
 - [Máscara buconasal BMC F2 codo azul (no ventilada)](https://insersalud.com/producto/mascara-buconasal-bmc-f2-codo-azul): $68.000
 
@@ -6437,7 +6437,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # Máscara nasobucal ResMed AirFit F20
 
-**Precio:** U$S 189,50 (≈ $312.675). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 189,50 (≈ $313.623). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Categoría: [Máscaras para CPAP y BiPAP](https://insersalud.com/mascaras-cpap) · Marca: ResMed
 
@@ -6463,7 +6463,7 @@ Una máscara nasobucal (también llamada buconasal o full face) cubre nariz y bo
 
 El talle importa tanto como el tipo: una máscara del talle equivocado pierde aire y te despierta. Contanos por WhatsApp cómo dormís y qué equipo usás, y te ayudamos a elegir el modelo y el talle antes de comprar.
 
-La máscara se vende por separado del equipo. Si alquilás un CPAP en Córdoba, [el alquiler ya incluye la máscara](https://insersalud.com/alquiler-cpap-cordoba).
+La máscara se vende por separado del equipo, y también se cobra aparte si [alquilás un CPAP en Córdoba](https://insersalud.com/alquiler-cpap-cordoba).
 
 ## Cambio y cuidado
 
@@ -6485,7 +6485,7 @@ La almohadilla de silicona conviene renovarla cada 2 a 4 semanas y la máscara c
 
 ### ¿Cuánto cuesta la máscara nasobucal ResMed AirFit F20?
 
-U$S 189,50 (≈ $312.675). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 189,50 (≈ $313.623). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿En qué talles viene?
 
@@ -6501,13 +6501,13 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otras máscaras e insumos
 
-- [Máscara nasobucal ResMed AirFit F30](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f30): U$S 212 (≈ $349.800)
+- [Máscara nasobucal ResMed AirFit F30](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f30): U$S 212 (≈ $350.860)
 
 - [Máscara buconasal BMC F2 codo azul (no ventilada)](https://insersalud.com/producto/mascara-buconasal-bmc-f2-codo-azul): $68.000
 
 - [Tubuladura para CPAP y BiPAP (22 mm, 1,8 m)](https://insersalud.com/producto/tubuladura-cpap-bipap): $50.000
 
-- [Máscara nasal Philips DreamWear de mínimo contacto](https://insersalud.com/producto/mascara-nasal-philips-dreamwear): U$S 153 (≈ $252.450)
+- [Máscara nasal Philips DreamWear de mínimo contacto](https://insersalud.com/producto/mascara-nasal-philips-dreamwear): U$S 153 (≈ $253.215)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -6530,7 +6530,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # Máscara nasobucal ResMed AirFit F30
 
-**Precio:** U$S 212 (≈ $349.800). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 212 (≈ $350.860). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Categoría: [Máscaras para CPAP y BiPAP](https://insersalud.com/mascaras-cpap) · Marca: ResMed
 
@@ -6556,7 +6556,7 @@ Una máscara nasobucal (también llamada buconasal o full face) cubre nariz y bo
 
 El talle importa tanto como el tipo: una máscara del talle equivocado pierde aire y te despierta. Contanos por WhatsApp cómo dormís y qué equipo usás, y te ayudamos a elegir el modelo y el talle antes de comprar.
 
-La máscara se vende por separado del equipo. Si alquilás un CPAP en Córdoba, [el alquiler ya incluye la máscara](https://insersalud.com/alquiler-cpap-cordoba).
+La máscara se vende por separado del equipo, y también se cobra aparte si [alquilás un CPAP en Córdoba](https://insersalud.com/alquiler-cpap-cordoba).
 
 ## Cambio y cuidado
 
@@ -6578,7 +6578,7 @@ La almohadilla de silicona conviene renovarla cada 2 a 4 semanas y la máscara c
 
 ### ¿Cuánto cuesta la máscara nasobucal ResMed AirFit F30?
 
-U$S 212 (≈ $349.800). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 212 (≈ $350.860). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿En qué talles viene?
 
@@ -6598,9 +6598,9 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 - [Tubuladura para CPAP y BiPAP (22 mm, 1,8 m)](https://insersalud.com/producto/tubuladura-cpap-bipap): $50.000
 
-- [Máscara nasal Philips DreamWear de mínimo contacto](https://insersalud.com/producto/mascara-nasal-philips-dreamwear): U$S 153 (≈ $252.450)
+- [Máscara nasal Philips DreamWear de mínimo contacto](https://insersalud.com/producto/mascara-nasal-philips-dreamwear): U$S 153 (≈ $253.215)
 
-- [Máscara nasal RESCOMF con apoya frente](https://insersalud.com/producto/mascara-nasal-rescomf): U$S 35 (≈ $57.750)
+- [Máscara nasal RESCOMF con apoya frente](https://insersalud.com/producto/mascara-nasal-rescomf): U$S 35 (≈ $57.925)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -6687,11 +6687,11 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 - [Tubuladura para CPAP y BiPAP (22 mm, 1,8 m)](https://insersalud.com/producto/tubuladura-cpap-bipap): $50.000
 
-- [Máscara nasal Philips DreamWear de mínimo contacto](https://insersalud.com/producto/mascara-nasal-philips-dreamwear): U$S 153 (≈ $252.450)
+- [Máscara nasal Philips DreamWear de mínimo contacto](https://insersalud.com/producto/mascara-nasal-philips-dreamwear): U$S 153 (≈ $253.215)
 
-- [Máscara nasal RESCOMF con apoya frente](https://insersalud.com/producto/mascara-nasal-rescomf): U$S 35 (≈ $57.750)
+- [Máscara nasal RESCOMF con apoya frente](https://insersalud.com/producto/mascara-nasal-rescomf): U$S 35 (≈ $57.925)
 
-- [Máscara nasal BMC N4 con apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n4): U$S 36 (≈ $59.400)
+- [Máscara nasal BMC N4 con apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n4): U$S 36 (≈ $59.580)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -6714,7 +6714,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # Máscara nasal pediátrica Philips Wisp (jirafa)
 
-**Precio:** U$S 227 (≈ $374.550). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 227 (≈ $375.685). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Categoría: [Máscaras pediátricas para CPAP y BiPAP](https://insersalud.com/mascaras-pediatricas) · Marca: Philips Respironics
 
@@ -6764,7 +6764,7 @@ La almohadilla de silicona conviene renovarla cada 2 a 4 semanas y la máscara c
 
 ### ¿Cuánto cuesta la máscara nasal pediátrica Philips Wisp?
 
-U$S 227 (≈ $374.550). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 227 (≈ $375.685). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿Es compatible con el equipo que usa mi hijo?
 
@@ -6776,9 +6776,9 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otras máscaras pediátricas
 
-- [Máscara nasal pediátrica HSINER Cirri Mini](https://insersalud.com/producto/mascara-pediatrica-hsiner-cirri-mini): U$S 105 (≈ $173.250)
+- [Máscara nasal pediátrica HSINER Cirri Mini](https://insersalud.com/producto/mascara-pediatrica-hsiner-cirri-mini): U$S 105 (≈ $173.775)
 
-- [Infant CPAP Kit neonatal (tallas 00 a 5)](https://insersalud.com/producto/infant-cpap-kit-neonatal): U$S 97 (≈ $160.050)
+- [Infant CPAP Kit neonatal (tallas 00 a 5)](https://insersalud.com/producto/infant-cpap-kit-neonatal): U$S 97 (≈ $160.535)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -6801,7 +6801,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # Máscara nasal pediátrica HSINER Cirri Mini
 
-**Precio:** U$S 105 (≈ $173.250). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 105 (≈ $173.775). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Categoría: [Máscaras pediátricas para CPAP y BiPAP](https://insersalud.com/mascaras-pediatricas) · Marca: HSINER
 
@@ -6849,7 +6849,7 @@ La almohadilla de silicona conviene renovarla cada 2 a 4 semanas y la máscara c
 
 ### ¿Cuánto cuesta la máscara nasal pediátrica HSINER Cirri Mini?
 
-U$S 105 (≈ $173.250). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 105 (≈ $173.775). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿En qué talles viene?
 
@@ -6865,9 +6865,9 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otras máscaras pediátricas
 
-- [Infant CPAP Kit neonatal (tallas 00 a 5)](https://insersalud.com/producto/infant-cpap-kit-neonatal): U$S 97 (≈ $160.050)
+- [Infant CPAP Kit neonatal (tallas 00 a 5)](https://insersalud.com/producto/infant-cpap-kit-neonatal): U$S 97 (≈ $160.535)
 
-- [Máscara nasal pediátrica Philips Wisp (jirafa)](https://insersalud.com/producto/mascara-pediatrica-philips-wisp): U$S 227 (≈ $374.550)
+- [Máscara nasal pediátrica Philips Wisp (jirafa)](https://insersalud.com/producto/mascara-pediatrica-philips-wisp): U$S 227 (≈ $375.685)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -6890,7 +6890,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # Infant CPAP Kit neonatal (tallas 00 a 5)
 
-**Precio:** U$S 97 (≈ $160.050). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 97 (≈ $160.535). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Categoría: [Máscaras pediátricas para CPAP y BiPAP](https://insersalud.com/mascaras-pediatricas)
 
@@ -6936,7 +6936,7 @@ La almohadilla de silicona conviene renovarla cada 2 a 4 semanas y la máscara c
 
 ### ¿Cuánto cuesta el Infant CPAP Kit neonatal?
 
-U$S 97 (≈ $160.050). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 97 (≈ $160.535). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿Es compatible con el equipo que usa mi hijo?
 
@@ -6948,9 +6948,9 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otras máscaras pediátricas
 
-- [Máscara nasal pediátrica Philips Wisp (jirafa)](https://insersalud.com/producto/mascara-pediatrica-philips-wisp): U$S 227 (≈ $374.550)
+- [Máscara nasal pediátrica Philips Wisp (jirafa)](https://insersalud.com/producto/mascara-pediatrica-philips-wisp): U$S 227 (≈ $375.685)
 
-- [Máscara nasal pediátrica HSINER Cirri Mini](https://insersalud.com/producto/mascara-pediatrica-hsiner-cirri-mini): U$S 105 (≈ $173.250)
+- [Máscara nasal pediátrica HSINER Cirri Mini](https://insersalud.com/producto/mascara-pediatrica-hsiner-cirri-mini): U$S 105 (≈ $173.775)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -7027,13 +7027,13 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otras máscaras e insumos
 
-- [Máscara nasal Philips DreamWear de mínimo contacto](https://insersalud.com/producto/mascara-nasal-philips-dreamwear): U$S 153 (≈ $252.450)
+- [Máscara nasal Philips DreamWear de mínimo contacto](https://insersalud.com/producto/mascara-nasal-philips-dreamwear): U$S 153 (≈ $253.215)
 
-- [Máscara nasal RESCOMF con apoya frente](https://insersalud.com/producto/mascara-nasal-rescomf): U$S 35 (≈ $57.750)
+- [Máscara nasal RESCOMF con apoya frente](https://insersalud.com/producto/mascara-nasal-rescomf): U$S 35 (≈ $57.925)
 
-- [Máscara nasal BMC N4 con apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n4): U$S 36 (≈ $59.400)
+- [Máscara nasal BMC N4 con apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n4): U$S 36 (≈ $59.580)
 
-- [Máscara nasal BMC N5a sin apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n5a): U$S 60 (≈ $99.000)
+- [Máscara nasal BMC N5a sin apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n5a): U$S 60 (≈ $99.300)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -7248,7 +7248,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # GCE Zen-O: concentrador de oxígeno portátil con 2 baterías y carro
 
-**Precio:** U$S 3.747 (≈ $6.182.550). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 3.747 (≈ $6.201.285). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Homologado para vuelos.
 
@@ -7308,7 +7308,7 @@ En Córdoba también alquilamos concentradores portátiles: mirá [concentrador 
 
 ### ¿Cuánto cuesta el concentrador de oxígeno portátil GCE Zen-O?
 
-U$S 3.747 (≈ $6.182.550). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 3.747 (≈ $6.201.285). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿Se puede usar en un avión?
 
@@ -7324,7 +7324,7 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otros equipos de oxígeno portátil
 
-- [Concentrador de oxígeno portátil Philips SimplyGo](https://insersalud.com/producto/philips-simplygo): U$S 3.887 (≈ $6.413.550)
+- [Concentrador de oxígeno portátil Philips SimplyGo](https://insersalud.com/producto/philips-simplygo): U$S 3.887 (≈ $6.432.985)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -7347,7 +7347,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # Philips SimplyGo: concentrador de oxígeno portátil
 
-**Precio:** U$S 3.887 (≈ $6.413.550). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 3.887 (≈ $6.432.985). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Flujo continuo + pulso.
 
@@ -7405,7 +7405,7 @@ En Córdoba también alquilamos concentradores portátiles: mirá [concentrador 
 
 ### ¿Cuánto cuesta el concentrador de oxígeno portátil Philips SimplyGo?
 
-U$S 3.887 (≈ $6.413.550). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 3.887 (≈ $6.432.985). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿Se puede usar en un avión?
 
@@ -7421,7 +7421,7 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otros equipos de oxígeno portátil
 
-- [Concentrador de oxígeno portátil GCE Zen-O](https://insersalud.com/producto/gce-zen-o): U$S 3.747 (≈ $6.182.550)
+- [Concentrador de oxígeno portátil GCE Zen-O](https://insersalud.com/producto/gce-zen-o): U$S 3.747 (≈ $6.201.285)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -7532,9 +7532,9 @@ Sí. Por la oferta vigente este equipo se envía sin cargo a todo el país. En C
 
 - [CPAP ResMed AirSense 10 con humidificador](https://insersalud.com/producto/cpap-resmed-airsense-10): $974.000
 
-- [AutoCPAP ResMed AirSense 10 AutoSet](https://insersalud.com/producto/autocpap-resmed-airsense-10): U$S 907 (≈ $1.496.550)
+- [AutoCPAP ResMed AirSense 10 AutoSet](https://insersalud.com/producto/autocpap-resmed-airsense-10): U$S 907 (≈ $1.501.085)
 
-- [CPAP Yuwell YH-360 con humidificador](https://insersalud.com/producto/cpap-yuwell-yh-360): U$S 416 (≈ $686.400)
+- [CPAP Yuwell YH-360 con humidificador](https://insersalud.com/producto/cpap-yuwell-yh-360): U$S 416 (≈ $688.480)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 
@@ -7641,9 +7641,9 @@ Sí. Por la oferta vigente este equipo se envía sin cargo a todo el país. En C
 
 - [CPAP ResMed AirSense 10 con humidificador](https://insersalud.com/producto/cpap-resmed-airsense-10): $974.000
 
-- [AutoCPAP ResMed AirSense 10 AutoSet](https://insersalud.com/producto/autocpap-resmed-airsense-10): U$S 907 (≈ $1.496.550)
+- [AutoCPAP ResMed AirSense 10 AutoSet](https://insersalud.com/producto/autocpap-resmed-airsense-10): U$S 907 (≈ $1.501.085)
 
-- [CPAP Yuwell YH-360 con humidificador](https://insersalud.com/producto/cpap-yuwell-yh-360): U$S 416 (≈ $686.400)
+- [CPAP Yuwell YH-360 con humidificador](https://insersalud.com/producto/cpap-yuwell-yh-360): U$S 416 (≈ $688.480)
 
 - [CPAP BMC G2S con humidificador](https://insersalud.com/producto/cpap-bmc-g2s): $520.000
 
@@ -7756,9 +7756,9 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otros CPAP y AutoCPAP
 
-- [AutoCPAP ResMed AirSense 10 AutoSet](https://insersalud.com/producto/autocpap-resmed-airsense-10): U$S 907 (≈ $1.496.550)
+- [AutoCPAP ResMed AirSense 10 AutoSet](https://insersalud.com/producto/autocpap-resmed-airsense-10): U$S 907 (≈ $1.501.085)
 
-- [CPAP Yuwell YH-360 con humidificador](https://insersalud.com/producto/cpap-yuwell-yh-360): U$S 416 (≈ $686.400)
+- [CPAP Yuwell YH-360 con humidificador](https://insersalud.com/producto/cpap-yuwell-yh-360): U$S 416 (≈ $688.480)
 
 - [CPAP BMC G2S con humidificador](https://insersalud.com/producto/cpap-bmc-g2s): $520.000
 
@@ -7785,7 +7785,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # ResMed AirSense 10 AutoSet: AutoCPAP con humidificador
 
-**Precio:** U$S 907 (≈ $1.496.550). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 907 (≈ $1.501.085). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Categoría: [CPAP y AutoCPAP](https://insersalud.com/comprar-cpap-argentina) · Marca: ResMed
 
@@ -7843,7 +7843,7 @@ Si estás en Córdoba y querés probar antes de comprar, mirá el [alquiler de C
 
 ### ¿Cuánto cuesta el AutoCPAP ResMed AirSense 10 AutoSet?
 
-U$S 907 (≈ $1.496.550). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 907 (≈ $1.501.085). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿Incluye la máscara?
 
@@ -7863,7 +7863,7 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 ## Otros CPAP y AutoCPAP
 
-- [CPAP Yuwell YH-360 con humidificador](https://insersalud.com/producto/cpap-yuwell-yh-360): U$S 416 (≈ $686.400)
+- [CPAP Yuwell YH-360 con humidificador](https://insersalud.com/producto/cpap-yuwell-yh-360): U$S 416 (≈ $688.480)
 
 - [CPAP BMC G2S con humidificador](https://insersalud.com/producto/cpap-bmc-g2s): $520.000
 
@@ -7892,7 +7892,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 # Yuwell YH-360: CPAP fijo con humidificador
 
-**Precio:** U$S 416 (≈ $686.400). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+**Precio:** U$S 416 (≈ $688.480). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 Categoría: [CPAP y AutoCPAP](https://insersalud.com/comprar-cpap-argentina) · Marca: Yuwell
 
@@ -7946,7 +7946,7 @@ Si estás en Córdoba y querés probar antes de comprar, mirá el [alquiler de C
 
 ### ¿Cuánto cuesta el CPAP Yuwell YH-360 con humidificador?
 
-U$S 416 (≈ $686.400). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.650). Te confirmamos el importe final por WhatsApp.
+U$S 416 (≈ $688.480). Precio en dólares; en pesos, al dólar oficial BNA del día ($1.655). Te confirmamos el importe final por WhatsApp.
 
 ### ¿Incluye la máscara?
 
@@ -7972,7 +7972,7 @@ Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del paí
 
 - [CPAP ResMed AirSense 10 con humidificador](https://insersalud.com/producto/cpap-resmed-airsense-10): $974.000
 
-- [AutoCPAP ResMed AirSense 10 AutoSet](https://insersalud.com/producto/autocpap-resmed-airsense-10): U$S 907 (≈ $1.496.550)
+- [AutoCPAP ResMed AirSense 10 AutoSet](https://insersalud.com/producto/autocpap-resmed-airsense-10): U$S 907 (≈ $1.501.085)
 
 Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
 

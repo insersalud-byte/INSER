@@ -175,7 +175,7 @@ function guia(f, d) {
             return `<h2>¿Es el tipo de máscara que necesitás?</h2>
 <p>${tipo} En <a href="${cat.href}">máscaras para CPAP y BiPAP</a> comparamos los tres tipos.</p>
 <p>${f.multitalle ? `El talle importa tanto como el tipo: una máscara del talle equivocado pierde aire y te despierta. Este modelo es multitalle: la caja trae las almohadillas ${f.multitalle}. Si tenés dudas sobre el modelo, contanos por WhatsApp cómo dormís y qué equipo usás.` : 'El talle importa tanto como el tipo: una máscara del talle equivocado pierde aire y te despierta. Contanos por WhatsApp cómo dormís y qué equipo usás, y te ayudamos a elegir el modelo y el talle antes de comprar.'}</p>
-<p>La máscara se vende por separado del equipo. Si alquilás un CPAP en Córdoba, <a href="/alquiler-cpap-cordoba">el alquiler ya incluye la máscara</a>.</p>
+<p>La máscara se vende por separado del equipo, y también se cobra aparte si <a href="/alquiler-cpap-cordoba">alquilás un CPAP en Córdoba</a>.</p>
 <h2>Cambio y cuidado</h2>
 <p>La almohadilla de silicona conviene renovarla cada 2 a 4 semanas y la máscara completa cada 6 a 12 meses, según uso e higiene: la silicona pierde sellado con el tiempo y aparecen fugas. Se limpia con agua y jabón neutro.</p>`;
         }
