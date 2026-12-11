@@ -330,7 +330,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/comprar-poligrafo-argentina</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/1752508033704-poligrafobmc.jpg</image:loc>
@@ -470,7 +470,7 @@
       <image:title>GCE Zen-O (2 baterías + carro)</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://insersalud.com/artifacts/products/b9875919-47d8-482e-ba62-800aff89739d.jpeg</image:loc>
+      <image:loc>https://insersalud.com/artifacts/products/yuwell_estacionario_ruedas.jpg</image:loc>
       <image:title>Concentrador de Oxígeno YUWELL Estacionario</image:title>
     </image:image>
     <image:image>
@@ -487,7 +487,7 @@
       <image:title>GCE Zen-O (2 baterías + carro)</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://insersalud.com/artifacts/products/b9875919-47d8-482e-ba62-800aff89739d.jpeg</image:loc>
+      <image:loc>https://insersalud.com/artifacts/products/yuwell_estacionario_ruedas.jpg</image:loc>
       <image:title>Concentrador YUWELL Estacionario</image:title>
     </image:image>
     <image:image>
@@ -803,7 +803,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/concentrador-de-oxigeno-bmc-estacionario</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/concentrador_bmc_2.jpg</image:loc>
@@ -815,8 +815,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://insersalud.com/producto/concentrador-yuwell-estacionario-5l</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/yuwell_estacionario_ruedas.jpg</image:loc>
+      <image:title>Concentrador de oxígeno Yuwell estacionario de 5 L/min con ruedas</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://insersalud.com/producto/concentrador-de-oxigeno-yuwell-7f-5b</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/concentrador_yuwell_5l.jpg</image:loc>
@@ -953,6 +962,27 @@
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/b2c8c9fc-33a8-4d82-a003-1c7219ce0ff3.jpg</image:loc>
       <image:title>BiPAP BMC G3 S/T con humidificador</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://insersalud.com/producto/poligrafo-bmc-yh-600b-pro</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/1752508033704-poligrafobmc.jpg</image:loc>
+      <image:title>Polígrafo respiratorio BMC YH-600B PRO</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/poligrafo_bmc_frente.jpg</image:loc>
+      <image:title>Polígrafo respiratorio BMC YH-600B PRO</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/poligrafo_bmc_kit.jpg</image:loc>
+      <image:title>Polígrafo respiratorio BMC YH-600B PRO</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/1752508043570-bmcpo.jpg</image:loc>
+      <image:title>Polígrafo respiratorio BMC YH-600B PRO</image:title>
     </image:image>
   </url>
   <url>

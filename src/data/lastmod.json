@@ -92,8 +92,8 @@
   "d": "2026-12-09"
  },
  "/comprar-poligrafo-argentina": {
-  "h": "ab059f0d30a1f6d8",
-  "d": "2026-12-01"
+  "h": "cdc20e2954d07a2a",
+  "d": "2026-12-11"
  },
  "/concentrador-o-tubo-de-oxigeno": {
   "h": "b717543d282604e3",
@@ -192,12 +192,16 @@
   "d": "2026-12-09"
  },
  "/producto/concentrador-de-oxigeno-bmc-estacionario": {
-  "h": "160b13888516828c",
-  "d": "2026-12-09"
+  "h": "70036a26287c0674",
+  "d": "2026-12-11"
  },
  "/producto/concentrador-de-oxigeno-yuwell-7f-5b": {
-  "h": "e243a071c5addfcb",
-  "d": "2026-12-09"
+  "h": "800ee1bceefe47a1",
+  "d": "2026-12-11"
+ },
+ "/producto/concentrador-yuwell-estacionario-5l": {
+  "h": "2275806a26d40467",
+  "d": "2026-12-11"
  },
  "/producto/cpap-bmc-g2s": {
   "h": "4b3d0e523a9e8580",
@@ -290,6 +294,10 @@
  "/producto/philips-simplygo": {
   "h": "bfb8190fd0f6e776",
   "d": "2026-12-09"
+ },
+ "/producto/poligrafo-bmc-yh-600b-pro": {
+  "h": "a4945696ddd5839d",
+  "d": "2026-12-11"
  },
  "/producto/tubuladura-cpap-bipap": {
   "h": "99e263e79503bf49",

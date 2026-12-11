@@ -1,6 +1,6 @@
 {
-  "_AuthContext-BGdU-Sa7.js": {
-    "file": "assets/AuthContext-BGdU-Sa7.js",
+  "_AuthContext-BfYVA-f0.js": {
+    "file": "assets/AuthContext-BfYVA-f0.js",
     "name": "AuthContext",
     "isDynamicEntry": true,
     "imports": [
@@ -12,8 +12,8 @@
     "file": "assets/Input-BvNw3G50.css",
     "src": "_Input-!~{00d}~.js"
   },
-  "_Input-Dn-hJCWd.js": {
-    "file": "assets/Input-Dn-hJCWd.js",
+  "_Input-BNFx16rw.js": {
+    "file": "assets/Input-BNFx16rw.js",
     "name": "Input",
     "imports": [
       "index.html",
@@ -21,15 +21,6 @@
     ],
     "css": [
       "assets/Input-BvNw3G50.css"
-    ]
-  },
-  "_LeadForm-LBn_iydP.js": {
-    "file": "assets/LeadForm-LBn_iydP.js",
-    "name": "LeadForm",
-    "imports": [
-      "index.html",
-      "_react-vendor-BRAUxTbQ.js",
-      "_icons-DqSsfwmA.js"
     ]
   },
   "_LoginPage.module-!~{00e}~.js": {
@@ -41,6 +32,15 @@
     "name": "LoginPage.module",
     "css": [
       "assets/LoginPage-CV3FPwGD.css"
+    ]
+  },
+  "_dolar-ogz_B7so.js": {
+    "file": "assets/dolar-ogz_B7so.js",
+    "name": "dolar",
+    "imports": [
+      "index.html",
+      "_react-vendor-BRAUxTbQ.js",
+      "_icons-DqSsfwmA.js"
     ]
   },
   "_icons-DqSsfwmA.js": {
@@ -66,7 +66,7 @@
     ]
   },
   "index.html": {
-    "file": "assets/index-9b48EcxJ.js",
+    "file": "assets/index-CXgc8TcL.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -82,36 +82,36 @@
       "src/features/auth/LoginPage.jsx",
       "src/features/admin/AdminPanel.jsx",
       "src/features/admin/AdminLoginPage.jsx",
-      "_AuthContext-BGdU-Sa7.js"
+      "_AuthContext-BfYVA-f0.js"
     ],
     "css": [
       "assets/index-p4koK025.css"
     ]
   },
   "src/features/admin/AdminLoginPage.jsx": {
-    "file": "assets/AdminLoginPage-GRDBzKJT.js",
+    "file": "assets/AdminLoginPage-ftV8WFGv.js",
     "name": "AdminLoginPage",
     "src": "src/features/admin/AdminLoginPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
       "_react-vendor-BRAUxTbQ.js",
-      "_AuthContext-BGdU-Sa7.js",
-      "_Input-Dn-hJCWd.js",
+      "_AuthContext-BfYVA-f0.js",
+      "_Input-BNFx16rw.js",
       "_LoginPage.module-ymDCP2nB.js",
       "_icons-DqSsfwmA.js"
     ]
   },
   "src/features/admin/AdminPanel.jsx": {
-    "file": "assets/AdminPanel-FMvdMQiZ.js",
+    "file": "assets/AdminPanel-BqFrJie8.js",
     "name": "AdminPanel",
     "src": "src/features/admin/AdminPanel.jsx",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
       "_react-vendor-BRAUxTbQ.js",
-      "_AuthContext-BGdU-Sa7.js",
-      "_Input-Dn-hJCWd.js",
+      "_AuthContext-BfYVA-f0.js",
+      "_Input-BNFx16rw.js",
       "_icons-DqSsfwmA.js"
     ],
     "css": [
@@ -119,28 +119,28 @@
     ]
   },
   "src/features/auth/LoginPage.jsx": {
-    "file": "assets/LoginPage-B25a9Ijq.js",
+    "file": "assets/LoginPage-B2OmXPQI.js",
     "name": "LoginPage",
     "src": "src/features/auth/LoginPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
       "_react-vendor-BRAUxTbQ.js",
-      "_AuthContext-BGdU-Sa7.js",
-      "_Input-Dn-hJCWd.js",
+      "_AuthContext-BfYVA-f0.js",
+      "_Input-BNFx16rw.js",
       "_LoginPage.module-ymDCP2nB.js",
       "_icons-DqSsfwmA.js"
     ]
   },
   "src/features/inquiries/ChatAI.jsx": {
-    "file": "assets/ChatAI-CAcsGYj2.js",
+    "file": "assets/ChatAI-CF1WvNlv.js",
     "name": "ChatAI",
     "src": "src/features/inquiries/ChatAI.jsx",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
       "_react-vendor-BRAUxTbQ.js",
-      "_AuthContext-BGdU-Sa7.js",
+      "_AuthContext-BfYVA-f0.js",
       "_icons-DqSsfwmA.js"
     ],
     "css": [
@@ -148,14 +148,14 @@
     ]
   },
   "src/features/landing/LandingPage.jsx": {
-    "file": "assets/LandingPage-XbcxtoPP.js",
+    "file": "assets/LandingPage-DKqmdPaW.js",
     "name": "LandingPage",
     "src": "src/features/landing/LandingPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
       "_react-vendor-BRAUxTbQ.js",
-      "_LeadForm-LBn_iydP.js",
+      "_dolar-ogz_B7so.js",
       "_icons-DqSsfwmA.js"
     ],
     "css": [
@@ -163,7 +163,7 @@
     ]
   },
   "src/features/pathologies/PathologyPage.jsx": {
-    "file": "assets/PathologyPage-D4q6I5Jf.js",
+    "file": "assets/PathologyPage-CbFusv0i.js",
     "name": "PathologyPage",
     "src": "src/features/pathologies/PathologyPage.jsx",
     "isDynamicEntry": true,
@@ -171,7 +171,7 @@
       "index.html",
       "_react-vendor-BRAUxTbQ.js",
       "_useSEO-B3GZYNKT.js",
-      "_LeadForm-LBn_iydP.js",
+      "_dolar-ogz_B7so.js",
       "_icons-DqSsfwmA.js"
     ],
     "css": [
@@ -179,7 +179,7 @@
     ]
   },
   "src/features/seo/LocalPage.jsx": {
-    "file": "assets/LocalPage-D1nZcjSW.js",
+    "file": "assets/LocalPage-DI69pXRh.js",
     "name": "LocalPage",
     "src": "src/features/seo/LocalPage.jsx",
     "isDynamicEntry": true,
@@ -187,7 +187,7 @@
       "index.html",
       "_react-vendor-BRAUxTbQ.js",
       "_useSEO-B3GZYNKT.js",
-      "_LeadForm-LBn_iydP.js",
+      "_dolar-ogz_B7so.js",
       "_icons-DqSsfwmA.js"
     ]
   }

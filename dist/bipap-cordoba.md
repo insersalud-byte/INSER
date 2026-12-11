@@ -15,7 +15,9 @@ publisher: INSER SALUD (https://insersalud.com)
 
 En INSER SALUD ofrecemos BiPAP en Córdoba, en venta y alquiler, para EPOC, enfermedades neuromusculares (ELA, AME), hipoventilación y apnea compleja. Equipos aprobados por ANMAT, con entrega a domicilio, adaptación y soporte técnico.
 
-Aparatología aprobada por ANMAT · Entrega a domicilio en el día en Córdoba · +500 pacientes.
+[Pedir precio de alquiler por WhatsApp](https://wa.me/5493512065320?text=Hola%2C%20quiero%20saber%20el%20precio%20del%20alquiler%20de%20un%20BiPAP%20en%20C%C3%B3rdoba.)
+
+Aparatología aprobada por ANMAT · Entrega a domicilio en el día en Córdoba · +500 pacientes · [Dirige: Lic. Sergio Giorda, kinesiólogo (MP 2123)](https://insersalud.com/sobre-nosotros).
 
 ## ¿Qué es un BiPAP y cuándo se usa?
 
@@ -31,7 +33,7 @@ La indicación la define tu médico; nosotros te ayudamos a elegir el equipo cor
 
 ## Venta y alquiler con soporte
 
-Vendemos y alquilamos BiPAP en Córdoba con entrega e instalación a domicilio, configuración según tu prescripción, [máscara adecuada](https://insersalud.com/mascaras-cpap) y soporte técnico continuo. Aparatología aprobada por ANMAT con garantía. Si estás fuera de Córdoba, [comprá tu BiPAP con envío a todo el país](https://insersalud.com/comprar-bipap-argentina).
+Vendemos y alquilamos BiPAP en Córdoba con entrega e instalación a domicilio, configuración según tu prescripción, asesoramiento para elegir la [máscara adecuada](https://insersalud.com/mascaras-cpap) (se cobra aparte, tanto en la venta como en el alquiler) y soporte técnico continuo. Aparatología aprobada por ANMAT con garantía. Si estás fuera de Córdoba, [comprá tu BiPAP con envío a todo el país](https://insersalud.com/comprar-bipap-argentina).
 
 ## Evidencia científica: la ventilación no invasiva en EPOC y enfermedades neuromusculares
 
@@ -53,9 +55,9 @@ Esto vale tanto si comprás como si alquilás. Es la diferencia entre recibir un
 
 ## Equipos relacionados
 
-- ![BiPAP BMC G3 con frecuencia respiratoria y humidificador](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) BiPAP BMC G3 con frecuencia respiratoria y humidificador — $1.300.000
+- ![BiPAP BMC G3 con frecuencia respiratoria y humidificador](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) [BiPAP BMC G3 con frecuencia respiratoria y humidificador](https://insersalud.com/producto/bipap-bmc-g3) — $1.300.000
 
-- ![Ventilador STELLAR 150 ResMed con humidificador y batería](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) Ventilador STELLAR 150 ResMed con humidificador y batería — U$S 7.342
+- ![Ventilador STELLAR 150 ResMed con humidificador y batería](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) Ventilador STELLAR 150 ResMed con humidificador y batería — U$S 7.342 (≈ $12.151.010)
 
 ## Preguntas frecuentes
 
@@ -69,7 +71,7 @@ El CPAP da una presión fija continua; el BiPAP da dos presiones (inhalación y 
 
 ### ¿Alquilan BiPAP?
 
-Sí, ofrecemos venta y alquiler de BiPAP en Córdoba con entrega a domicilio y soporte técnico.
+Sí, ofrecemos venta y alquiler de BiPAP en Córdoba con entrega a domicilio y soporte técnico. Tanto en la compra como en el alquiler, la máscara se cobra aparte, y te asesoramos para elegirla.
 
 ### ¿Sirve para EPOC y ELA?
 
@@ -81,7 +83,7 @@ Trabajamos de forma particular y te ayudamos con el reintegro: te entregamos pre
 
 ### ¿Se puede pagar en cuotas?
 
-Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%), 6 cuotas (+24%) o 9 cuotas (+39%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
+Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+17%), 6 cuotas (+29%) o 9 cuotas (+44%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
 
 ## También te puede servir
 
@@ -101,7 +103,9 @@ Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%)
 
 - [Curso gratuito (ebook): Ventilación no invasiva (CPAP y BiPAP)](https://insersalud.com/academia/ebook/ventilacion-no-invasiva)
 
-INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
+- [Ventilación no invasiva (VNI) domiciliaria en Córdoba](https://insersalud.com/ventilacion-no-invasiva-domiciliaria-cordoba)
+
+INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320?text=Hola%2C%20estoy%20viendo%20%22BiPAP%20en%20C%C3%B3rdoba%3A%20venta%20y%20alquiler%22%20en%20insersalud.com%20y%20quiero%20hacer%20una%20consulta.) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
 
 ---
 

@@ -15,7 +15,9 @@ publisher: INSER SALUD (https://insersalud.com)
 
 En INSER SALUD llevamos el oxígeno a tu casa en Córdoba. Ofrecemos oxigenoterapia domiciliaria con concentradores de oxígeno fijos y portátiles, en venta y alquiler, con entrega, instalación y capacitación de uso.
 
-Aparatología aprobada por ANMAT · Entrega a domicilio en el día en Córdoba · +500 pacientes.
+[Pedir precio de alquiler por WhatsApp](https://wa.me/5493512065320?text=Hola%2C%20quiero%20saber%20el%20precio%20del%20alquiler%20de%20ox%C3%ADgeno%20a%20domicilio%20en%20C%C3%B3rdoba.)
+
+Aparatología aprobada por ANMAT · Entrega a domicilio en el día en Córdoba · +500 pacientes · [Dirige: Lic. Sergio Giorda, kinesiólogo (MP 2123)](https://insersalud.com/sobre-nosotros).
 
 ## ¿Qué es la oxigenoterapia domiciliaria?
 
@@ -37,13 +39,13 @@ La instalación la hace personal profesional especializado, que te explica cómo
 
 Esto vale tanto si comprás como si alquilás. Es la diferencia entre recibir un aparato y empezar un tratamiento.
 
-## Qué quiere decir "oxígeno 24 horas"
+## Oxígeno todo el día: qué quiere decir
 
 Es una consulta que mezcla dos cosas distintas.
 
-Una es el equipo. Los concentradores estacionarios que entregamos están declarados para uso continuo las 24 horas, así que soportan cualquier esquema que te hayan indicado. El BMC trabaja entre 0,5 y 5 litros por minuto con pureza igual o mayor al 93%, y el [Yuwell de 10 litros](https://insersalud.com/concentrador-oxigeno-10-litros) llega hasta 10 L/min para casos de alta demanda.
+Una es el equipo. Los concentradores estacionarios que entregamos están declarados para uso continuo, de día y de noche, así que soportan cualquier esquema que te hayan indicado. El BMC trabaja entre 0,5 y 5 litros por minuto con pureza igual o mayor al 93%, y el [Yuwell de 10 litros](https://insersalud.com/concentrador-oxigeno-10-litros) llega hasta 10 L/min para casos de alta demanda.
 
-La otra es cuántas horas por día tenés que usarlo, y eso lo define tu médico según los resultados de saturación y gases en sangre. En oxigenoterapia domiciliaria las indicaciones suelen ser de muchas horas diarias, generalmente entre 16 y 24.
+La otra es cuántas horas por día tenés que usarlo, y eso lo define tu médico según los resultados de saturación y gases en sangre. En oxigenoterapia domiciliaria las indicaciones suelen ser de muchas horas diarias, generalmente de 16 o más.
 
 Y una aclaración práctica: respondemos por WhatsApp todos los días de 8 a 20 hs; no hay guardia ni atención de urgencias. La entrega y la instalación en Córdoba las coordinamos con vos.
 
@@ -95,9 +97,9 @@ El alquiler se cotiza por WhatsApp en el día, según el equipo y el flujo que i
 
 En INSER SALUD alquilamos y vendemos concentradores de oxígeno en Córdoba: te lo llevamos a tu casa, lo dejamos configurado según la indicación médica y te explicamos cómo usarlo. Escribinos por WhatsApp al +54 9 351 206-5320; el soporte es de 8 a 20 hs. No atendemos urgencias: ante una emergencia, llamá a tu servicio de emergencias.
 
-### ¿Atienden las 24 horas o los fines de semana?
+### ¿Atienden de noche o los fines de semana?
 
-Atendemos todos los días de 8 a 20 hs por WhatsApp y teléfono. No hay guardia técnica ni atendemos urgencias: ante una emergencia, llamá a tu servicio de emergencias. Los concentradores que entregamos sí están preparados para uso continuo las 24 horas del día, y la entrega e instalación en Córdoba la coordinamos con vos, normalmente en el día.
+Atendemos todos los días, también sábados y domingos, de 8 a 20 hs por WhatsApp y teléfono. No hay guardia técnica ni atendemos urgencias: ante una emergencia, llamá a tu servicio de emergencias. Los concentradores que entregamos sí están preparados para uso continuo, de día y de noche, y la entrega e instalación en Córdoba la coordinamos con vos, normalmente en el día.
 
 ### ¿Hacen entrega de oxígeno a domicilio en Córdoba?
 
@@ -113,11 +115,11 @@ El fijo es para uso continuo en casa; el portátil tiene batería para salir o v
 
 ### ¿Venden o alquilan?
 
-Las dos cosas. Tenés el concentrador BMC estacionario desde $999.000 y opciones de alquiler.
+Las dos cosas. Tenés el concentrador BMC estacionario desde $999.000 y el [alquiler de concentrador de oxígeno en Córdoba](https://insersalud.com/alquiler-concentrador-oxigeno-cordoba), que se cotiza por WhatsApp.
 
 ### ¿Puedo usar el concentrador toda la noche mientras duermo?
 
-Los concentradores estacionarios que entregamos están declarados para uso continuo las 24 horas y entregan flujo continuo. Los portátiles a pulso liberan oxígeno cuando detectan la inspiración, y durante el sueño la respiración se vuelve más suave: por eso solo se usan de noche si son de flujo continuo y tu médico lo autorizó. Cuántas horas por día usarlo lo define tu médico.
+Los concentradores estacionarios que entregamos están declarados para uso continuo, de día y de noche, y entregan flujo continuo. Los portátiles a pulso liberan oxígeno cuando detectan la inspiración, y durante el sueño la respiración se vuelve más suave: por eso solo se usan de noche si son de flujo continuo y tu médico lo autorizó. Cuántas horas por día usarlo lo define tu médico.
 
 ### ¿Cuánta electricidad consume un concentrador de oxígeno?
 
@@ -133,13 +135,15 @@ Trabajamos de forma particular y te ayudamos con el reintegro: te entregamos pre
 
 ### ¿Se puede pagar en cuotas?
 
-Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%), 6 cuotas (+24%) o 9 cuotas (+39%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
+Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+17%), 6 cuotas (+29%) o 9 cuotas (+44%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
 
 ## También te puede servir
 
+- [Concentrador o tubo de oxígeno: diferencias](https://insersalud.com/concentrador-o-tubo-de-oxigeno)
+
 - [Todo el alquiler de equipos respiratorios en Córdoba](https://insersalud.com/alquiler-equipos-respiratorios-cordoba)
 
-- [Alquiler de concentrador de oxígeno](https://insersalud.com/alquiler-concentrador-oxigeno-cordoba)
+- [Alquiler de concentrador de oxígeno en Córdoba](https://insersalud.com/alquiler-concentrador-oxigeno-cordoba)
 
 - [Concentrador de oxígeno portátil](https://insersalud.com/concentrador-oxigeno-portatil-cordoba)
 
@@ -151,7 +155,7 @@ Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%)
 
 - [Curso gratuito (ebook): Oxigenoterapia, de la guardia a casa (equipos domiciliarios)](https://insersalud.com/academia/ebook/oxigenoterapia)
 
-INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
+INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320?text=Hola%2C%20estoy%20viendo%20%22Ox%C3%ADgeno%20a%20domicilio%20en%20C%C3%B3rdoba%22%20en%20insersalud.com%20y%20quiero%20hacer%20una%20consulta.) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
 
 ---
 

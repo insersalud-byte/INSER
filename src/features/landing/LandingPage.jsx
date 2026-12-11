@@ -390,7 +390,7 @@ const tienda = [
         ],
     },
     {
-        name: 'Concentrador de Oxígeno YUWELL Estacionario', slug: 'concentrador-de-oxigeno-estacionario1', price: 'U$S 713', img: '/artifacts/products/b9875919-47d8-482e-ba62-800aff89739d.jpeg', badge: null, note: 'Para uso domiciliario. 5 L/min.', category: 'Concentrador',
+        name: 'Concentrador de Oxígeno YUWELL Estacionario', slug: 'concentrador-de-oxigeno-estacionario1', price: 'U$S 713', img: '/artifacts/products/yuwell_estacionario_ruedas.jpg', badge: null, note: 'Para uso domiciliario. 5 L/min.', category: 'Concentrador',
         specs: [
             ['Fabricante', 'YUWELL (China)'],
             ['Tipo', 'Concentrador estacionario (domiciliario)'],
@@ -1062,7 +1062,7 @@ const guides = [
         title: 'Concentrador de O₂',
         question: '¿Qué es la oxigenoterapia?',
         short: 'Equipo que toma aire del ambiente y entrega oxígeno puro (≥93%) al paciente.',
-        img: '/artifacts/products/b9875919-47d8-482e-ba62-800aff89739d.jpeg',
+        img: '/artifacts/products/yuwell_estacionario_ruedas.jpg',
         long: [
             'La oxigenoterapia domiciliaria se usa cuando la saturación de oxígeno baja por debajo de lo normal. Se indica en EPOC, fibrosis pulmonar, ELA avanzada, hipertensión pulmonar y otras condiciones.',
             'Los concentradores estacionarios son para uso continuo en casa (más potentes: de 5 L/min y de 10 L/min). Los portátiles (a batería, con pulso y flujo continuo hasta 2 L/min) son para mantener movilidad y viajar.',

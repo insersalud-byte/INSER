@@ -58,7 +58,7 @@ Ventajas del concentrador estacionario:
 ✅ Disponible en alquiler con entrega e instalación en el día en Córdoba
 
 Modelos en venta (el alquiler se cotiza por WhatsApp, solo en Córdoba):
-• YUWELL Estacionario 5L — U$S 713
+• YUWELL Estacionario 5L — U$S 713 (≈ $1.180.015)
 • Otros modelos según disponibilidad
 
 El concentrador estacionario es la opción ideal para usar durante la noche y en las horas en que el paciente está en el hogar. Para salir, se complementa con concentrador portátil o mochila.
@@ -72,14 +72,14 @@ Los concentradores portátiles te permiten mantener la actividad diaria fuera de
 Modelos disponibles en Inser Salud:
 
 👑 GCE Zen-O — Premium con carrito y 2 baterías
-• Precio: U$S 3.747
+• Precio: U$S 3.747 (≈ $6.201.285)
 • Pulso y flujo continuo de 0,5 a 2 L/min
 • Incluye carrito y 2 baterías para máxima autonomía
 • Homologado para vuelos comerciales
 • La opción premium para el paciente más activo
 
 💨 Philips SimplyGo — Pulso y flujo continuo
-• Precio: U$S 3.887
+• Precio: U$S 3.887 (≈ $6.432.985)
 • Flujo continuo de 0,5 a 2 L/min, además del modo pulso
 • Apto para viajes
 
@@ -94,7 +94,7 @@ Contenido del kit mochila de Inser Salud:
 • 1 regulador de flujo
 • 1 bolso transportador especializado
 • Carga de oxígeno incluida
-• Precio referencia: U$S 270
+• Precio referencia: U$S 270 (≈ $446.850)
 
 ¿Cuándo conviene la mochila de oxígeno?
 • Salidas de 2 a 4 horas fuera del hogar
@@ -145,11 +145,11 @@ Importante: el ejercicio debe realizarse siempre con oxígeno suplementario si e
 
 ## Equipos para Fibrosis Pulmonar
 
-- ![GCE Zen-O (2 baterías + carro)](https://insersalud.com/artifacts/products/47b7a3ad-17b0-41c1-a9a9-0b26530f595e.jpg) GCE Zen-O (2 baterías + carro) — U$S 3.747
+- ![GCE Zen-O (2 baterías + carro)](https://insersalud.com/artifacts/products/47b7a3ad-17b0-41c1-a9a9-0b26530f595e.jpg) GCE Zen-O (2 baterías + carro) — U$S 3.747 (≈ $6.201.285)
 
-- ![Concentrador YUWELL Estacionario](https://insersalud.com/artifacts/products/b9875919-47d8-482e-ba62-800aff89739d.jpeg) Concentrador YUWELL Estacionario — U$S 713
+- ![Concentrador YUWELL Estacionario](https://insersalud.com/artifacts/products/yuwell_estacionario_ruedas.jpg) Concentrador YUWELL Estacionario — U$S 713 (≈ $1.180.015)
 
-- ![Mochila de Oxígeno Portátil](https://insersalud.com/artifacts/products/c1aa3c71-a9fb-422a-82ac-222625d0bd3a.jpg) Mochila de Oxígeno Portátil — U$S 270
+- ![Mochila de Oxígeno Portátil](https://insersalud.com/artifacts/products/c1aa3c71-a9fb-422a-82ac-222625d0bd3a.jpg) Mochila de Oxígeno Portátil — U$S 270 (≈ $446.850)
 
 ## Preguntas frecuentes sobre Fibrosis Pulmonar
 
@@ -187,7 +187,7 @@ Contenido revisado por el **Lic. Sergio Giorda**, kinesiólogo y fisioterapeuta,
 
 Esta información es orientativa y no reemplaza la consulta médica. El equipo y los parámetros de uso los indica tu médico tratante.
 
-INSER SALUD — equipos y asesoramiento para Fibrosis Pulmonar en Córdoba. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320) · [Llamar](tel:+5493512065320).
+INSER SALUD — equipos y asesoramiento para Fibrosis Pulmonar en Córdoba. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320?text=Hola%2C%20estoy%20viendo%20la%20p%C3%A1gina%20de%20Fibrosis%20Pulmonar%20en%20insersalud.com%20y%20quiero%20hacer%20una%20consulta.) · [Llamar](tel:+5493512065320).
 
 ---
 

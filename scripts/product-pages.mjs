@@ -42,9 +42,11 @@ const CATEGORIAS = {
     portatiles: { label: 'Concentradores de oxígeno portátiles', href: '/comprar-concentrador-oxigeno-portatil-argentina', ver: 'Ver los concentradores de oxígeno portátiles', otros: 'Otros equipos de oxígeno portátil' },
     cpap: { label: 'CPAP y AutoCPAP', href: '/comprar-cpap-argentina', ver: 'Ver los CPAP y AutoCPAP con precio', otros: 'Otros CPAP y AutoCPAP' },
     bipap: { label: 'BiPAP', href: '/comprar-bipap-argentina', ver: 'Ver BiPAP y equipos de ventilación', otros: 'Otros equipos de ventilación' },
+    diagnostico: { label: 'Polígrafo respiratorio', href: '/comprar-poligrafo-argentina', ver: 'Ver el polígrafo respiratorio para profesionales', otros: 'Otros equipos de diagnóstico' },
 };
 
-// familia: nasal | nasobucal | pillow | uti | pediatrica | tubuladura | estacionario | portatil | mochila | cpap | autocpap | bipap
+// familia: nasal | nasobucal | pillow | uti | pediatrica | tubuladura | estacionario | portatil | mochila | cpap | autocpap | bipap | poligrafo
+// specsFuera (opcional): filas del catalogo que no se muestran en esta ficha (dato dudoso o que no corresponde).
 // titulo: va en <title> (marca y modelo adelante, para no competir con la pagina de categoria).
 // resumen (opcional): primera frase de la meta description cuando la del feed es muy larga.
 // h1 (opcional): encabezado de la pagina cuando conviene que arranque por marca y modelo.
@@ -76,6 +78,8 @@ export const FICHAS = [
     { id: 'tubuladura-cpap-bipap', familia: 'tubuladura', cat: 'mascaras', resumen: 'Tubuladura de repuesto para CPAP, AutoCPAP y BiPAP, de 22 mm de diámetro estándar y 1,8 m de largo.', nombre: 'Tubuladura para CPAP y BiPAP (22 mm, 1,8 m)', titulo: 'Tubuladura para CPAP y BiPAP de 22 mm' },
     // ---- Oxigeno ----
     { id: 'concentrador-de-oxigeno-bmc-estacionario', familia: 'estacionario', cat: 'estacionarios', nota: true, nombre: 'Concentrador de oxígeno BMC estacionario de 5 L/min', h1: 'BMC estacionario de 5 L/min: concentrador de oxígeno con control remoto', titulo: 'BMC estacionario 5 L/min: concentrador de oxígeno' },
+    // Dic 2026: el modelo no va en el nombre (la foto dice 8F-5A, el catalogo no lo confirma); "con ruedas" lo distingue del 7F-5B.
+    { id: 'concentrador-yuwell-estacionario-5l', familia: 'estacionario', cat: 'estacionarios', nombre: 'Concentrador de oxígeno Yuwell estacionario de 5 L/min con ruedas', h1: 'Yuwell estacionario de 5 L/min con ruedas: concentrador de oxígeno', titulo: 'Yuwell estacionario 5 L/min con ruedas: concentrador', resumen: 'Concentrador de oxígeno estacionario Yuwell de 0,5 a 5 L/min, pureza 93% ± 3%, menos de 45 dB y ruedas (14 kg).' },
     { id: 'concentrador-de-oxigeno-yuwell-7f-5b', familia: 'estacionario', cat: 'estacionarios', nota: true, nombre: 'Concentrador de oxígeno Yuwell 7F-5B de 5 L/min', h1: 'Yuwell 7F-5B: concentrador de oxígeno estacionario de 5 L/min', titulo: 'Yuwell 7F-5B: estacionario 5 L/min con humidificador' },
     { id: 'gce-zen-o', familia: 'portatil', cat: 'portatiles', nota: true, resumen: 'Concentrador de oxígeno portátil GCE Zen-O con pulso y flujo continuo de 0,5 a 2 L/min, 2 baterías y carro. Apto para vuelos.', nombre: 'Concentrador de oxígeno portátil GCE Zen-O', h1: 'GCE Zen-O: concentrador de oxígeno portátil con 2 baterías y carro', titulo: 'GCE Zen-O: concentrador de oxígeno portátil' },
     { id: 'philips-simplygo', familia: 'portatil', cat: 'portatiles', nota: true, nombre: 'Concentrador de oxígeno portátil Philips SimplyGo', h1: 'Philips SimplyGo: concentrador de oxígeno portátil', titulo: 'Philips SimplyGo: concentrador de oxígeno portátil' },
@@ -87,11 +91,11 @@ export const FICHAS = [
     { id: 'cpap-yuwell-yh-360', familia: 'cpap', cat: 'cpap', nombre: 'CPAP Yuwell YH-360 con humidificador', h1: 'Yuwell YH-360: CPAP fijo con humidificador', titulo: 'Yuwell YH-360: CPAP con humidificador, precio', resumen: 'CPAP fijo Yuwell YH-360 con humidificador calefactado y presión de 4 a 20 cm H2O.' },
     // ---- BiPAP ----
     { id: 'bipap-bmc-g3', familia: 'bipap', cat: 'bipap', nombre: 'BiPAP BMC G3 S/T con humidificador', h1: 'BMC G3: BiPAP S/T con frecuencia respiratoria de respaldo', titulo: 'BMC G3: BiPAP S/T con humidificador, precio', resumen: 'BiPAP BMC G3 S/T con frecuencia respiratoria de respaldo y humidificador calefactado.' },
+    // ---- Diagnostico (equipo para profesionales; la opcion con 30 canulas se muestra en la misma ficha) ----
+    { id: 'poligrafo-bmc-yh-600b-pro', familia: 'poligrafo', cat: 'diagnostico', nota: true, specsFuera: /^canales$/i, nombre: 'Polígrafo respiratorio BMC YH-600B PRO', h1: 'BMC YH-600B PRO: polígrafo respiratorio para profesionales', titulo: 'BMC YH-600B PRO: polígrafo de 4 canales con software', resumen: 'Polígrafo respiratorio BMC YH-600B PRO de 4 canales con software, para profesionales. Solo o con 30 cánulas Luer Lock.' },
     // PENDIENTES (no publicar hasta que lo confirme el dueño):
     // - autocpap-philips-dreamstation y cpap-philips-dreamstation: confirmar stock y version del equipo.
     // - autocpap-bmc-g2s-mini: confirmar el precio (U$S 1.400; el slug viejo era de un combo con almohadillas).
-    // - concentrador-yuwell-estacionario-5l: la foto dice "8F-5A" y el catalogo no trae el modelo;
-    //   sin ese dato no se distingue del Yuwell 7F-5B.
     // - mochila-de-oxigeno: falta saber si se envia al resto del pais (la recarga es en Cordoba).
 ];
 
@@ -112,7 +116,7 @@ const MASCARAS = new Set(['nasal', 'nasobucal', 'pillow', 'uti', 'pediatrica']);
 const esInsumo = (fam) => MASCARAS.has(fam) || fam === 'tubuladura';
 
 // "Máscara nasal BMC N4 con apoya frente" -> "la máscara nasal BMC N4 con apoya frente" (para frases).
-const ARTICULOS = { 'máscara': 'la', almohadillas: 'las', tubuladura: 'la', concentrador: 'el', mochila: 'la' };
+const ARTICULOS = { 'máscara': 'la', almohadillas: 'las', tubuladura: 'la', concentrador: 'el', mochila: 'la', 'polígrafo': 'el' };
 function cortoDe(nombre) {
     const base = nombre.replace(/\s*\([^)]*\)/g, '').replace(/:.*$/, '').trim();
     const primera = base.split(' ')[0];
@@ -131,6 +135,9 @@ function sobreElModelo(review, desc) {
         return w.length > 0 && w.filter((k) => yaDicho.has(k)).length / w.length < 0.6;
     }).join(' ');
 }
+
+// "Opción con 30 cánulas Luer Lock: U$S 1.794." -> "U$S 1.794" (null si la nota no lo trae).
+const precioCanulas = (nota) => (String(nota || '').match(/30 c[áa]nulas[^.]*?:\s*(U\$S\s?[\d.,]*\d)/i) || [])[1] || null;
 
 function precioDe(raw) {
     const s = String(raw || '').trim();
@@ -234,6 +241,18 @@ ${verCat}`;
 <h2>Cómo lo recibís</h2>
 <p>El equipo llega configurado según tu indicación médica. En Córdoba la instalación la hace personal profesional en tu domicilio; al resto del país lo enviamos ya configurado y te guiamos la puesta en marcha por WhatsApp.</p>
 <p>En Córdoba también alquilamos BiPAP con entrega e instalación a domicilio: mirá <a href="/bipap-cordoba">BiPAP en Córdoba</a>.</p>`;
+        case 'poligrafo': {
+            const conCanulas = precioCanulas(d.nota);
+            return `<h2>${conCanulas ? 'Dos opciones: solo o con 30 cánulas' : 'Precio del equipo'}</h2>
+<p>El equipo solo cuesta ${escTxt(pesosPrimero(d.precio.texto))}.${conCanulas ? ` La versión con 30 cánulas Luer Lock incluidas cuesta ${escTxt(pesosPrimero(conCanulas))}.` : ''} La cánula es el insumo descartable de cada estudio y se cambia por paciente: la opción con 30 unidades sirve para empezar a hacer estudios sin comprar los insumos por separado.</p>
+<h2>Para quién es</h2>
+<p>Para profesionales e instituciones de salud que hacen estudios del sueño domiciliarios: neumonólogos, clínicas del sueño, centros de diagnóstico y consultorios de kinesiología respiratoria. La interpretación del estudio la hace el médico.</p>
+<p>Registra flujo aéreo nasal, ronquido, saturación de oxígeno y frecuencia cardíaca, con software de descarga y análisis para el informe. Está pensado para rotar entre pacientes: se entrega a la noche, se retira a la mañana y queda listo para el siguiente estudio.</p>
+<p>La capacitación de uso del equipo y del software está incluida: presencial en Córdoba y guiada a distancia en el resto del país.</p>
+<h2>¿Sos paciente y querés hacerte el estudio?</h2>
+<p>El precio de esta página es el del equipo. Si querés hacerte una poligrafía en Córdoba, la hacemos nosotros en tu casa: mirá <a href="/estudio-del-sueno-cordoba">poligrafía respiratoria domiciliaria en Córdoba</a> y pedí el precio del estudio por WhatsApp.</p>
+${verCat}`;
+        }
         case 'mochila':
             return `<h2>Para qué sirve</h2>
 <p>Es un tubo portátil de oxígeno medicinal con regulador y bolso de transporte. No necesita electricidad ni batería y rinde entre 1 y 3 horas según el flujo indicado: sirve para salidas cortas o un turno médico.</p>
@@ -277,6 +296,14 @@ function preguntas(f, d) {
         qs.push({ q: '¿Incluye la máscara?', a: 'No. La máscara se compra aparte y se elige según la indicación y el talle de la cara. Te ayudamos a elegirla por WhatsApp antes de comprar.' });
         qs.push({ q: '¿Necesito indicación médica?', a: 'Sí. El BiPAP, el modo y las presiones los define tu médico. Mandanos la indicación por WhatsApp y te confirmamos que el equipo cubre lo indicado antes de que compres.' });
         qs.push({ q: '¿Se puede alquilar en lugar de comprar?', a: 'En Córdoba Capital y alrededores alquilamos BiPAP con entrega e instalación a domicilio; el modelo disponible y el valor se confirman por WhatsApp. Al resto del país vendemos con envío.' });
+    } else if (f.familia === 'poligrafo') {
+        const conCanulas = precioCanulas(d.nota);
+        qs.push({ q: '¿Viene con cánulas?', a: conCanulas
+            ? `Hay dos opciones: el equipo solo, a ${pesosPrimero(d.precio.texto)}, o el equipo con 30 cánulas Luer Lock incluidas, a ${pesosPrimero(conCanulas)}. La cánula es descartable y se cambia en cada estudio.`
+            : 'Consultanos por WhatsApp la opción con cánulas Luer Lock incluidas. La cánula es descartable y se cambia en cada estudio.' });
+        qs.push({ q: '¿Quién puede comprarlo?', a: 'Está orientado a profesionales e instituciones de salud. La interpretación del estudio la hace el médico.' });
+        qs.push({ q: '¿Incluye capacitación?', a: 'Sí: capacitación de uso del equipo y del software, presencial en Córdoba o guiada a distancia en el resto del país, y soporte técnico.' });
+        qs.push({ q: 'Quiero hacerme el estudio, no comprar el equipo', a: 'En Córdoba lo hacemos nosotros a domicilio: dormís una noche con el polígrafo y te entregamos el informe para tu médico. El precio del estudio te lo pasamos por WhatsApp.' });
     } else if (f.familia === 'mochila') {
         qs.push({ q: '¿Cuánto dura la carga?', a: 'Entre 1 y 3 horas según el flujo indicado.' });
         qs.push({ q: '¿Dónde se recarga?', a: 'En INSER SALUD, en Córdoba.' });
@@ -298,7 +325,7 @@ function compraYGarantia(f, d) {
     } else {
         li.push('<strong>Envío:</strong> en Córdoba Capital la entrega es sin cargo y en el día. Al resto del país el envío tiene costo y tarda de 3 a 7 días hábiles; te confirmamos el valor para tu destino por WhatsApp.');
     }
-    if (esInsumo(f.familia) || f.familia === 'mochila') {
+    if (esInsumo(f.familia) || f.familia === 'mochila' || f.familia === 'poligrafo') {
         li.push('<strong>Pago:</strong> efectivo, transferencia o tarjeta.');
     } else if (d.sinInteres) {
         // Solo la frase de las cuotas (el envio ya esta en el punto anterior) y, si el catalogo la declara, la condicion de stock.
@@ -318,7 +345,8 @@ function compraYGarantia(f, d) {
     } else {
         li.push('<strong>Devoluciones:</strong> si comprás a distancia tenés 10 días corridos para arrepentirte de la compra. <a href="/politica-de-devoluciones">Política de devoluciones</a>.');
     }
-    li.push('<strong>Factura y reintegro:</strong> trabajamos de forma particular y te entregamos presupuesto formal y factura para que gestiones el reintegro ante tu obra social o prepaga. <a href="/reintegro-obra-social-cpap-oxigeno">Cómo pedir el reintegro</a>.');
+    if (f.familia === 'poligrafo') li.push('<strong>Factura:</strong> emitimos factura y presupuesto formal para instituciones.');
+    else li.push('<strong>Factura y reintegro:</strong> trabajamos de forma particular y te entregamos presupuesto formal y factura para que gestiones el reintegro ante tu obra social o prepaga. <a href="/reintegro-obra-social-cpap-oxigeno">Cómo pedir el reintegro</a>.');
     return `<h2>Envío, pago y garantía</h2>\n<ul class="lista">\n${li.map((x) => `<li>${x}</li>`).join('\n')}\n</ul>`;
 }
 
@@ -446,7 +474,7 @@ export function construirFichas({ FEED, catalogo, SALUD, esc, attr, imageSize, w
         datos.set(f.id, {
             f: { ...f, corto: cortoDe(f.nombre) },
             p, precio, imagenes,
-            specs: (cat.specs || []).filter(([k]) => !SPECS_FUERA.test(String(k).trim()))
+            specs: (cat.specs || []).filter(([k]) => !SPECS_FUERA.test(String(k).trim()) && !(f.specsFuera && f.specsFuera.test(String(k).trim())))
                 .map(([k, v]) => [k, String(v).replace(/\s*\((premium|ultra silencioso)\)/i, '')]),
             specsTodas: cat.specs || [],
             sobre: sobreElModelo(filas.map((c) => c.review || '').find(Boolean) || '', p.desc),
@@ -494,7 +522,10 @@ export function construirFichas({ FEED, catalogo, SALUD, esc, attr, imageSize, w
             puntos.push('Llega configurado según tu indicación médica');
             puntos.push('La máscara se compra aparte: te ayudamos a elegirla');
         }
-        puntos.push('Factura para gestionar el reintegro ante tu obra social o prepaga');
+        if (f.familia === 'poligrafo') {
+            puntos.push('Capacitación de uso del equipo y del software incluida');
+            puntos.push('Factura y presupuesto formal para instituciones');
+        } else puntos.push('Factura para gestionar el reintegro ante tu obra social o prepaga');
 
         const galeria = `<div class="fotos">
 <div class="foto-principal">${picture(imagenes[0], f.nombre, ' id="foto-principal" fetchpriority="high" decoding="async"')}</div>

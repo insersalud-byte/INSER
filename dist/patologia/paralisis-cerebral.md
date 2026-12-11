@@ -57,25 +57,25 @@ Principales problemas respiratorios en PC:
 Trabajamos con máscaras para BiPAP y CPAP en todos los tipos y talles: nasales, nasobucales, de almohadillas y pediátricas. La elección correcta de la interfaz es fundamental: una máscara inadecuada puede arruinar el tratamiento aunque el equipo sea excelente.
 
 👃 Máscaras Nasales (cubren solo la nariz):
-• DreamWear Philips — Mínimo contacto — U$S 153
+• DreamWear Philips — Mínimo contacto — U$S 153 (≈ $253.215)
 • BMC N4 — Diseño ergonómico — Consultá precio
 • BMC N5a — Ultra-slim — Consultá precio
 • RESMED AirFit N20 — Sellado silicona suave — Consultá precio
 • YUWELL — Opción económica — Consultá precio
 
 😮 Máscaras Nasobucales / Full-Face (cubren nariz y boca):
-• DreamWear Full Face Philips — Mínimo contacto — U$S 157
+• DreamWear Full Face Philips — Mínimo contacto — U$S 157 (≈ $259.835)
 • BMC F6 — Amplia visibilidad — Consultá precio
 • RESMED AirFit F20 — Mayor sellado — Consultá precio
 • RESMED AirFit F30 — Mínimo contacto nasobucal — Consultá precio
 • YUWELL YF02 — Opción económica — Consultá precio
 
 👶 Máscaras Pediátricas:
-• HSINER Cirri Mini — Talles XS/S/M/L — U$S 105
-• Máscara Philips Wisp pediátrica (jirafa) — Diseño infantil — U$S 227
+• HSINER Cirri Mini — Talles XS/S/M/L — U$S 105 (≈ $173.775)
+• Máscara Philips Wisp pediátrica (jirafa) — Diseño infantil — U$S 227 (≈ $375.685)
 
 💰 Opción económica:
-• Máscara Nasal RESCOMF — U$S 35
+• Máscara Nasal RESCOMF — U$S 35 (≈ $57.925)
 
 Si la máscara que tenés no te resulta cómoda, o presenta escapes, presión en la piel o intolerancia, tenemos alternativas para encontrar la indicada.
 
@@ -152,22 +152,22 @@ Beneficios en PC:
 ✅ Puede usarlo la familia en domicilio con entrenamiento
 ✅ Mejora el bienestar general del paciente
 
-Precio referencia: U$S 9.084
+Precio referencia: U$S 9.084 (≈ $15.034.020)
 Consultanos disponibilidad y opciones de financiación.
 
 ## Equipos para Parálisis Cerebral
 
 - ![BiPAP BMC G3 (con FR y humidificador)](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) BiPAP BMC G3 (con FR y humidificador) — $1.300.000
 
-- ![Máscara Nasal DreamWear (mínimo contacto)](https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg) Máscara Nasal DreamWear (mínimo contacto) — U$S 153
+- ![Máscara Nasal DreamWear (mínimo contacto)](https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg) Máscara Nasal DreamWear (mínimo contacto) — U$S 153 (≈ $253.215)
 
-- ![Máscara Nasobucal DreamWear Philips](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) Máscara Nasobucal DreamWear Philips — U$S 157
+- ![Máscara Nasobucal DreamWear Philips](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) Máscara Nasobucal DreamWear Philips — U$S 157 (≈ $259.835)
 
-- ![Máscara Nasal RESCOMF CPAP/BIPAP](https://insersalud.com/artifacts/products/1751037583753-1000306949.jpg) Máscara Nasal RESCOMF CPAP/BIPAP — U$S 35
+- ![Máscara Nasal RESCOMF CPAP/BIPAP](https://insersalud.com/artifacts/products/1751037583753-1000306949.jpg) Máscara Nasal RESCOMF CPAP/BIPAP — U$S 35 (≈ $57.925)
 
-- ![Máscara Nasal Philips Wisp pediátrica (jirafa)](https://insersalud.com/artifacts/products/876bc618-e07c-4007-8341-8660f0226cb4.jpg) Máscara Nasal Philips Wisp pediátrica (jirafa) — U$S 227
+- ![Máscara Nasal Philips Wisp pediátrica (jirafa)](https://insersalud.com/artifacts/products/876bc618-e07c-4007-8341-8660f0226cb4.jpg) Máscara Nasal Philips Wisp pediátrica (jirafa) — U$S 227 (≈ $375.685)
 
-- ![COUGH ASSIST — Asistente de Tos](https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg) COUGH ASSIST — Asistente de Tos — U$S 9.084
+- ![COUGH ASSIST — Asistente de Tos](https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg) COUGH ASSIST — Asistente de Tos — U$S 9.084 (≈ $15.034.020)
 
 ## Preguntas frecuentes sobre Parálisis Cerebral
 
@@ -201,7 +201,7 @@ Contenido revisado por el **Lic. Sergio Giorda**, kinesiólogo y fisioterapeuta,
 
 Esta información es orientativa y no reemplaza la consulta médica. El equipo y los parámetros de uso los indica tu médico tratante.
 
-INSER SALUD — equipos y asesoramiento para Parálisis Cerebral en Córdoba. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320) · [Llamar](tel:+5493512065320).
+INSER SALUD — equipos y asesoramiento para Parálisis Cerebral en Córdoba. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320?text=Hola%2C%20estoy%20viendo%20la%20p%C3%A1gina%20de%20Par%C3%A1lisis%20Cerebral%20en%20insersalud.com%20y%20quiero%20hacer%20una%20consulta.) · [Llamar](tel:+5493512065320).
 
 ---
 

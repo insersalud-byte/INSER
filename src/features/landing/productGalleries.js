@@ -37,10 +37,7 @@ export const productGalleries = {
     "/artifacts/products/61d03a00-f82b-4f8d-9761-9324e632a1b0.jpg",
   ],
   "concentrador-de-oxigeno-estacionario1": [
-    "/artifacts/products/b9875919-47d8-482e-ba62-800aff89739d.jpeg",
-    "/artifacts/products/2a8114b7-8c86-49d7-ab6b-6e15a9c48fad.jpeg",
-    "/artifacts/products/aaddd83f-e98e-45d7-9f16-43fa6a7e2e7c.jpeg",
-    "/artifacts/products/0f91ac58-4c98-4160-855d-2518d3b5def2.jpeg",
+    "/artifacts/products/yuwell_estacionario_ruedas.jpg",
   ],
   "concentrador-de-oxigeno-portatil-simplygo": [
     "/artifacts/products/e5627e6c-819d-40b2-8c96-9d96340f5ebc.jpg",
@@ -144,9 +141,9 @@ export const productGalleries = {
   ],
   "poligrafo-bmc-yh-600b-pro-": [
     "/artifacts/products/1752508033704-poligrafobmc.jpg",
-    "/artifacts/products/1752508033704-poligrafo.jpg",
+    "/artifacts/products/poligrafo_bmc_frente.jpg",
     "/artifacts/products/1752508043570-bmcpo.jpg",
-    "/artifacts/products/1752508060437-bmcpoli.jpg",
+    "/artifacts/products/poligrafo_bmc_kit.jpg",
   ],
   "stellar-50-resmed-con-humidificador-y-bateria": [
     "/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg",

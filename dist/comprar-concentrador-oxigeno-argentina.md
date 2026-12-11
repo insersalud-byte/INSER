@@ -15,7 +15,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 En INSER SALUD vendemos concentradores de oxígeno fijos y portátiles con envío a todo el país. Para oxigenoterapia domiciliaria en EPOC, fibrosis pulmonar y otras indicaciones, te enviamos el equipo aprobado por ANMAT a cualquier provincia.
 
-Aparatología aprobada por ANMAT · Envío a todo el país · +500 pacientes.
+Aparatología aprobada por ANMAT · Envío a todo el país · +500 pacientes · [Dirige: Lic. Sergio Giorda, kinesiólogo (MP 2123)](https://insersalud.com/sobre-nosotros).
 
 ## Concentrador fijo o portátil
 
@@ -69,11 +69,11 @@ El alquiler es solo en Córdoba Capital y alrededores: mirá [alquiler de concen
 
 ## Equipos relacionados
 
-- ![Concentrador de oxígeno BMC estacionario (control remoto + medidor de O₂)](https://insersalud.com/artifacts/products/concentrador_bmc_1.jpg) Concentrador de oxígeno BMC estacionario (control remoto + medidor de O₂) — $999.000
+- ![Concentrador de oxígeno BMC estacionario (control remoto + medidor de O₂)](https://insersalud.com/artifacts/products/concentrador_bmc_1.jpg) [Concentrador de oxígeno BMC estacionario (control remoto + medidor de O₂)](https://insersalud.com/producto/concentrador-de-oxigeno-bmc-estacionario) — $999.000
 
-- ![Concentrador de Oxígeno YUWELL 7F-5B 5 Litros](https://insersalud.com/artifacts/products/concentrador_yuwell_5l.jpg) Concentrador de Oxígeno YUWELL 7F-5B 5 Litros — $1.170.000
+- ![Concentrador de Oxígeno YUWELL 7F-5B 5 Litros](https://insersalud.com/artifacts/products/concentrador_yuwell_5l.jpg) [Concentrador de Oxígeno YUWELL 7F-5B 5 Litros](https://insersalud.com/producto/concentrador-de-oxigeno-yuwell-7f-5b) — $1.170.000
 
-- ![Concentrador portátil GCE Zen-O (2 baterías + carro)](https://insersalud.com/artifacts/products/47b7a3ad-17b0-41c1-a9a9-0b26530f595e.jpg) Concentrador portátil GCE Zen-O (2 baterías + carro) — consultar
+- ![Concentrador portátil GCE Zen-O (2 baterías + carro)](https://insersalud.com/artifacts/products/47b7a3ad-17b0-41c1-a9a9-0b26530f595e.jpg) [Concentrador portátil GCE Zen-O (2 baterías + carro)](https://insersalud.com/producto/gce-zen-o) — consultar
 
 - ![Concentrador YUWELL 10 litros (alto flujo)](https://insersalud.com/artifacts/products/concentrador_yuwell_10l_2.jpg) Concentrador YUWELL 10 litros (alto flujo) — $2.800.000
 
@@ -113,9 +113,13 @@ Trabajamos de forma particular y te ayudamos con el reintegro: te entregamos pre
 
 ### ¿Se puede pagar en cuotas?
 
-Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%), 6 cuotas (+24%) o 9 cuotas (+39%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
+Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+17%), 6 cuotas (+29%) o 9 cuotas (+44%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
 
 ## También te puede servir
+
+- [Concentrador o tubo de oxígeno: diferencias](https://insersalud.com/concentrador-o-tubo-de-oxigeno)
+
+- [Reintegro por obra social o prepaga: cómo pedirlo](https://insersalud.com/reintegro-obra-social-cpap-oxigeno)
 
 - [Precio de CPAP en Argentina (envío a todo el país)](https://insersalud.com/comprar-cpap-argentina)
 
@@ -127,7 +131,7 @@ Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%)
 
 - [Curso gratuito (ebook): Oxigenoterapia, de la guardia a casa (equipos domiciliarios)](https://insersalud.com/academia/ebook/oxigenoterapia)
 
-INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
+INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320?text=Hola%2C%20estoy%20viendo%20%22Precio%20de%20concentradores%20de%20ox%C3%ADgeno%20en%20Argentina%3A%20compr%C3%A1%20con%20env%C3%ADo%20a%20todo%20el%20pa%C3%ADs%22%20en%20insersalud.com%20y%20quiero%20hacer%20una%20consulta.) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
 
 ---
 

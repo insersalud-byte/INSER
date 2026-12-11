@@ -109,9 +109,10 @@ export const FEED = [
         desc: 'Concentrador de oxígeno estacionario Yuwell de alto flujo, regulable de 1 a 10 L/min, para uso continuo. Para alta demanda de oxígeno y centros de rehabilitación pulmonar. Display digital de flujo, alarmas de seguridad por corte de energía y por baja concentración, y ruedas para traslado. Aparatología aprobada por ANMAT. Garantía oficial del fabricante: 1 año. El flujo lo define el médico tratante.',
         link: '/concentrador-oxigeno-10-litros', img: A('concentrador_yuwell_10l_2.jpg'), add: [A('concentrador_yuwell_10l_1.jpg')],
         brand: 'Yuwell', cat: 4551, type: 'Equipos respiratorios > Concentradores de oxígeno', tok: /10 (L|litros)/i },
+    // Tiene ficha (product-pages.mjs): el feed enlaza a /producto/<id> y el link de abajo queda sin efecto.
     { id: 'concentrador-yuwell-estacionario-5l', slug: 'concentrador-de-oxigeno-estacionario1', title: 'Yuwell concentrador de oxígeno estacionario 0,5-5 L/min, con ruedas',
         desc: 'Concentrador de oxígeno estacionario Yuwell para uso domiciliario continuo. Flujo de 0,5 a 5 L/min, pureza de oxígeno del 93% ± 3%, nivel sonoro menor a 45 dB y ruedas para traslado (14 kg). ' + MED_FLUJO,
-        link: '/patologia/epoc', img: A('b9875919-47d8-482e-ba62-800aff89739d.jpeg'), add: [A('2a8114b7-8c86-49d7-ab6b-6e15a9c48fad.jpeg'), A('aaddd83f-e98e-45d7-9f16-43fa6a7e2e7c.jpeg')],
+        link: '/patologia/epoc', img: A('yuwell_estacionario_ruedas.jpg'), add: [],
         brand: 'Yuwell', cat: 4551, type: 'Equipos respiratorios > Concentradores de oxígeno', tok: /YUWELL/i },
     // ---- Concentradores portatiles ----
     { id: 'gce-zen-o', slug: 'concentrador-portatil-gce-zen-o-con-carrito-y-2-baterias', title: 'GCE Zen-O concentrador de oxígeno portátil con 2 baterías y carro, apto vuelos',
@@ -127,9 +128,10 @@ export const FEED = [
         link: '/comprar-concentrador-oxigeno-portatil-argentina', img: A('c1aa3c71-a9fb-422a-82ac-222625d0bd3a.jpg'), add: [],
         brand: '', cat: 499692, type: 'Equipos respiratorios > Oxígeno portátil', tok: /Mochila/i },
     // ---- Diagnostico ----
+    // Tiene ficha (product-pages.mjs): el feed enlaza a /producto/<id> y el link de abajo queda sin efecto.
     { id: 'poligrafo-bmc-yh-600b-pro', slug: 'poligrafo-bmc-yh-600b-pro-', title: 'BMC YH-600B PRO polígrafo respiratorio de 4 canales con software, para profesionales',
         desc: 'Polígrafo respiratorio BMC YH-600B PRO (BMC Medical) de 4 canales con software, para hacer estudios de poligrafía respiratoria domiciliaria. Es un equipo para profesionales y centros de salud. Aprobado por ANMAT.',
-        link: '/comprar-poligrafo-argentina', img: A('1752508033704-poligrafobmc.jpg'), add: [],
+        link: '/comprar-poligrafo-argentina', img: A('1752508033704-poligrafobmc.jpg'), add: [A('poligrafo_bmc_frente.jpg'), A('poligrafo_bmc_kit.jpg'), A('1752508043570-bmcpo.jpg')],
         brand: 'BMC Medical', cat: 3477, type: 'Diagnóstico > Polígrafos respiratorios', tok: /YH-600B/ },
     // Opcion del mismo equipo: no tiene ficha propia, el precio sale de la landing del poligrafo.
     { id: 'poligrafo-bmc-yh-600b-pro-30-canulas', slug: 'poligrafo-bmc-yh-600b-pro-', pag: /30 c[áa]nulas/i, title: 'BMC YH-600B PRO polígrafo respiratorio con 30 cánulas Luer Lock incluidas',

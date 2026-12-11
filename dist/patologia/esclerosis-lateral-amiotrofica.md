@@ -95,7 +95,7 @@ Beneficios demostrados:
 ✅ Puede usarse de forma segura en domicilio (familiar capacitado)
 ✅ Mejora el bienestar y la tranquilidad del paciente y la familia
 
-Precio referencia: U$S 9.084
+Precio referencia: U$S 9.084 (≈ $15.034.020)
 Consultanos disponibilidad y financiación.
 
 ## 🛠️ ¿Cuándo Iniciar la Ventilación No Invasiva (VNI)?
@@ -119,7 +119,7 @@ Equipo de elección para ELA:
 BiPAP con frecuencia respiratoria de respaldo (FR): esencial porque garantiza un número mínimo de respiraciones por minuto aunque el paciente no inicie el ciclo inspiratorio.
 
 • BiPAP BMC G3 con FR y humidificador — $1.300.000
-• STELLAR 150 RESMED con humidificador y batería — U$S 7.342 (etapas avanzadas)
+• STELLAR 150 RESMED con humidificador y batería — U$S 7.342 (≈ $12.151.010) (etapas avanzadas)
 
 Adaptarse al BiPAP, paso a paso:
 
@@ -146,13 +146,13 @@ En enfermedades neuromusculares, saber cuándo comenzar a ventilar puede ser det
 
 ## Equipos para Esclerosis Lateral Amiotrófica
 
-- ![COUGH ASSIST — Asistente de Tos](https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg) COUGH ASSIST — Asistente de Tos — U$S 9.084
+- ![COUGH ASSIST — Asistente de Tos](https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg) COUGH ASSIST — Asistente de Tos — U$S 9.084 (≈ $15.034.020)
 
 - ![BiPAP BMC G3 (con FR y humidificador)](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) BiPAP BMC G3 (con FR y humidificador) — $1.300.000
 
-- ![STELLAR 150 RESMED (con humidificador y batería)](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) STELLAR 150 RESMED (con humidificador y batería) — U$S 7.342
+- ![STELLAR 150 RESMED (con humidificador y batería)](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) STELLAR 150 RESMED (con humidificador y batería) — U$S 7.342 (≈ $12.151.010)
 
-- ![Máscara Nasobucal DreamWear Philips](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) Máscara Nasobucal DreamWear Philips — U$S 157
+- ![Máscara Nasobucal DreamWear Philips](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) Máscara Nasobucal DreamWear Philips — U$S 157 (≈ $259.835)
 
 ## Preguntas frecuentes sobre Esclerosis Lateral Amiotrófica
 
@@ -188,7 +188,7 @@ Contenido revisado por el **Lic. Sergio Giorda**, kinesiólogo y fisioterapeuta,
 
 Esta información es orientativa y no reemplaza la consulta médica. El equipo y los parámetros de uso los indica tu médico tratante.
 
-INSER SALUD — equipos y asesoramiento para Esclerosis Lateral Amiotrófica en Córdoba. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320) · [Llamar](tel:+5493512065320).
+INSER SALUD — equipos y asesoramiento para Esclerosis Lateral Amiotrófica en Córdoba. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320?text=Hola%2C%20estoy%20viendo%20la%20p%C3%A1gina%20de%20Esclerosis%20Lateral%20Amiotr%C3%B3fica%20en%20insersalud.com%20y%20quiero%20hacer%20una%20consulta.) · [Llamar](tel:+5493512065320).
 
 ---
 

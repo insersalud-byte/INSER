@@ -1,5 +1,5 @@
 ---
-title: "APNEA DEL SUEÑO · Tratamiento Domiciliario | INSER SALUD"
+title: "Tratamiento de la apnea del sueño en Córdoba: estudio y CPAP"
 description: "Si roncás fuerte, te despertás varias veces en la noche o te sentís agotado durante el día, podés estar sufriendo apnea del sueño sin saberlo."
 url: https://insersalud.com/patologia/apnea-del-sueno
 canonical: https://insersalud.com/patologia/apnea-del-sueno
@@ -146,25 +146,25 @@ Si la máscara que tenés no te resulta cómoda, o tenés escapes, presión en e
 
 ## Equipos para Apnea del Sueño
 
-- ![CPAP BMC G2S](https://insersalud.com/artifacts/products/1752160942319-bmcg2.2.jpg) CPAP BMC G2S — $499.000
+- ![CPAP BMC G2S](https://insersalud.com/artifacts/products/1752160942319-bmcg2.2.jpg) CPAP BMC G2S — $520.000
 
 - ![BiPAP BMC G3 (con FR y humidificador)](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) BiPAP BMC G3 (con FR y humidificador) — $1.300.000
 
-- ![AUTOCPAP PHILIPS DREAMSTATION](https://insersalud.com/artifacts/products/bbb738c4-8671-4228-b86d-6f1ffd179569.jpg) AUTOCPAP PHILIPS DREAMSTATION — U$S 758
+- ![AUTOCPAP PHILIPS DREAMSTATION](https://insersalud.com/artifacts/products/bbb738c4-8671-4228-b86d-6f1ffd179569.jpg) AUTOCPAP PHILIPS DREAMSTATION — U$S 758 (≈ $1.254.490)
 
 - ![CPAP RESMED AIRSENSE 10](https://insersalud.com/artifacts/products/resmed_airsense10_3.jpg) CPAP RESMED AIRSENSE 10 — $974.000
 
-- ![Máscara Nasal DreamWear (mínimo contacto)](https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg) Máscara Nasal DreamWear (mínimo contacto) — U$S 153
+- ![Máscara Nasal DreamWear (mínimo contacto)](https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg) Máscara Nasal DreamWear (mínimo contacto) — U$S 153 (≈ $253.215)
 
-- ![Máscara Nasobucal DreamWear Philips](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) Máscara Nasobucal DreamWear Philips — U$S 157
+- ![Máscara Nasobucal DreamWear Philips](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) Máscara Nasobucal DreamWear Philips — U$S 157 (≈ $259.835)
 
-- ![Máscara Nasal RESCOMF CPAP/BIPAP](https://insersalud.com/artifacts/products/1751037583753-1000306949.jpg) Máscara Nasal RESCOMF CPAP/BIPAP — U$S 35
+- ![Máscara Nasal RESCOMF CPAP/BIPAP](https://insersalud.com/artifacts/products/1751037583753-1000306949.jpg) Máscara Nasal RESCOMF CPAP/BIPAP — U$S 35 (≈ $57.925)
 
 ## Preguntas frecuentes sobre Apnea del Sueño
 
 ### ¿Qué equipo se usa para tratar la apnea del sueño?
 
-El tratamiento de referencia es el CPAP, que entrega una presión de aire fija durante la noche. También existe el AutoCPAP, que ajusta la presión solo. Cuál corresponde y con qué presión lo define tu médico a partir del estudio del sueño. En INSER SALUD tenemos [CPAP y AutoCPAP con envío a todo el país](https://insersalud.com/comprar-cpap-argentina): CPAP BMC G2S a $499.000, AutoCPAP BMC G2S a $630.000 y CPAP ResMed AirSense 10 a $974.000, todos con humidificador incluido.
+El tratamiento de referencia es el CPAP, que entrega una presión de aire fija durante la noche. También existe el AutoCPAP, que ajusta la presión solo. Cuál corresponde y con qué presión lo define tu médico a partir del estudio del sueño. En INSER SALUD tenemos [CPAP y AutoCPAP con envío a todo el país](https://insersalud.com/comprar-cpap-argentina): CPAP BMC G2S a $520.000, AutoCPAP BMC G2S a $630.000 y CPAP ResMed AirSense 10 a $974.000, todos con humidificador incluido.
 
 ### ¿Necesito un estudio del sueño antes de comprar el equipo?
 
@@ -176,7 +176,7 @@ En Córdoba sí: [alquilamos CPAP](https://insersalud.com/alquiler-cpap-cordoba)
 
 ### ¿Cada cuánto se cambia la máscara del CPAP?
 
-La máscara es el consumible que más se recambia y su duración depende del uso y de la limpieza. Cuando pierde sello o marca la piel, conviene cambiarla. Tenemos [máscaras nasales desde U$S 35 y nasobucales](https://insersalud.com/mascaras-cpap), con asesoramiento para elegir la talla correcta.
+La máscara es el consumible que más se recambia y su duración depende del uso y de la limpieza. Cuando pierde sello o marca la piel, conviene cambiarla. Tenemos [máscaras nasales desde U$S 35 (≈ $57.925) y nasobucales](https://insersalud.com/mascaras-cpap), con asesoramiento para elegir la talla correcta.
 
 ## Para profesionales: formación gratuita sobre Apnea del Sueño
 
@@ -194,7 +194,7 @@ Contenido revisado por el **Lic. Sergio Giorda**, kinesiólogo y fisioterapeuta,
 
 Esta información es orientativa y no reemplaza la consulta médica. El equipo y los parámetros de uso los indica tu médico tratante.
 
-INSER SALUD — equipos y asesoramiento para Apnea del Sueño en Córdoba. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320) · [Llamar](tel:+5493512065320).
+INSER SALUD — equipos y asesoramiento para Apnea del Sueño en Córdoba. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320?text=Hola%2C%20estoy%20viendo%20la%20p%C3%A1gina%20de%20Apnea%20del%20Sue%C3%B1o%20en%20insersalud.com%20y%20quiero%20hacer%20una%20consulta.) · [Llamar](tel:+5493512065320).
 
 ---
 

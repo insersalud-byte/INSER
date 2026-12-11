@@ -15,13 +15,13 @@ publisher: INSER SALUD (https://insersalud.com)
 
 El concentrador de oxígeno YUWELL de 10 litros entrega alto flujo (hasta 10 L/min, el doble del concentrador estándar de 5 L). Está pensado para pacientes con alta demanda de oxígeno y para [centros de rehabilitación pulmonar](https://insersalud.com/equipamiento-rehabilitacion-pulmonar). Se vende con envío a todo el país; $2.800.000, aprobado por ANMAT.
 
-Aparatología aprobada por ANMAT · Envío a todo el país · +500 pacientes.
+Aparatología aprobada por ANMAT · Envío a todo el país · +500 pacientes · [Dirige: Lic. Sergio Giorda, kinesiólogo (MP 2123)](https://insersalud.com/sobre-nosotros).
 
 ## ¿Por qué un concentrador de 10 litros?
 
 La mayoría de los concentradores domiciliarios entregan hasta 5 L/min. El de 10 litros duplica ese flujo, lo que lo hace apto para quienes necesitan altas concentraciones de oxígeno de forma sostenida y para uso intensivo en instituciones.
 
-Es un equipo estacionario de uso continuo (24 hs), con ruedas para trasladarlo dentro del hogar o el centro.
+Es un equipo estacionario de uso continuo, de día y de noche, con ruedas para trasladarlo dentro del hogar o el centro.
 
 ## 5 L/min o 10 L/min: cómo se define cuál corresponde
 
@@ -29,7 +29,7 @@ El dato que lo define está en la indicación médica: el flujo, expresado en li
 
 El concentrador domiciliario estándar entrega hasta 5 L/min. Cubre la mayoría de los tratamientos de oxigenoterapia en casa y es el equipo que corresponde cuando la indicación queda dentro de ese rango.
 
-Este YUWELL trabaja entre 1 y 10 L/min, es decir el doble del estándar, y sostiene ese flujo en uso continuo las 24 horas. Ese margen es lo que lo hace apto para dos situaciones concretas.
+Este YUWELL trabaja entre 1 y 10 L/min, es decir el doble del estándar, y sostiene ese flujo en uso continuo, de día y de noche. Ese margen es lo que lo hace apto para dos situaciones concretas.
 
 La primera es la alta demanda de oxígeno: cuando la indicación supera los 5 L/min, o cuando el paciente desatura al esfuerzo y necesita subir el flujo durante la actividad para sostener la saturación. Un equipo de 5 L/min ya está en su tope y no deja margen; uno de 10 L/min sí.
 
@@ -93,7 +93,7 @@ Trabajamos de forma particular y te ayudamos con el reintegro: te entregamos pre
 
 ### ¿Se puede pagar en cuotas?
 
-Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%), 6 cuotas (+24%) o 9 cuotas (+39%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
+Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+17%), 6 cuotas (+29%) o 9 cuotas (+44%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
 
 ## También te puede servir
 
@@ -109,7 +109,7 @@ Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%)
 
 - [Curso gratuito (ebook): Alto flujo (CNAF), con simulador y casos](https://insersalud.com/academia/ebook/alto-flujo)
 
-INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
+INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320?text=Hola%2C%20estoy%20viendo%20%22Concentrador%20de%20ox%C3%ADgeno%20de%2010%20litros%20(alto%20flujo)%22%20en%20insersalud.com%20y%20quiero%20hacer%20una%20consulta.) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
 
 ---
 

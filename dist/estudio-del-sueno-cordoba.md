@@ -1,5 +1,5 @@
 ---
-title: "Poligrafía domiciliaria en Córdoba: precio por WhatsApp"
+title: "Poligrafía domiciliaria en Córdoba: estudio del sueño en casa"
 description: "Poligrafía respiratoria en tu casa, en Córdoba: una noche, sin internación y con informe de IAH para tu médico. Pedí el precio y el turno por WhatsApp."
 url: https://insersalud.com/estudio-del-sueno-cordoba
 canonical: https://insersalud.com/estudio-del-sueno-cordoba
@@ -15,7 +15,9 @@ publisher: INSER SALUD (https://insersalud.com)
 
 ¿Roncás fuerte, te despertás cansado o te dijeron que dejás de respirar mientras dormís? La poligrafía respiratoria domiciliaria es el estudio del sueño que se hace en tu casa: dormís una noche en tu cama con el polígrafo y no hace falta internarte ni dormir en un laboratorio. En INSER SALUD hacemos la poligrafía respiratoria domiciliaria en Córdoba y, si da apnea, te acompañamos en el tratamiento.
 
-Aparatología aprobada por ANMAT · Entrega a domicilio en el día en Córdoba · +500 pacientes.
+[Ver precio por WhatsApp](https://wa.me/5493512065320?text=Hola%2C%20quiero%20saber%20el%20precio%20de%20la%20poligraf%C3%ADa%20respiratoria%20a%20domicilio%20en%20C%C3%B3rdoba%20y%20qu%C3%A9%20turnos%20hay.)
+
+Aparatología aprobada por ANMAT · Entrega a domicilio en el día en Córdoba · +500 pacientes · [Dirige: Lic. Sergio Giorda, kinesiólogo (MP 2123)](https://insersalud.com/sobre-nosotros).
 
 ## ¿Qué es la poligrafía respiratoria?
 
@@ -39,9 +41,9 @@ Si el estudio da apnea, en Córdoba podés [alquilar](https://insersalud.com/alq
 
 Las dos son estudios del sueño. La poligrafía respiratoria registra la respiración, el flujo de aire, el esfuerzo del tórax y el abdomen, el oxígeno en sangre y el ronquido. Es la que se hace en tu casa.
 
-La polisomnografía suma la actividad del cerebro, de los ojos y de los músculos para conocer las etapas del sueño, y habitualmente se hace en un laboratorio.
+La polisomnografía suma la actividad del cerebro, de los ojos y de los músculos para conocer las etapas del sueño, y habitualmente se hace en un laboratorio o clínica del sueño.
 
-Cuál te corresponde lo decide tu médico.
+Cuál te corresponde lo decide tu médico. Si te indicaron una poligrafía respiratoria, en Córdoba la hacemos en tu casa.
 
 ## Roncar no siempre es apnea: el estudio lo define
 
@@ -105,13 +107,13 @@ Si el informe confirma apnea, el tratamiento estándar es el CPAP o el AutoCPAP.
 
 Si después decidís comprarlo, ese primer mes de alquiler te lo descontamos del precio de venta. Aplica a CPAP y AutoCPAP.
 
-Precios de referencia para comprar: CPAP BMC G2S con humidificador $499.000, AutoCPAP BMC G2S con humidificador $630.000 y CPAP ResMed AirSense 10 $974.000. Aparatología aprobada por ANMAT, con 2 años de garantía oficial del fabricante. Los precios se actualizan: confirmá el valor del día por WhatsApp.
+Precios de referencia para comprar: CPAP BMC G2S con humidificador $520.000, AutoCPAP BMC G2S con humidificador $630.000 y CPAP ResMed AirSense 10 $974.000. Aparatología aprobada por ANMAT, con 2 años de garantía oficial del fabricante. Los precios se actualizan: confirmá el valor del día por WhatsApp.
 
 El orden importa: primero el estudio y la indicación médica, después el equipo. La presión con la que se configura sale de ahí. Podés ver todas las opciones en [comprar CPAP en Córdoba](https://insersalud.com/comprar-cpap-cordoba).
 
 ## Equipos relacionados
 
-- ![CPAP BMC G2S (tratamiento de la apnea)](https://insersalud.com/artifacts/products/1752160942319-bmcg2.2.jpg) CPAP BMC G2S (tratamiento de la apnea) — $499.000
+- ![CPAP BMC G2S (tratamiento de la apnea)](https://insersalud.com/artifacts/products/1752160942319-bmcg2.2.jpg) CPAP BMC G2S (tratamiento de la apnea) — $520.000
 
 - ![CPAP ResMed AirSense 10](https://insersalud.com/artifacts/products/resmed_airsense10_3.jpg) CPAP ResMed AirSense 10 — $974.000
 
@@ -132,6 +134,14 @@ Sí. En INSER SALUD hacemos la poligrafía respiratoria domiciliaria en Córdoba
 ### ¿Qué diferencia hay entre poligrafía y polisomnografía?
 
 La poligrafía respiratoria registra la respiración, el flujo de aire, el esfuerzo respiratorio, el oxígeno en sangre y el ronquido, y se hace en tu casa. La polisomnografía agrega la actividad del cerebro para conocer las etapas del sueño y habitualmente se hace en un laboratorio. Cuál te corresponde lo decide tu médico.
+
+### ¿Tengo que ir a una clínica del sueño en Córdoba para hacerme el estudio?
+
+Depende de lo que te indicaron. La polisomnografía se hace habitualmente en un laboratorio o clínica del sueño, donde pasás la noche. La poligrafía respiratoria se hace en tu casa: en Córdoba se entrega el polígrafo, dormís una noche en tu cama y te entregamos el informe para tu médico. Cuál de los dos estudios corresponde lo decide tu médico.
+
+### ¿Hay tratamiento para dejar de roncar?
+
+Primero hay que saber qué hay detrás del ronquido. Si viene con pausas en la respiración puede ser apnea del sueño, y eso se confirma con el estudio. Si la poligrafía da apnea, el tratamiento estándar es el CPAP; si no la da, tu médico te indica cómo seguir. Podés leer más en [tratamiento de la apnea del sueño](https://insersalud.com/patologia/apnea-del-sueno).
 
 ### ¿Qué pasa si el estudio da apnea del sueño?
 
@@ -163,9 +173,11 @@ Trabajamos de forma particular y te ayudamos con el reintegro: te entregamos pre
 
 ### ¿Se puede pagar en cuotas?
 
-Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%), 6 cuotas (+24%) o 9 cuotas (+39%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
+Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+17%), 6 cuotas (+29%) o 9 cuotas (+44%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
 
 ## También te puede servir
+
+- [¿Cómo saber si tengo apnea del sueño?](https://insersalud.com/como-saber-si-tengo-apnea-del-sueno)
 
 - [Apnea del sueño](https://insersalud.com/patologia/apnea-del-sueno)
 
@@ -177,7 +189,7 @@ Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%)
 
 - [Oximetría nocturna a domicilio en Córdoba](https://insersalud.com/oximetria-nocturna-cordoba)
 
-INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
+INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320?text=Hola%2C%20estoy%20viendo%20%22Poligraf%C3%ADa%20respiratoria%20domiciliaria%20en%20C%C3%B3rdoba%3A%20el%20estudio%20del%20sue%C3%B1o%20en%20tu%20casa%22%20en%20insersalud.com%20y%20quiero%20hacer%20una%20consulta.) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
 
 ---
 

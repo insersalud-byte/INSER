@@ -1,6 +1,6 @@
 ---
-title: "Precio de CPAP 2026: desde $499.000 en cuotas | INSER"
-description: "Precios de CPAP publicados: BMC G2S $499.000, AutoCPAP BMC $630.000 y ResMed AirSense 10 $974.000. Cuotas con Banco Galicia, ANMAT y envío a todo el país."
+title: "Precio de CPAP y AutoCPAP: desde $520.000 | INSER"
+description: "Precio de CPAP en Argentina: BMC G2S $520.000, AutoCPAP $630.000 y ResMed AirSense 10 $974.000. Cuotas Banco Galicia, ANMAT y envío a todo el país."
 url: https://insersalud.com/comprar-cpap-argentina
 canonical: https://insersalud.com/comprar-cpap-argentina
 author: "Lic. Sergio Giorda, Kinesiólogo y Fisioterapeuta, MP 2123 (director de INSER SALUD)"
@@ -15,12 +15,12 @@ publisher: INSER SALUD (https://insersalud.com)
 
 En INSER SALUD vendemos CPAP, AutoCPAP y BiPAP con envío a todo el país. Vivas en Buenos Aires, Rosario, Salta o donde sea, te enviamos tu equipo aprobado por ANMAT, con garantía, configuración y asesoramiento para que lo uses bien desde el primer día.
 
-Aparatología aprobada por ANMAT · Envío a todo el país · +500 pacientes.
+Aparatología aprobada por ANMAT · Envío a todo el país · +500 pacientes · [Dirige: Lic. Sergio Giorda, kinesiólogo (MP 2123)](https://insersalud.com/sobre-nosotros).
 
 ## ¿Cuánto cuesta un CPAP en Argentina? Precios publicados
 
-Estos son los precios de los CPAP y AutoCPAP de nuestro catálogo, con envío a todo el país. Te los mostramos antes de que preguntes, sin "consultar precio".
-CPAP BMC G2S con humidificador: $499.000 (el más vendido).
+Estos son los precios de los CPAP y AutoCPAP de nuestro catálogo, con envío a todo el país. Te los mostramos antes de que preguntes.
+CPAP BMC G2S con humidificador: $520.000 (el más vendido).
 AutoCPAP BMC G2S con humidificador: $630.000 (presión automática, más confort).
 Oferta vigente: el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador se envían sin cargo a todo el país.
 CPAP ResMed AirSense 10: $974.000 (equipo completo, el CPAP de gama alta de nuestro catálogo).
@@ -31,17 +31,17 @@ Los precios se actualizan; confirmá el valor del día y el costo de envío por 
 ## ¿Se puede pagar un CPAP en cuotas?
 
 Sí. Todos los equipos se pueden pagar en cuotas fijas con Banco Galicia. El recargo ya está incluido en la cuota, así que sabés desde el primer día cuánto vas a pagar en total:
-3 cuotas: +15% sobre el precio.
-6 cuotas: +24% sobre el precio.
-9 cuotas: +39% sobre el precio.
+3 cuotas: +17% sobre el precio.
+6 cuotas: +29% sobre el precio.
+9 cuotas: +44% sobre el precio.
 
-Por ejemplo, el CPAP BMC G2S de $499.000 queda en $573.850 en 3 cuotas (unos $191.283 cada una), en $618.760 en 6 cuotas (unos $103.127 cada una) o en $693.610 en 9 cuotas (unos $77.068 cada una).
+Por ejemplo, el CPAP BMC G2S de $520.000 queda en $608.400 en 3 cuotas (unos $202.800 cada una), en $670.800 en 6 cuotas (unos $111.800 cada una) o en $748.800 en 9 cuotas (unos $83.200 cada una).
 
 Confirmá el precio del día y el plan de cuotas por WhatsApp antes de pagar.
 
 ## El CPAP no trae máscara: sumala al presupuesto
 
-Los CPAP y AutoCPAP que vendemos traen el equipo, el humidificador y la tubuladura, pero no la máscara: se compra aparte y la elegimos con vos según cómo respirás al dormir y el talle de tu cara. Cuando armes el presupuesto del tratamiento, sumá la [máscara](https://insersalud.com/mascaras-cpap). Es la pieza que más influye en que te adaptes: una máscara del tipo o del talle equivocado pierde aire y te despierta. En nuestro catálogo las nasales arrancan en U$S 35 y la nasobucal BMC F6 sale U$S 124.
+Los CPAP y AutoCPAP que vendemos traen el equipo, el humidificador y la tubuladura, pero no la máscara: se compra aparte y la elegimos con vos según cómo respirás al dormir y el talle de tu cara. Cuando armes el presupuesto del tratamiento, sumá la [máscara](https://insersalud.com/mascaras-cpap). Es la pieza que más influye en que te adaptes: una máscara del tipo o del talle equivocado pierde aire y te despierta. En nuestro catálogo las nasales arrancan en U$S 35 (≈ $57.925) y la nasobucal BMC F6 sale U$S 124 (≈ $205.220).
 
 Con el uso también se reponen los filtros, la almohadilla de la máscara y la tubuladura (la tubuladura universal sale $50.000). Conviene comprar el equipo donde después consigas esos repuestos sin tener que importarlos.
 
@@ -55,7 +55,7 @@ Un CPAP fijo entrega toda la noche la misma presión: la que indicó tu médico 
 
 Ninguno es mejor que el otro en abstracto: cuál te corresponde lo define tu médico. En la práctica el AutoCPAP se suele indicar cuando la presión que necesitás varía según la posición o la etapa del sueño, o cuando cuesta adaptarse a una presión fija.
 
-Si tu indicación dice AutoCPAP o dice APAP, es el mismo tipo de equipo con dos nombres. En nuestro catálogo el CPAP BMC G2S sale $499.000 y el AutoCPAP BMC G2S $630.000, los dos con humidificador y con envío a todo el país.
+Si tu indicación dice AutoCPAP o dice APAP, es el mismo tipo de equipo con dos nombres. En nuestro catálogo el CPAP BMC G2S sale $520.000 y el AutoCPAP BMC G2S $630.000, los dos con humidificador y con envío a todo el país.
 
 ## Antes de comprar un CPAP: qué revisar
 
@@ -79,6 +79,14 @@ Trabajamos de forma particular: no facturamos directo a la obra social ni a la p
 4. Cuando comprás, te entregamos factura oficial para completar el trámite.
 
 Qué cubre y en qué plazos depende de cada obra social y de tu plan: confirmalo siempre con ellos antes de comprar.
+
+## CPAP y AutoCPAP: la ficha de cada modelo
+
+Cada equipo tiene su ficha con precio, características, fotos y qué incluye.
+CPAP de presión fija: [BMC G2S](https://insersalud.com/producto/cpap-bmc-g2s) · [ResMed AirSense 10](https://insersalud.com/producto/cpap-resmed-airsense-10) · [Yuwell YH-360](https://insersalud.com/producto/cpap-yuwell-yh-360).
+AutoCPAP de presión automática: [BMC G2S AutoCPAP](https://insersalud.com/producto/autocpap-bmc-g2s) · [ResMed AirSense 10 AutoSet](https://insersalud.com/producto/autocpap-resmed-airsense-10).
+
+Si no sabés cuál corresponde a tu indicación, mandanos el pedido médico por WhatsApp y te decimos qué equipo del catálogo coincide con lo indicado.
 
 ## Garantía, ANMAT y respaldo
 
@@ -114,11 +122,11 @@ El alquiler es solo en Córdoba. Al resto del país vendemos con envío y te aco
 
 ## Equipos relacionados
 
-- ![CPAP BMC G2S con humidificador](https://insersalud.com/artifacts/products/1752160942319-bmcg2.2.jpg) CPAP BMC G2S con humidificador — $499.000
+- ![CPAP BMC G2S con humidificador](https://insersalud.com/artifacts/products/1752160942319-bmcg2.2.jpg) [CPAP BMC G2S con humidificador](https://insersalud.com/producto/cpap-bmc-g2s) — $520.000
 
-- ![AutoCPAP BMC G2S con humidificador](https://insersalud.com/artifacts/products/autocpap_bmc_g2_2.jpg) AutoCPAP BMC G2S con humidificador — $630.000
+- ![AutoCPAP BMC G2S con humidificador](https://insersalud.com/artifacts/products/autocpap_bmc_g2_2.jpg) [AutoCPAP BMC G2S con humidificador](https://insersalud.com/producto/autocpap-bmc-g2s) — $630.000
 
-- ![CPAP ResMed AirSense 10 (equipo completo)](https://insersalud.com/artifacts/products/resmed_airsense10_3.jpg) CPAP ResMed AirSense 10 (equipo completo) — $974.000
+- ![CPAP ResMed AirSense 10 (equipo completo)](https://insersalud.com/artifacts/products/resmed_airsense10_3.jpg) [CPAP ResMed AirSense 10 (equipo completo)](https://insersalud.com/producto/cpap-resmed-airsense-10) — $974.000
 
 ## Preguntas frecuentes
 
@@ -128,7 +136,7 @@ En Córdoba Capital la entrega es sin cargo y en el día. Al resto del país el 
 
 ### ¿Qué diferencia hay entre un CPAP y un AutoCPAP?
 
-El CPAP entrega una presión fija durante toda la noche, la que indicó tu médico. El AutoCPAP la ajusta solo, dentro de un rango, según lo que vas necesitando. Cuál corresponde lo define tu médico a partir de tu estudio de sueño. En nuestro catálogo el CPAP BMC G2S sale $499.000 y el AutoCPAP BMC G2S $630.000.
+El CPAP entrega una presión fija durante toda la noche, la que indicó tu médico. El AutoCPAP la ajusta solo, dentro de un rango, según lo que vas necesitando. Cuál corresponde lo define tu médico a partir de tu estudio de sueño. En nuestro catálogo el CPAP BMC G2S sale $520.000 y el AutoCPAP BMC G2S $630.000.
 
 ### ¿Cuánto sale un AutoCPAP?
 
@@ -136,7 +144,7 @@ El AutoCPAP BMC G2S con humidificador sale $630.000, con envío sin cargo a todo
 
 ### ¿Puedo pagar el CPAP en cuotas?
 
-Sí, en cuotas fijas con Banco Galicia: 3 cuotas con 15% de recargo, 6 cuotas con 24% o 9 cuotas con 39%, con el recargo ya incluido en la cuota. Por ejemplo, el CPAP BMC G2S de $499.000 queda en 6 cuotas de unos $103.127.
+Sí, en cuotas fijas con Banco Galicia: 3 cuotas con 17% de recargo, 6 cuotas con 29% o 9 cuotas con 44%, con el recargo ya incluido en la cuota. Por ejemplo, el CPAP BMC G2S de $520.000 queda en 6 cuotas de unos $111.800.
 
 ### ¿La obra social cubre el CPAP?
 
@@ -144,7 +152,7 @@ Depende de tu obra social o prepaga y de tu plan. Nosotros vendemos de forma par
 
 ### ¿El CPAP viene con máscara?
 
-No. El CPAP y el AutoCPAP se venden con humidificador y tubuladura, y la máscara se compra aparte. Te ayudamos a elegir el tipo y el talle: las nasales arrancan en U$S 35 y la nasobucal BMC F6 sale U$S 124. Si alquilás en Córdoba, el alquiler sí incluye la máscara.
+No. El CPAP y el AutoCPAP se venden con humidificador y tubuladura, y la máscara se compra aparte. Te ayudamos a elegir el tipo y el talle: las nasales arrancan en U$S 35 (≈ $57.925) y la nasobucal BMC F6 sale U$S 124 (≈ $205.220). En el alquiler en Córdoba la máscara también se cobra aparte.
 
 ### ¿Envían CPAP a todo el país?
 
@@ -152,11 +160,11 @@ Sí. Vendemos con envío a cualquier provincia de Argentina (Buenos Aires, Rosar
 
 ### ¿Cuánto cuesta un CPAP en Argentina?
 
-En INSER el CPAP arranca en $499.000 (CPAP BMC G2S con humidificador). El AutoCPAP BMC G2S con humidificador sale $630.000 y el ResMed AirSense 10 $974.000. Por la oferta vigente, el CPAP y el AutoCPAP BMC G2S se envían sin cargo a todo el país. Confirmá disponibilidad por WhatsApp.
+En INSER el CPAP arranca en $520.000 (CPAP BMC G2S con humidificador). El AutoCPAP BMC G2S con humidificador sale $630.000 y el ResMed AirSense 10 $974.000. Por la oferta vigente, el CPAP y el AutoCPAP BMC G2S se envían sin cargo a todo el país. Confirmá disponibilidad por WhatsApp.
 
 ### ¿Cuánto sale un CPAP para la apnea del sueño?
 
-El equipo que se usa para tratar la apnea del sueño es el CPAP o el AutoCPAP: en nuestro catálogo van de $499.000 (CPAP BMC G2S) a $974.000 (ResMed AirSense 10), y el AutoCPAP BMC G2S sale $630.000. Cuál te corresponde y con qué presión lo define tu médico a partir de tu estudio de sueño; nosotros te lo entregamos configurado según esa indicación.
+El equipo que se usa para tratar la apnea del sueño es el CPAP o el AutoCPAP: en nuestro catálogo van de $520.000 (CPAP BMC G2S) a $974.000 (ResMed AirSense 10), y el AutoCPAP BMC G2S sale $630.000. Cuál te corresponde y con qué presión lo define tu médico a partir de tu estudio de sueño; nosotros te lo entregamos configurado según esa indicación.
 
 ### ¿Cuánto sale alquilar un CPAP?
 
@@ -176,9 +184,13 @@ Trabajamos de forma particular y te ayudamos con el reintegro: te entregamos pre
 
 ### ¿Se puede pagar en cuotas?
 
-Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%), 6 cuotas (+24%) o 9 cuotas (+39%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
+Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+17%), 6 cuotas (+29%) o 9 cuotas (+44%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
 
 ## También te puede servir
+
+- [CPAP, AutoCPAP y BiPAP: diferencias](https://insersalud.com/diferencia-cpap-autocpap-bipap)
+
+- [Reintegro por obra social o prepaga: cómo pedirlo](https://insersalud.com/reintegro-obra-social-cpap-oxigeno)
 
 - [Comprar concentrador de oxígeno (envío nacional)](https://insersalud.com/comprar-concentrador-oxigeno-argentina)
 
@@ -192,7 +204,7 @@ Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%)
 
 - [Curso gratuito (ebook): Ventilación no invasiva (CPAP y BiPAP)](https://insersalud.com/academia/ebook/ventilacion-no-invasiva)
 
-INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
+INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320?text=Hola%2C%20estoy%20viendo%20%22Precio%20de%20CPAP%20y%20AutoCPAP%20en%20Argentina%3A%20compr%C3%A1%20con%20env%C3%ADo%20a%20todo%20el%20pa%C3%ADs%22%20en%20insersalud.com%20y%20quiero%20hacer%20una%20consulta.) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
 
 ---
 

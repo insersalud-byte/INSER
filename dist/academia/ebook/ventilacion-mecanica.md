@@ -48,7 +48,7 @@ Empezar por el pre-test (10 preguntas)
 
 Ir directo al simulador TECME
 
-15 capítulos · unas 4 horas de lectura y práctica · progreso guardado en este navegador
+16 capítulos · unas 4 horas de lectura y práctica · progreso guardado en este navegador
 
 Imagen contextual generada por IA · el monitor didáctico está recreado en SVG
 
@@ -701,6 +701,25 @@ PUNTOS CLAVE
 
 12
 
+CAPÍTULO AVANZADO
+
+## Driving pressure, frecuencia respiratoria y presión de soporte
+
+Después del destete, el paso que sigue: qué mide la ΔP, por qué se suma la frecuencia respiratoria (4ΔP + FR) y cómo vigilar el esfuerzo del paciente en presión de soporte.
+
+CAPÍTULO 12 · ΔP + FR
+
+- **4ΔP + FR y poder mecánico** El índice de Costa 2021 y la evidencia 2024–2026.
+- **ΔP medida en presión de soporte** Oclusión al final de la inspiración y cuándo el dato es válido.
+- **P0.1, Pocc y PMI** Zonas objetivo para titular la presión de soporte y elegir la PEEP.
+- **Práctica** Dos simuladores, ocho casos clínicos, cuatro videos y autoevaluación.
+
+Abrir el capítulo 12 →
+
+Se abre en una página propia. Al terminar, el capítulo lo devuelve a este punto del ebook.
+
+13
+
 AUTOEVALUACIÓN
 
 ## Mida lo que aprendió, con curvas de verdad
@@ -744,7 +763,7 @@ PUNTOS CLAVE
 - Repita solo lo que falló: es la forma más eficiente de estudiar.
 - Una curva generada al azar por el simulador es la mejor prueba de que aprendió a leerla.
 
-13
+14
 
 GUÍAS Y LÍMITES
 
@@ -836,7 +855,7 @@ PUNTOS CLAVE
 
 - Toda recomendación se adapta al protocolo de cada institución.
 
-14
+15
 
 GLOSARIO
 
@@ -1042,7 +1061,7 @@ PUNTOS CLAVE
 
 - Si una palabra no está clara, no siga: búsquela acá y vuelva.
 
-15
+16
 
 CONTACTO
 

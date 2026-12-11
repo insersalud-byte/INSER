@@ -1,6 +1,6 @@
 ---
 title: "Comprar CPAP en Córdoba | Precios y Asesoramiento | INSER"
-description: "Comprá tu CPAP, AutoCPAP o BiPAP en Córdoba: equipos ANMAT con garantía y asesoramiento profesional. CPAP desde $499.000. Consultá por WhatsApp."
+description: "Comprá tu CPAP, AutoCPAP o BiPAP en Córdoba: equipos ANMAT con garantía y asesoramiento profesional. CPAP desde $520.000. Consultá por WhatsApp."
 url: https://insersalud.com/comprar-cpap-cordoba
 canonical: https://insersalud.com/comprar-cpap-cordoba
 author: "Lic. Sergio Giorda, Kinesiólogo y Fisioterapeuta, MP 2123 (director de INSER SALUD)"
@@ -15,11 +15,11 @@ publisher: INSER SALUD (https://insersalud.com)
 
 En INSER SALUD vendemos CPAP, AutoCPAP y BiPAP en Córdoba, aprobados por ANMAT, con garantía oficial del fabricante y asesoramiento personalizado. Mirá los precios de referencia y elegí el equipo correcto según tu indicación médica.
 
-Aparatología aprobada por ANMAT · Entrega a domicilio en el día en Córdoba · +500 pacientes.
+Aparatología aprobada por ANMAT · Entrega a domicilio en el día en Córdoba · +500 pacientes · [Dirige: Lic. Sergio Giorda, kinesiólogo (MP 2123)](https://insersalud.com/sobre-nosotros).
 
 ## Precios de CPAP en Córdoba (referencia)
 
-CPAP BMC G2S con humidificador: $499.000 (el más vendido, presión fija).
+CPAP BMC G2S con humidificador: $520.000 (el más vendido, presión fija).
 AutoCPAP BMC G2S con humidificador: $630.000 (presión automática, más confort).
 Oferta vigente: el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador se envían sin cargo a todo el país.
 CPAP ResMed AirSense 10: $974.000 (equipo completo, el CPAP de gama alta de nuestro catálogo).
@@ -35,13 +35,13 @@ Te ayudamos a elegir según lo que indicó tu médico y tu presión de tratamien
 
 ## Garantía y respaldo
 
-Los CPAP y AutoCPAP que vendemos son aparatología aprobada por ANMAT y declaran 2 años de garantía oficial del fabricante. Incluimos asesoramiento para la adaptación, repuestos (máscaras, filtros, tubuladuras) y soporte técnico continuo en Córdoba.
+Los CPAP y AutoCPAP que vendemos son aparatología aprobada por ANMAT y declaran 2 años de garantía oficial del fabricante. Te asesoramos en la adaptación y damos soporte técnico continuo en Córdoba. Los repuestos (máscaras, filtros y tubuladuras) los tenemos acá y se compran aparte.
 
 ## Qué incluye el equipo cuando lo comprás
 
 Cuando comprás un CPAP con nosotros no te llevás solo el motor. El equipo viene completo: la unidad, el humidificador, la tubuladura, la fuente de alimentación, la tarjeta de memoria y el bolso de traslado.
 
-La máscara la elegimos juntos, porque es la pieza que define si el tratamiento funciona o no. Es donde más pacientes abandonan, y casi siempre es por una máscara mal elegida, no por el equipo.
+La máscara no viene incluida en el precio del equipo: se compra aparte y la elegimos juntos, porque es la pieza que define si el tratamiento funciona o no. Es donde más pacientes abandonan, y casi siempre es por una máscara mal elegida, no por el equipo.
 
 Además te configuramos la presión que indicó tu médico y te explicamos cómo usarlo. No entregamos equipos en una caja para que los descubras solo.
 
@@ -85,19 +85,19 @@ Es la forma de empezar el tratamiento sin la inversión completa de entrada, y s
 
 ## Equipos relacionados
 
-- ![CPAP BMC G2S con humidificador](https://insersalud.com/artifacts/products/1752160942319-bmcg2.2.jpg) CPAP BMC G2S con humidificador — $499.000
+- ![CPAP BMC G2S con humidificador](https://insersalud.com/artifacts/products/1752160942319-bmcg2.2.jpg) [CPAP BMC G2S con humidificador](https://insersalud.com/producto/cpap-bmc-g2s) — $520.000
 
-- ![AutoCPAP BMC G2S con humidificador](https://insersalud.com/artifacts/products/autocpap_bmc_g2_2.jpg) AutoCPAP BMC G2S con humidificador — $630.000
+- ![AutoCPAP BMC G2S con humidificador](https://insersalud.com/artifacts/products/autocpap_bmc_g2_2.jpg) [AutoCPAP BMC G2S con humidificador](https://insersalud.com/producto/autocpap-bmc-g2s) — $630.000
 
-- ![CPAP ResMed AirSense 10 (equipo completo)](https://insersalud.com/artifacts/products/resmed_airsense10_3.jpg) CPAP ResMed AirSense 10 (equipo completo) — $974.000
+- ![CPAP ResMed AirSense 10 (equipo completo)](https://insersalud.com/artifacts/products/resmed_airsense10_3.jpg) [CPAP ResMed AirSense 10 (equipo completo)](https://insersalud.com/producto/cpap-resmed-airsense-10) — $974.000
 
-- ![BiPAP BMC G3 con frecuencia respiratoria](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) BiPAP BMC G3 con frecuencia respiratoria — $1.300.000
+- ![BiPAP BMC G3 con frecuencia respiratoria](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) [BiPAP BMC G3 con frecuencia respiratoria](https://insersalud.com/producto/bipap-bmc-g3) — $1.300.000
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta un CPAP en Córdoba?
 
-Desde $499.000 (CPAP BMC G2S con humidificador). El CPAP ResMed AirSense 10 está en oferta a $974.000. Confirmá el precio del día por WhatsApp.
+Desde $520.000 (CPAP BMC G2S con humidificador). El CPAP ResMed AirSense 10 está en oferta a $974.000. Confirmá el precio del día por WhatsApp.
 
 ### ¿Qué CPAP me conviene comprar?
 
@@ -113,7 +113,7 @@ Sí, ofrecemos alquiler de CPAP en Córdoba con entrega a domicilio, ideal para 
 
 ### ¿Puedo pagar el CPAP en cuotas?
 
-Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%), 6 cuotas (+24%) o 9 cuotas (+39%), con el recargo ya incluido en la cuota y sujeto a las condiciones del banco. Consultanos por WhatsApp y te pasamos el valor exacto de la cuota de tu equipo.
+Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+17%), 6 cuotas (+29%) o 9 cuotas (+44%), con el recargo ya incluido en la cuota y sujeto a las condiciones del banco. Consultanos por WhatsApp y te pasamos el valor exacto de la cuota de tu equipo.
 
 ### ¿Puedo probar el equipo antes de comprarlo?
 
@@ -129,7 +129,7 @@ Trabajamos de forma particular y te ayudamos con el reintegro: te entregamos pre
 
 ### ¿Se puede pagar en cuotas?
 
-Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%), 6 cuotas (+24%) o 9 cuotas (+39%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
+Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+17%), 6 cuotas (+29%) o 9 cuotas (+44%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
 
 ## También te puede servir
 
@@ -141,7 +141,7 @@ Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%)
 
 - [Poligrafía respiratoria domiciliaria (estudio del sueño)](https://insersalud.com/estudio-del-sueno-cordoba)
 
-INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
+INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320?text=Hola%2C%20estoy%20viendo%20%22Comprar%20CPAP%20en%20C%C3%B3rdoba%3A%20precios%20y%20modelos%22%20en%20insersalud.com%20y%20quiero%20hacer%20una%20consulta.) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
 
 ---
 

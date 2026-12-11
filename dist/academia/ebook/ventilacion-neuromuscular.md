@@ -596,6 +596,8 @@ La glotis se abre de forma brusca y el aire sale a gran flujo. Ese flujo produce
 Qué puede fallar:
 poca presión o apertura lenta producen flujo bajo: se oye tos, pero la secreción no se mueve.
 
+Recreaciones anatómicas generadas con IA con fines docentes; no representan a una persona real.
+
 Fase
 
 Indicio de falla

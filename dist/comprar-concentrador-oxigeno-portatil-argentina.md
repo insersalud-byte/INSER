@@ -1,6 +1,6 @@
 ---
 title: "Concentrador de Oxígeno Portátil desde U$S 3.747 | INSER"
-description: "GCE Zen-O (U$S 3.747) y Philips SimplyGo (U$S 3.887), con pulso y flujo continuo de 0,5 a 2 L/min, aptos para vuelos. ANMAT, garantía de 3 años y envío a todo el país."
+description: "GCE Zen-O (U$S 3.747) y Philips SimplyGo (U$S 3.887): pulso y flujo continuo hasta 2 L/min, aptos para vuelos. ANMAT, 3 años de garantía y envío."
 url: https://insersalud.com/comprar-concentrador-oxigeno-portatil-argentina
 canonical: https://insersalud.com/comprar-concentrador-oxigeno-portatil-argentina
 author: "Lic. Sergio Giorda, Kinesiólogo y Fisioterapeuta, MP 2123 (director de INSER SALUD)"
@@ -13,22 +13,22 @@ publisher: INSER SALUD (https://insersalud.com)
 
 ![Comprar concentrador de oxígeno portátil: envío a todo el país](https://insersalud.com/artifacts/products/47b7a3ad-17b0-41c1-a9a9-0b26530f595e.jpg)
 
-Un concentrador portátil te devuelve la movilidad: funciona a batería para salir, trabajar o viajar sin depender de tubos. En INSER SALUD vendemos portátiles de pulso y de flujo continuo con envío a todo el país, y te ayudamos a elegir el modelo según el flujo que indicó tu médico.
+Un concentrador portátil te devuelve la movilidad: funciona a batería para salir, trabajar o viajar sin depender de tubos. En INSER SALUD vendemos portátiles con modo pulso y flujo continuo, con envío a todo el país, y te ayudamos a elegir el modelo según el flujo que indicó tu médico.
 
-Aparatología aprobada por ANMAT · Envío a todo el país · +500 pacientes.
+Aparatología aprobada por ANMAT · Envío a todo el país · +500 pacientes · [Dirige: Lic. Sergio Giorda, kinesiólogo (MP 2123)](https://insersalud.com/sobre-nosotros).
 
 ## Pulso o flujo continuo: la primera decisión
 
-Los portátiles de PULSO entregan oxígeno al detectar la inspiración: son los más livianos y de mayor autonomía, ideales para caminar y salir.
+Un portátil puede entregar el oxígeno de dos maneras. En modo PULSO libera oxígeno cuando detecta la inspiración: la batería rinde más y es el modo habitual para caminar y salir.
 
-Los de FLUJO CONTINUO entregan oxígeno constante como un equipo fijo: son la opción cuando el médico indica flujo continuo o para usar con equipos de presión (CPAP/BiPAP) durante el sueño.
+En FLUJO CONTINUO el oxígeno sale de forma constante, como en un equipo fijo: es la opción cuando el médico indica flujo continuo o para usar con equipos de presión (CPAP/BiPAP) durante el sueño.
 
-La indicación médica (litros por minuto y modalidad) define el modelo correcto; te asesoramos antes de comprar.
+Los dos modelos que vendemos, el GCE Zen-O y el Philips SimplyGo, tienen los dos modos, con flujo continuo de 0,5 a 2 L/min. La indicación médica (litros por minuto y modalidad) define si alcanzan para tu caso; te asesoramos antes de comprar.
 
 ## Modelos y precios
 
-GCE Zen-O — U$S 3.747: premium europeo, pulso y flujo continuo de 0,5 a 2 L/min, 2 baterías + carro, homologado para vuelos.
-Philips SimplyGo — U$S 3.887: continuo + pulso, apto vuelos.
+GCE Zen-O — U$S 3.747 (≈ $6.201.285): premium europeo, pulso y flujo continuo de 0,5 a 2 L/min, 2 baterías + carro, homologado para vuelos.
+Philips SimplyGo — U$S 3.887 (≈ $6.432.985): continuo + pulso, apto vuelos.
 
 Precios de referencia; confirmá el valor del día por WhatsApp.
 
@@ -60,9 +60,9 @@ La garantía es oficial de fábrica: el GCE Zen-O y el Philips SimplyGo tienen 3
 
 Muchos pacientes combinan los dos equipos: un concentrador estacionario para las horas en casa y el portátil para salir. No es venta doble, es cómo suele quedar armado el esquema.
 
-El motivo es técnico. Los portátiles a pulso entregan oxígeno en demanda, cuando detectan la inspiración. Para flujos continuos o para el uso nocturno se recomienda complementar con un [concentrador estacionario](https://insersalud.com/comprar-concentrador-oxigeno-argentina), que entrega flujo constante y está pensado para funcionar de forma continua las 24 horas. El BMC estacionario, por ejemplo, va de 0,5 a 5 L/min y está $999.000.
+El motivo es técnico. En modo pulso el portátil entrega oxígeno en demanda, cuando detecta la inspiración; en flujo continuo llega hasta 2 L/min y la batería dura menos. Para flujos continuos más altos o para el uso nocturno se recomienda complementar con un [concentrador estacionario](https://insersalud.com/comprar-concentrador-oxigeno-argentina), que entrega flujo constante y está pensado para funcionar de forma continua, de día y de noche. El BMC estacionario, por ejemplo, va de 0,5 a 5 L/min y está $999.000.
 
-Para salidas cortas hay además una opción más económica que un portátil: la mochila de oxígeno, con tubo, regulador, bolso y carga inicial, a U$S 270. Pesa alrededor de 1,8 kg y rinde entre 1 y 3 horas según el flujo, así que sirve para un trámite o un turno médico, no para una jornada completa.
+Para salidas cortas hay además una opción más económica que un portátil: la mochila de oxígeno, con tubo, regulador, bolso y carga inicial, a U$S 270 (≈ $446.850). Pesa alrededor de 1,8 kg y rinde entre 1 y 3 horas según el flujo, así que sirve para un trámite o un turno médico, no para una jornada completa.
 
 Decinos cuántas horas por día te indicaron y cuántas de esas estás fuera de casa: con esos dos datos armamos la combinación que te sirve, sin que compres de más.
 
@@ -78,9 +78,9 @@ Respondemos por WhatsApp todos los días, también fines de semana.
 
 ## Equipos relacionados
 
-- ![GCE Zen-O (2 baterías + carro, apto vuelos)](https://insersalud.com/artifacts/products/47b7a3ad-17b0-41c1-a9a9-0b26530f595e.jpg) GCE Zen-O (2 baterías + carro, apto vuelos) — U$S 3.747
+- ![GCE Zen-O (2 baterías + carro, apto vuelos)](https://insersalud.com/artifacts/products/47b7a3ad-17b0-41c1-a9a9-0b26530f595e.jpg) [GCE Zen-O (2 baterías + carro, apto vuelos)](https://insersalud.com/producto/gce-zen-o) — U$S 3.747 (≈ $6.201.285)
 
-- ![Philips SimplyGo (continuo + pulso)](https://insersalud.com/artifacts/products/e5627e6c-819d-40b2-8c96-9d96340f5ebc.jpg) Philips SimplyGo (continuo + pulso) — U$S 3.887
+- ![Philips SimplyGo (continuo + pulso)](https://insersalud.com/artifacts/products/e5627e6c-819d-40b2-8c96-9d96340f5ebc.jpg) [Philips SimplyGo (continuo + pulso)](https://insersalud.com/producto/philips-simplygo) — U$S 3.887 (≈ $6.432.985)
 
 ## Preguntas frecuentes
 
@@ -90,7 +90,7 @@ En Córdoba Capital la entrega es sin cargo y en el día. Al resto del país el 
 
 ### ¿Qué concentradores portátiles tienen y cuánto salen?
 
-El GCE Zen-O, con 2 baterías y carro, a U$S 3.747, y el Philips SimplyGo, a U$S 3.887. Los dos entregan pulso y flujo continuo de 0,5 a 2 L/min. Los dos son aptos para vuelos y tienen 3 años de garantía oficial.
+El GCE Zen-O, con 2 baterías y carro, a U$S 3.747 (≈ $6.201.285), y el Philips SimplyGo, a U$S 3.887 (≈ $6.432.985). Los dos entregan pulso y flujo continuo de 0,5 a 2 L/min. Los dos son aptos para vuelos y tienen 3 años de garantía oficial.
 
 ### ¿Puedo viajar en avión con un concentrador portátil?
 
@@ -98,7 +98,7 @@ Sí, con los modelos aprobados FAA (GCE Zen-O, Philips SimplyGo). Las aerolínea
 
 ### ¿Pulso o flujo continuo?
 
-Depende de tu indicación médica. Pulso: más liviano y autónomo, para actividad. Continuo: cuando el médico lo indica o para usar durmiendo con CPAP/BiPAP. Te ayudamos a elegir.
+Depende de tu indicación médica. En pulso la batería rinde más y es el modo para la actividad diaria. Continuo: cuando el médico lo indica o para usar durmiendo con CPAP/BiPAP. El GCE Zen-O y el Philips SimplyGo tienen los dos modos. Te ayudamos a elegir.
 
 ### ¿Envían a todo el país?
 
@@ -122,7 +122,7 @@ Trabajamos de forma particular y te ayudamos con el reintegro: te entregamos pre
 
 ### ¿Se puede pagar en cuotas?
 
-Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%), 6 cuotas (+24%) o 9 cuotas (+39%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
+Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+17%), 6 cuotas (+29%) o 9 cuotas (+44%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
 
 ## También te puede servir
 
@@ -134,7 +134,7 @@ Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%)
 
 - [Curso gratuito (ebook): Oxigenoterapia, de la guardia a casa (equipos domiciliarios)](https://insersalud.com/academia/ebook/oxigenoterapia)
 
-INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
+INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320?text=Hola%2C%20estoy%20viendo%20%22Comprar%20concentrador%20de%20ox%C3%ADgeno%20port%C3%A1til%3A%20env%C3%ADo%20a%20todo%20el%20pa%C3%ADs%22%20en%20insersalud.com%20y%20quiero%20hacer%20una%20consulta.) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
 
 ---
 

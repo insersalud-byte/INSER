@@ -15,7 +15,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 La máscara es la mitad del éxito del tratamiento con CPAP o BiPAP: una interfaz incómoda es la principal causa de abandono. En INSER SALUD tenés máscaras nasales, nasobucales (full face), almohadillas y línea pediátrica, con precios visibles y envío a todo el país. Te ayudamos a elegir el modelo y el talle correcto para tu equipo.
 
-Aparatología aprobada por ANMAT · Envío a todo el país · Garantía oficial del fabricante · +500 pacientes.
+Aparatología aprobada por ANMAT · Envío a todo el país · Garantía oficial del fabricante · +500 pacientes · [Dirige: Lic. Sergio Giorda, kinesiólogo (MP 2123)](https://insersalud.com/sobre-nosotros).
 
 ## ¿Máscara nasal, nasobucal o almohadillas?
 
@@ -29,15 +29,15 @@ Todas nuestras máscaras son compatibles con equipos CPAP, AutoCPAP y BiPAP de c
 
 ## Precios de máscaras (referencia)
 
-Nasales: RESCOMF multitalle U$S 35 (la más económica de nuestro catálogo) · BMC N4 U$S 36 · BMC N5a sin apoya frente U$S 60 · BMC multitalle U$S 89,50 · Philips DreamWear mínimo contacto U$S 153 · ResMed AirFit U$S 157 · Almohadillas Yuwell YP-01 U$S 42.
+Nasales: [RESCOMF multitalle](https://insersalud.com/producto/mascara-nasal-rescomf) U$S 35 (≈ $57.925) (la más económica de nuestro catálogo) · [BMC N4](https://insersalud.com/producto/mascara-nasal-bmc-n4) U$S 36 (≈ $59.580) · [BMC N5a sin apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n5a) U$S 60 (≈ $99.300) · [BMC multitalle](https://insersalud.com/producto/mascara-nasal-bmc-multitalle) U$S 89,50 (≈ $148.123) · [Philips DreamWear mínimo contacto](https://insersalud.com/producto/mascara-nasal-philips-dreamwear) U$S 153 (≈ $253.215) · [ResMed AirFit](https://insersalud.com/producto/mascara-nasal-resmed-airfit-minimo-contacto) U$S 157 (≈ $259.835) · [Almohadillas Yuwell YP-01](https://insersalud.com/producto/mascara-almohadillas-yuwell-yp-01) U$S 42 (≈ $69.510).
 
-Nasobucales (full face): BMC F6 multitalle U$S 124 (oferta, tan cómoda como la DreamWear) · Philips DreamWear Full Face U$S 157 · BMC F2 codo azul SIN FUGA para respiradores de terapia intensiva $68.000 (oferta) · Yuwell con apoya frente U$S 52 · Yuwell YF02 U$S 55 · BMC F5A U$S 52 · ResMed AirFit F20 U$S 189,50 · AirFit F30 U$S 212.
+Nasobucales (full face): [BMC F6 multitalle](https://insersalud.com/producto/mascara-nasobucal-bmc-f6) U$S 124 (≈ $205.220) (oferta, tan cómoda como la DreamWear) · [Philips DreamWear Full Face](https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear) U$S 157 (≈ $259.835) · [BMC F2 codo azul](https://insersalud.com/producto/mascara-buconasal-bmc-f2-codo-azul) SIN FUGA para respiradores de terapia intensiva $68.000 (oferta) · [Yuwell con apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-apoya-frente) U$S 52 (≈ $86.060) · [Yuwell YF02](https://insersalud.com/producto/mascara-buconasal-yuwell-yf02) U$S 55 (≈ $91.025) · [BMC F5A](https://insersalud.com/producto/mascara-buconasal-bmc-f5a) U$S 52 (≈ $86.060) · [ResMed AirFit F20](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f20) U$S 189,50 (≈ $313.623) · [AirFit F30](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f30) U$S 212 (≈ $350.860).
 
 Los precios se actualizan; confirmá el valor del día por WhatsApp.
 
 ## Máscaras pediátricas
 
-Contamos con línea pediátrica completa, algo poco frecuente en el país: HSINER Cirri Mini nasal XS/S/M/L (U$S 105), máscara Philips Wisp pediátrica con su diseño de jirafa (U$S 227) e Infant CPAP Kit neonatal tallas 00 a 5 (U$S 97). Fundamentales en AME, [parálisis cerebral](https://insersalud.com/patologia/paralisis-cerebral) y cuadros respiratorios pediátricos, siempre con indicación médica.
+Contamos con línea pediátrica completa, algo poco frecuente en el país: HSINER Cirri Mini nasal XS/S/M/L (U$S 105 (≈ $173.775)), máscara Philips Wisp pediátrica con su diseño de jirafa (U$S 227 (≈ $375.685)) e Infant CPAP Kit neonatal tallas 00 a 5 (U$S 97 (≈ $160.535)). Fundamentales en AME, [parálisis cerebral](https://insersalud.com/patologia/paralisis-cerebral) y cuadros respiratorios pediátricos, siempre con indicación médica.
 
 Si buscás específicamente para un chico, tenemos una página aparte con los tres modelos en detalle: [máscaras pediátricas para CPAP y BiPAP](https://insersalud.com/mascaras-pediatricas).
 
@@ -49,19 +49,19 @@ Enviamos repuestos y máscaras a todo el país, y por WhatsApp te confirmamos co
 
 ## Equipos relacionados
 
-- ![Máscara nasal RESCOMF multitalle (la más económica de nuestro catálogo)](https://insersalud.com/artifacts/products/1751037583753-1000306949.jpg) Máscara nasal RESCOMF multitalle (la más económica de nuestro catálogo) — U$S 35
+- ![Máscara nasal RESCOMF multitalle (la más económica de nuestro catálogo)](https://insersalud.com/artifacts/products/1751037583753-1000306949.jpg) [Máscara nasal RESCOMF multitalle (la más económica de nuestro catálogo)](https://insersalud.com/producto/mascara-nasal-rescomf) — U$S 35 (≈ $57.925)
 
-- ![Máscara nasal Philips DreamWear — mínimo contacto](https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg) Máscara nasal Philips DreamWear — mínimo contacto — U$S 153
+- ![Máscara nasal Philips DreamWear — mínimo contacto](https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg) [Máscara nasal Philips DreamWear — mínimo contacto](https://insersalud.com/producto/mascara-nasal-philips-dreamwear) — U$S 153 (≈ $253.215)
 
-- ![Máscara nasobucal BMC F6 multitalle (oferta)](https://insersalud.com/artifacts/products/bmc_f2_1.jpg) Máscara nasobucal BMC F6 multitalle (oferta) — U$S 124
+- ![Máscara nasobucal BMC F6 multitalle (oferta)](https://insersalud.com/artifacts/products/bmc_f2_1.jpg) [Máscara nasobucal BMC F6 multitalle (oferta)](https://insersalud.com/producto/mascara-nasobucal-bmc-f6) — U$S 124 (≈ $205.220)
 
-- ![Máscara nasobucal Philips DreamWear Full Face](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) Máscara nasobucal Philips DreamWear Full Face — U$S 157
+- ![Máscara nasobucal Philips DreamWear Full Face](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) [Máscara nasobucal Philips DreamWear Full Face](https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear) — U$S 157 (≈ $259.835)
 
-- ![Máscara buconasal BMC F2 codo azul — SIN FUGA, para respiradores de terapia intensiva](https://insersalud.com/artifacts/products/bmc_f2_codo_azul_2.jpg) Máscara buconasal BMC F2 codo azul — SIN FUGA, para respiradores de terapia intensiva — $68.000
+- ![Máscara buconasal BMC F2 codo azul — SIN FUGA, para respiradores de terapia intensiva](https://insersalud.com/artifacts/products/bmc_f2_codo_azul_2.jpg) [Máscara buconasal BMC F2 codo azul — SIN FUGA, para respiradores de terapia intensiva](https://insersalud.com/producto/mascara-buconasal-bmc-f2-codo-azul) — $68.000
 
-- Máscaras pediátricas (Cirri Mini, Philips Wisp, Infant CPAP Kit) — desde U$S 97
+- Máscaras pediátricas (Cirri Mini, Philips Wisp, Infant CPAP Kit) — desde U$S 97 (≈ $160.535)
 
-- ![Tubuladura para CPAP / BiPAP](https://insersalud.com/artifacts/products/tubuladura_cpap_bipap.jpg) Tubuladura para CPAP / BiPAP — $50.000
+- ![Tubuladura para CPAP / BiPAP](https://insersalud.com/artifacts/products/tubuladura_cpap_bipap.jpg) [Tubuladura para CPAP / BiPAP](https://insersalud.com/producto/tubuladura-cpap-bipap) — $50.000
 
 ## Preguntas frecuentes
 
@@ -71,15 +71,15 @@ En Córdoba Capital la entrega es sin cargo y en el día. Al resto del país el 
 
 ### ¿Qué máscara elijo si respiro por la boca?
 
-Una nasobucal (full face) que cubre nariz y boca: DreamWear Full Face (U$S 157), BMC F6 (U$S 124) o ResMed AirFit F20/F30. Si respirás por la nariz, una nasal alcanza y es más liviana.
+Una nasobucal (full face) que cubre nariz y boca: DreamWear Full Face (U$S 157 (≈ $259.835)), BMC F6 (U$S 124 (≈ $205.220)) o ResMed AirFit F20/F30. Si respirás por la nariz, una nasal alcanza y es más liviana.
 
 ### ¿Cuánto cuesta una máscara nasobucal?
 
-La nasobucal BMC F6 multitalle está en oferta a U$S 124 y la Philips DreamWear Full Face sale U$S 157, con envío a todo el país. La BMC F2 codo azul ($68.000) es sin fuga, para respiradores de terapia intensiva: no sirve para un CPAP o BiPAP domiciliario. Cuál te corresponde depende de tu equipo y de si respirás por la boca: te asesoramos por WhatsApp.
+La nasobucal BMC F6 multitalle está en oferta a U$S 124 (≈ $205.220) y la Philips DreamWear Full Face sale U$S 157 (≈ $259.835), con envío a todo el país. La BMC F2 codo azul ($68.000) es sin fuga, para respiradores de terapia intensiva: no sirve para un CPAP o BiPAP domiciliario. Cuál te corresponde depende de tu equipo y de si respirás por la boca: te asesoramos por WhatsApp.
 
 ### ¿Cuánto cuesta una máscara para CPAP?
 
-Desde U$S 35 (nasal RESCOMF multitalle). La DreamWear de Philips está a U$S 153 y las nasobucales desde U$S 52. Enviamos a todo el país.
+Desde U$S 35 (≈ $57.925) (nasal RESCOMF multitalle). La DreamWear de Philips está a U$S 153 (≈ $253.215) y las nasobucales desde U$S 52 (≈ $86.060). Enviamos a todo el país.
 
 ### ¿Son compatibles con cualquier equipo CPAP o BiPAP?
 
@@ -99,7 +99,7 @@ Trabajamos de forma particular y te ayudamos con el reintegro: te entregamos pre
 
 ### ¿Se puede pagar en cuotas?
 
-Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%), 6 cuotas (+24%) o 9 cuotas (+39%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
+Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+17%), 6 cuotas (+29%) o 9 cuotas (+44%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
 
 ## También te puede servir
 
@@ -111,7 +111,9 @@ Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%)
 
 - [Apnea del sueño](https://insersalud.com/patologia/apnea-del-sueno)
 
-INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
+- [Máscaras buconasales (nasobucales): modelos y precios](https://insersalud.com/mascaras-buconasales-cpap)
+
+INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320?text=Hola%2C%20estoy%20viendo%20%22M%C3%A1scaras%20para%20CPAP%20y%20BiPAP%3A%20nasales%2C%20nasobucales%20y%20pedi%C3%A1tricas%22%20en%20insersalud.com%20y%20quiero%20hacer%20una%20consulta.) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
 
 ---
 

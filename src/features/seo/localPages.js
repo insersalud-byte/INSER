@@ -1244,7 +1244,7 @@ export const localPages = [
             },
         ],
         products: [
-            { name: 'Polígrafo BMC YH-600B PRO (4 canales + software)', price: 'U$S 1.570' },
+            { name: 'Polígrafo BMC YH-600B PRO (4 canales + software)', price: 'U$S 1.570', ficha: '/producto/poligrafo-bmc-yh-600b-pro' },
             { name: 'CPAP BMC G2S (tratamiento post-diagnóstico)', price: '$520.000' },
             { name: 'CPAP ResMed AirSense 10 (equipo completo)', price: '$974.000' },
             { name: 'Polígrafo BMC YH-600B PRO + 30 cánulas Luer Lock', price: 'U$S 1.794' },

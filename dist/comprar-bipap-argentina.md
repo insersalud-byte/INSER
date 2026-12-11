@@ -15,15 +15,15 @@ publisher: INSER SALUD (https://insersalud.com)
 
 En INSER SALUD vendemos BiPAP con envío a todo el país. Vivas en Buenos Aires, Rosario, Mendoza o donde sea, te enviamos tu equipo aprobado por ANMAT, configurado según la indicación de tu médico. El BiPAP se usa en EPOC con hipercapnia, en enfermedades neuromusculares como la ELA y la AME, en hipoventilación y en apnea del sueño compleja que no responde al CPAP; la indicación, el modo y las presiones los define siempre tu médico. Si estás en Córdoba Capital y alrededores, también podés alquilarlo: mirá [BiPAP en Córdoba](https://insersalud.com/bipap-cordoba).
 
-Aparatología aprobada por ANMAT · Envío a todo el país · +500 pacientes.
+Aparatología aprobada por ANMAT · Envío a todo el país · +500 pacientes · [Dirige: Lic. Sergio Giorda, kinesiólogo (MP 2123)](https://insersalud.com/sobre-nosotros).
 
 ## ¿Cuánto cuesta un BiPAP en Argentina? Precio publicado
 
 Este es el precio del BiPAP de nuestro catálogo, con venta y envío a todo el país. Te lo mostramos antes de que preguntes.
 BiPAP BMC G3 con frecuencia respiratoria y humidificador: $1.300.000. Es un BiPAP S/T con modos CPAP, S, T y S/T, IPAP de 4 a 25 cm H₂O, EPAP de 4 a 20 cm H₂O, frecuencia respiratoria de respaldo de 4 a 40 rpm y humidificador calefactado integrado.
-Ventilador ResMed STELLAR 150 con humidificador y batería: U$S 7.342 (precio de referencia). Es un ventilador de alta gama para dependencia ventilatoria de mayor complejidad, cuando lo indica el médico tratante: mirá el detalle en [ventilador ResMed STELLAR 150](https://insersalud.com/ventilador-stellar-150).
+Ventilador ResMed STELLAR 150 con humidificador y batería: U$S 7.342 (≈ $12.151.010) (precio de referencia). Es un ventilador de alta gama para dependencia ventilatoria de mayor complejidad, cuando lo indica el médico tratante: mirá el detalle en [ventilador ResMed STELLAR 150](https://insersalud.com/ventilador-stellar-150).
 
-Financiación: cuotas fijas con Banco Galicia en 3 (+15%), 6 (+24%) o 9 (+39%), con el recargo incluido en la cuota y sujeto a condiciones del banco.
+Financiación: cuotas fijas con Banco Galicia en 3 (+17%), 6 (+29%) o 9 (+44%), con el recargo incluido en la cuota y sujeto a condiciones del banco.
 
 El envío no está incluido en el precio: su costo depende del destino y te lo confirmamos por WhatsApp junto con el valor del día, antes de que compres. Los precios se actualizan.
 
@@ -93,15 +93,15 @@ En Córdoba la instalación la hace personal profesional en tu domicilio. Al res
 
 ## Equipos relacionados
 
-- ![BiPAP BMC G3 con frecuencia respiratoria y humidificador](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) BiPAP BMC G3 con frecuencia respiratoria y humidificador — $1.300.000
+- ![BiPAP BMC G3 con frecuencia respiratoria y humidificador](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) [BiPAP BMC G3 con frecuencia respiratoria y humidificador](https://insersalud.com/producto/bipap-bmc-g3) — $1.300.000
 
-- ![Ventilador STELLAR 150 ResMed con humidificador y batería](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) Ventilador STELLAR 150 ResMed con humidificador y batería — U$S 7.342
+- ![Ventilador STELLAR 150 ResMed con humidificador y batería](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) Ventilador STELLAR 150 ResMed con humidificador y batería — U$S 7.342 (≈ $12.151.010)
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta un BiPAP en Argentina?
 
-En nuestro catálogo el BiPAP BMC G3 con frecuencia respiratoria y humidificador sale $1.300.000, con venta y envío a todo el país. Si el médico indicó un ventilador de mayor complejidad, el [ResMed STELLAR 150](https://insersalud.com/ventilador-stellar-150) tiene un precio de referencia de U$S 7.342. El costo del envío depende del destino. Los precios se actualizan: confirmá el valor del día por WhatsApp.
+En nuestro catálogo el BiPAP BMC G3 con frecuencia respiratoria y humidificador sale $1.300.000, con venta y envío a todo el país. Si el médico indicó un ventilador de mayor complejidad, el [ResMed STELLAR 150](https://insersalud.com/ventilador-stellar-150) tiene un precio de referencia de U$S 7.342 (≈ $12.151.010). El costo del envío depende del destino. Los precios se actualizan: confirmá el valor del día por WhatsApp.
 
 ### ¿El envío del BiPAP tiene costo?
 
@@ -133,9 +133,11 @@ Trabajamos de forma particular y te ayudamos con el reintegro: te entregamos pre
 
 ### ¿Se puede pagar en cuotas?
 
-Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%), 6 cuotas (+24%) o 9 cuotas (+39%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
+Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+17%), 6 cuotas (+29%) o 9 cuotas (+44%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
 
 ## También te puede servir
+
+- [CPAP, AutoCPAP y BiPAP: diferencias](https://insersalud.com/diferencia-cpap-autocpap-bipap)
 
 - [Alquiler de BiPAP en Córdoba](https://insersalud.com/bipap-cordoba)
 
@@ -153,7 +155,9 @@ Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%)
 
 - [Curso gratuito (ebook): Ventilación no invasiva (CPAP y BiPAP)](https://insersalud.com/academia/ebook/ventilacion-no-invasiva)
 
-INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
+- [Máscaras buconasales para BiPAP](https://insersalud.com/mascaras-buconasales-cpap)
+
+INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320?text=Hola%2C%20estoy%20viendo%20%22Precio%20de%20BiPAP%20en%20Argentina%3A%20compr%C3%A1%20con%20env%C3%ADo%20a%20todo%20el%20pa%C3%ADs%22%20en%20insersalud.com%20y%20quiero%20hacer%20una%20consulta.) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
 
 ---
 

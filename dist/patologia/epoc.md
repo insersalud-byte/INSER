@@ -84,7 +84,7 @@ La oxigenoterapia domiciliaria está indicada en pacientes con EPOC que presenta
 
 ¿Cuántas horas usar el oxígeno?
 
-La evidencia demuestra que la oxigenoterapia es efectiva solo cuando se usa un mínimo de 15-18 horas diarias (idealmente 24 horas). Usar el oxígeno pocas horas por día no aporta los beneficios en sobrevida demostrados por los estudios.
+La evidencia demuestra que la oxigenoterapia es efectiva solo cuando se usa un mínimo de 15-18 horas diarias (idealmente todo el día). Usar el oxígeno pocas horas por día no aporta los beneficios en sobrevida demostrados por los estudios.
 
 Tipos de sistemas de oxígeno disponibles en Inser Salud:
 
@@ -92,12 +92,12 @@ Tipos de sistemas de oxígeno disponibles en Inser Salud:
 • Produce oxígeno a partir del aire ambiente
 • Flujo continuo sin costo de recarga
 • Modelos hasta 5 L/min — YUWELL y otras marcas
-• Precio referencia: U$S 713
+• Precio referencia: U$S 713 (≈ $1.180.015)
 
 🎒 Concentrador portátil (para salir de casa):
 • Permite mantener la actividad diaria y la autonomía
-• GCE Zen-O: pulso y flujo continuo de 0,5 a 2 L/min, con carrito y 2 baterías (U$S 3.747)
-• Philips SimplyGo: pulso y flujo continuo de 0,5 a 2 L/min (U$S 3.887)
+• GCE Zen-O: pulso y flujo continuo de 0,5 a 2 L/min, con carrito y 2 baterías (U$S 3.747 (≈ $6.201.285))
+• Philips SimplyGo: pulso y flujo continuo de 0,5 a 2 L/min (U$S 3.887 (≈ $6.432.985))
 
 💧 Oxígeno líquido:
 • Mayor autonomía en menor peso
@@ -158,11 +158,11 @@ En Inser Salud te orientamos sobre cómo acceder a programas de rehabilitación 
 
 ## Equipos para EPOC
 
-- ![GCE Zen-O (2 baterías + carro)](https://insersalud.com/artifacts/products/47b7a3ad-17b0-41c1-a9a9-0b26530f595e.jpg) GCE Zen-O (2 baterías + carro) — U$S 3.747
+- ![GCE Zen-O (2 baterías + carro)](https://insersalud.com/artifacts/products/47b7a3ad-17b0-41c1-a9a9-0b26530f595e.jpg) GCE Zen-O (2 baterías + carro) — U$S 3.747 (≈ $6.201.285)
 
-- ![Concentrador de Oxígeno YUWELL Estacionario](https://insersalud.com/artifacts/products/b9875919-47d8-482e-ba62-800aff89739d.jpeg) Concentrador de Oxígeno YUWELL Estacionario — U$S 713
+- ![Concentrador de Oxígeno YUWELL Estacionario](https://insersalud.com/artifacts/products/yuwell_estacionario_ruedas.jpg) Concentrador de Oxígeno YUWELL Estacionario — U$S 713 (≈ $1.180.015)
 
-- ![Mochila de Oxígeno Portátil](https://insersalud.com/artifacts/products/c1aa3c71-a9fb-422a-82ac-222625d0bd3a.jpg) Mochila de Oxígeno Portátil — U$S 270
+- ![Mochila de Oxígeno Portátil](https://insersalud.com/artifacts/products/c1aa3c71-a9fb-422a-82ac-222625d0bd3a.jpg) Mochila de Oxígeno Portátil — U$S 270 (≈ $446.850)
 
 ## Preguntas frecuentes sobre EPOC
 
@@ -172,7 +172,7 @@ Los más frecuentes son los [concentradores de oxígeno](https://insersalud.com/
 
 ### ¿Cuántas horas por día se usa el oxígeno?
 
-Lo define tu médico según los resultados de saturación y gases en sangre. Nuestros concentradores están preparados para uso continuo las 24 horas del día, así que soportan cualquier esquema que te hayan indicado.
+Lo define tu médico según los resultados de saturación y gases en sangre. Nuestros concentradores están preparados para uso continuo, de día y de noche, así que soportan cualquier esquema que te hayan indicado.
 
 ### ¿Se puede alquilar el concentrador de oxígeno?
 
@@ -200,7 +200,7 @@ Contenido revisado por el **Lic. Sergio Giorda**, kinesiólogo y fisioterapeuta,
 
 Esta información es orientativa y no reemplaza la consulta médica. El equipo y los parámetros de uso los indica tu médico tratante.
 
-INSER SALUD — equipos y asesoramiento para EPOC en Córdoba. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320) · [Llamar](tel:+5493512065320).
+INSER SALUD — equipos y asesoramiento para EPOC en Córdoba. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320?text=Hola%2C%20estoy%20viendo%20la%20p%C3%A1gina%20de%20EPOC%20en%20insersalud.com%20y%20quiero%20hacer%20una%20consulta.) · [Llamar](tel:+5493512065320).
 
 ---
 

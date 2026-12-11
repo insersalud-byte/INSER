@@ -113,7 +113,7 @@ El Cough Assist puede usarlo la familia en domicilio con entrenamiento previo. E
 
 Frecuencia de uso: según indicación médica, generalmente 2-3 sesiones/día de 5 ciclos cada una. En infecciones respiratorias, puede aumentarse la frecuencia.
 
-Precio referencia: U$S 9.084
+Precio referencia: U$S 9.084 (≈ $15.034.020)
 
 ## Máscaras Pediátricas y de Adultos para BiPAP
 
@@ -122,13 +122,13 @@ La elección correcta de la máscara es fundamental para la adherencia al tratam
 Máscaras pediátricas disponibles:
 
 👶 HSINER Cirri Mini — Máscara nasal pediátrica
-• Precio: U$S 105
+• Precio: U$S 105 (≈ $173.775)
 • Talles XS, S, M, L para niños desde recién nacidos
 • Diseño ergonómico adaptado al rostro pediátrico
 • Máxima comodidad para uso continuo
 
 🦒 Máscara Philips Wisp pediátrica (jirafa)
-• Precio: U$S 227
+• Precio: U$S 227 (≈ $375.685)
 • Diseño lúdico para facilitar la aceptación en niños
 • Talles infantiles
 
@@ -136,7 +136,7 @@ Máscaras de adultos para AME tipo 2 y 3:
 
 👃 Nasales: DreamWear (mínimo contacto), BMC N4, BMC N5a, RESMED AirFit N20
 😮 Nasobucales: DreamWear Full Face, BMC F6, RESMED AirFit F20/F30
-🌟 DreamWear (mínimo contacto nasal): U$S 153
+🌟 DreamWear (mínimo contacto nasal): U$S 153 (≈ $253.215)
 
 Importante: si la máscara actual no es cómoda, hay muchas alternativas. Trabajamos con interfaces de todos los tipos y talles. El incumplimiento del tratamiento muchas veces se debe a una máscara inadecuada.
 
@@ -144,11 +144,11 @@ Importante: si la máscara actual no es cómoda, hay muchas alternativas. Trabaj
 
 - ![BiPAP BMC G3 (con FR y humidificador)](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) BiPAP BMC G3 (con FR y humidificador) — $1.300.000
 
-- ![COUGH ASSIST — Asistente de Tos](https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg) COUGH ASSIST — Asistente de Tos — U$S 9.084
+- ![COUGH ASSIST — Asistente de Tos](https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg) COUGH ASSIST — Asistente de Tos — U$S 9.084 (≈ $15.034.020)
 
-- ![Máscara Nasal DreamWear (talles S/M/L)](https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg) Máscara Nasal DreamWear (talles S/M/L) — U$S 153
+- ![Máscara Nasal DreamWear (talles S/M/L)](https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg) Máscara Nasal DreamWear (talles S/M/L) — U$S 153 (≈ $253.215)
 
-- ![Máscara Nasobucal DreamWear Philips](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) Máscara Nasobucal DreamWear Philips — U$S 157
+- ![Máscara Nasobucal DreamWear Philips](https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg) Máscara Nasobucal DreamWear Philips — U$S 157 (≈ $259.835)
 
 ## Preguntas frecuentes sobre Atrofia Muscular Espinal
 
@@ -184,7 +184,7 @@ Contenido revisado por el **Lic. Sergio Giorda**, kinesiólogo y fisioterapeuta,
 
 Esta información es orientativa y no reemplaza la consulta médica. El equipo y los parámetros de uso los indica tu médico tratante.
 
-INSER SALUD — equipos y asesoramiento para Atrofia Muscular Espinal en Córdoba. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320) · [Llamar](tel:+5493512065320).
+INSER SALUD — equipos y asesoramiento para Atrofia Muscular Espinal en Córdoba. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320?text=Hola%2C%20estoy%20viendo%20la%20p%C3%A1gina%20de%20Atrofia%20Muscular%20Espinal%20en%20insersalud.com%20y%20quiero%20hacer%20una%20consulta.) · [Llamar](tel:+5493512065320).
 
 ---
 

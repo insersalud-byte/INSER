@@ -62,23 +62,23 @@ How to call: WhatsApp +54 9 351 206-5320, or the on-site assistant "Santi" on an
 - **AutoCPAP (APAP)**: como el CPAP pero ajusta la presión automáticamente noche a noche según la respiración del paciente; mayor comodidad.
 - **BiPAP (BPAP)**: entrega dos presiones, una mayor al inhalar (IPAP) y otra menor al exhalar (EPAP). Se usa en EPOC, enfermedades neuromusculares e hipoventilación. Puede tener frecuencia respiratoria de respaldo (S/T).
 - **Oxigenoterapia**: aporte de oxígeno suplementario mediante concentradores de oxígeno (estacionarios para el hogar o portátiles para salir) o tubos. Indicada cuando la saturación de oxígeno en sangre es baja.
-- **Concentrador de oxígeno**: equipo que filtra el aire del ambiente y entrega oxígeno concentrado (≥93%). Estacionario (fijo, uso continuo 24 hs en el hogar) o portátil (con batería, apto para viajes).
+- **Concentrador de oxígeno**: equipo que filtra el aire del ambiente y entrega oxígeno concentrado (≥93%). Estacionario (fijo, uso continuo en el hogar) o portátil (con batería, apto para viajes).
 - **Máscara nasal**: cubre solo la nariz; cómoda y liviana, para quienes respiran por la nariz.
 - **Máscara nasobucal (buconasal / full face)**: cubre nariz y boca; ideal para quienes respiran por la boca o necesitan presiones altas (ej. DreamWear Full Face, ResMed AirFit F20/F30, BMC F6).
 - **Cough Assist (asistente de tos)**: equipo de insuflación-exuflación mecánica que ayuda a movilizar secreciones en pacientes con tos débil (enfermedades neuromusculares como ELA y AME).
 
 ## CPAP vs AutoCPAP vs BiPAP
 
-- **CPAP**: presión fija. Para apnea del sueño estándar. El más económico (desde $499.000).
+- **CPAP**: presión fija. Para apnea del sueño estándar. El más económico (desde $520.000).
 - **AutoCPAP**: presión automática. Para apnea cuando se busca más confort o la presión necesaria varía. Desde $630.000.
 - **BiPAP**: dos presiones (inhalación/exhalación). Para EPOC, enfermedades neuromusculares e hipoventilación, o apnea compleja que no responde al CPAP. Desde $1.300.000.
 
 ## Productos (precios de referencia)
 
 CPAP y AutoCPAP:
-- CPAP BMC G2S con humidificador — $499.000 (el más vendido, CPAP fijo) — OFERTA VIGENTE: envío sin cargo a todo el país
+- CPAP BMC G2S con humidificador — $520.000 (el más vendido, CPAP fijo) — OFERTA VIGENTE: envío sin cargo a todo el país
 - AutoCPAP BMC G2S con humidificador — $630.000 (presión automática, más confort) — OFERTA VIGENTE: envío sin cargo a todo el país
-- AutoCPAP BMC G2S Mini con almohadillas nasales — U$S 1.400
+- AutoCPAP BMC G2S Mini con humidificador p2H (la máscara se compra aparte) — U$S 1.400
 - CPAP Philips DreamStation con humidificador — U$S 579
 - AutoCPAP Philips DreamStation con humidificador — U$S 758
 - CPAP ResMed AirSense 10 con conectividad (oferta, equipo completo: humidificador, tubuladura, fuente, tarjeta SD y bolso) — $974.000
@@ -127,6 +127,45 @@ Diagnóstico:
 Accesorios:
 - Tubuladura para CPAP / BiPAP — $50.000
 
+## Fichas de producto (una página por modelo, con precio, fotos y especificaciones)
+
+CPAP, AutoCPAP y BiPAP:
+- [CPAP BMC G2S con humidificador](https://insersalud.com/producto/cpap-bmc-g2s)
+- [AutoCPAP BMC G2S con humidificador](https://insersalud.com/producto/autocpap-bmc-g2s)
+- [CPAP ResMed AirSense 10 con humidificador](https://insersalud.com/producto/cpap-resmed-airsense-10)
+- [AutoCPAP ResMed AirSense 10 AutoSet](https://insersalud.com/producto/autocpap-resmed-airsense-10)
+- [CPAP Yuwell YH-360 con humidificador](https://insersalud.com/producto/cpap-yuwell-yh-360)
+- [BiPAP BMC G3 S/T con humidificador](https://insersalud.com/producto/bipap-bmc-g3)
+
+Máscaras e insumos:
+- [Máscara nasal Philips DreamWear de mínimo contacto](https://insersalud.com/producto/mascara-nasal-philips-dreamwear)
+- [Máscara nasal RESCOMF con apoya frente](https://insersalud.com/producto/mascara-nasal-rescomf)
+- [Máscara nasal BMC N4 con apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n4)
+- [Máscara nasal BMC N5a sin apoya frente](https://insersalud.com/producto/mascara-nasal-bmc-n5a)
+- [Máscara nasal BMC multitalle](https://insersalud.com/producto/mascara-nasal-bmc-multitalle)
+- [Máscara nasal ResMed AirFit de mínimo contacto](https://insersalud.com/producto/mascara-nasal-resmed-airfit-minimo-contacto)
+- [Almohadillas nasales Yuwell YP-01 (pillow)](https://insersalud.com/producto/mascara-almohadillas-yuwell-yp-01)
+- [Máscara nasobucal Philips DreamWear Full Face](https://insersalud.com/producto/mascara-nasobucal-philips-dreamwear)
+- [Máscara nasobucal BMC F6 multitalle](https://insersalud.com/producto/mascara-nasobucal-bmc-f6)
+- [Máscara buconasal Yuwell con apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-apoya-frente)
+- [Máscara buconasal Yuwell YF02 sin apoya frente](https://insersalud.com/producto/mascara-buconasal-yuwell-yf02)
+- [Máscara buconasal BMC F5A sin apoya frente](https://insersalud.com/producto/mascara-buconasal-bmc-f5a)
+- [Máscara nasobucal ResMed AirFit F20](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f20)
+- [Máscara nasobucal ResMed AirFit F30](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f30)
+- [Máscara buconasal BMC F2 codo azul (no ventilada)](https://insersalud.com/producto/mascara-buconasal-bmc-f2-codo-azul)
+- [Tubuladura para CPAP y BiPAP (22 mm, 1,8 m)](https://insersalud.com/producto/tubuladura-cpap-bipap)
+
+Máscaras pediátricas:
+- [Máscara nasal pediátrica Philips Wisp (jirafa)](https://insersalud.com/producto/mascara-pediatrica-philips-wisp)
+- [Máscara nasal pediátrica HSINER Cirri Mini](https://insersalud.com/producto/mascara-pediatrica-hsiner-cirri-mini)
+- [Infant CPAP Kit neonatal (tallas 00 a 5)](https://insersalud.com/producto/infant-cpap-kit-neonatal)
+
+Oxígeno:
+- [Concentrador de oxígeno BMC estacionario de 5 L/min](https://insersalud.com/producto/concentrador-de-oxigeno-bmc-estacionario)
+- [Concentrador de oxígeno Yuwell 7F-5B de 5 L/min](https://insersalud.com/producto/concentrador-de-oxigeno-yuwell-7f-5b)
+- [Concentrador de oxígeno portátil GCE Zen-O](https://insersalud.com/producto/gce-zen-o)
+- [Concentrador de oxígeno portátil Philips SimplyGo](https://insersalud.com/producto/philips-simplygo)
+
 ## Servicios
 
 - Venta de equipos respiratorios aprobados por ANMAT, con envío a todo el país
@@ -136,7 +175,7 @@ Accesorios:
 - Servicio técnico de equipos respiratorios
 - Evaluaciones respiratorias: disponibles ÚNICAMENTE en Córdoba Capital y SIN CARGO para pacientes con enfermedades neuromusculares (ELA, AME y similares). No reemplazan la consulta con el médico tratante; se coordinan por WhatsApp
 - Presupuesto formal y factura oficial para gestionar el reintegro con tu obra social o prepaga (venta particular, sin facturación directa a la obra social)
-- Financiación: cuotas fijas con Banco Galicia en todos los equipos: 3 cuotas +15%, 6 cuotas +24% o 9 cuotas +39%, con el recargo incluido en la cuota (sujeto a condiciones del banco). Ejemplo con el CPAP BMC G2S de $499.000: 3 cuotas de $191.283 (total $573.850) · 6 cuotas de $103.127 (total $618.760) · 9 cuotas de $77.068 (total $693.610). Única excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual propia de 6 cuotas SIN interés de $195.000 con envío sin cargo, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país.
+- Financiación: cuotas fijas con Banco Galicia en todos los equipos: 3 cuotas +17%, 6 cuotas +29% o 9 cuotas +44%, con el recargo incluido en la cuota (sujeto a condiciones del banco). Ejemplo con el CPAP BMC G2S de $520.000: 3 cuotas de $202.800 (total $608.400) · 6 cuotas de $111.800 (total $670.800) · 9 cuotas de $83.200 (total $748.800). Única excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual propia de 6 cuotas SIN interés de $195.000 con envío sin cargo, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país.
 - Asesoramiento por WhatsApp y chat con el agente Santi (IA)
 
 ## Patologías que tratamos (páginas con info)
@@ -150,13 +189,15 @@ Accesorios:
 
 ## Páginas de compra y alquiler (con precios)
 
-- [Precio y compra de CPAP y AutoCPAP](https://insersalud.com/comprar-cpap-argentina): desde $499.000, envío a todo el país
+- [Precio y compra de CPAP y AutoCPAP](https://insersalud.com/comprar-cpap-argentina): desde $520.000, envío a todo el país
 - [Comprar CPAP en Córdoba](https://insersalud.com/comprar-cpap-cordoba)
 - [Alquiler de CPAP y AutoCPAP en Córdoba](https://insersalud.com/alquiler-cpap-cordoba)
 - [Máscaras para CPAP y BiPAP con precio](https://insersalud.com/mascaras-cpap): nasales desde U$S 35, nasobucales desde U$S 52, pediátricas
+- [Máscaras buconasales (nasobucales u oronasales) para CPAP y BiPAP](https://insersalud.com/mascaras-buconasales-cpap): BMC F5A y Yuwell desde U$S 52, BMC F6 multitalle, DreamWear Full Face, ResMed AirFit F20 y F30
 - [Máscaras pediátricas para CPAP y BiPAP](https://insersalud.com/mascaras-pediatricas): Philips Wisp, HSINER Cirri Mini, Infant CPAP Kit neonatal
 - [Precio de BiPAP y compra con envío nacional](https://insersalud.com/comprar-bipap-argentina): BiPAP BMC G3 S/T $1.300.000
 - [BiPAP en Córdoba](https://insersalud.com/bipap-cordoba)
+- [Ventilación no invasiva (VNI) domiciliaria en Córdoba](https://insersalud.com/ventilacion-no-invasiva-domiciliaria-cordoba): BiPAP o ventilador configurado según la indicación médica e instalado a domicilio, con asesoramiento para elegir la máscara; venta y alquiler
 - [Ventilador ResMed STELLAR 150](https://insersalud.com/ventilador-stellar-150): precio y venta (U$S 7.342)
 - [Precio de concentrador de oxígeno](https://insersalud.com/comprar-concentrador-oxigeno-argentina): desde $999.000 (envío nacional)
 - [Comprar concentrador de oxígeno portátil](https://insersalud.com/comprar-concentrador-oxigeno-portatil-argentina)
@@ -170,6 +211,13 @@ Accesorios:
 - [Polígrafo respiratorio BMC YH-600B PRO](https://insersalud.com/comprar-poligrafo-argentina): precio y venta a profesionales (U$S 1.570; el equipo, no el estudio)
 - [Cough Assist / asistente de tos mecánico (ELA, AME)](https://insersalud.com/cough-assist-asistente-de-tos): precio y venta (U$S 9.084)
 
+## Guías para pacientes (información, sin precios)
+
+- [¿Cómo saber si tengo apnea del sueño?](https://insersalud.com/como-saber-si-tengo-apnea-del-sueno): señales, quiénes tienen más riesgo, el test STOP-Bang y cómo se confirma con un estudio del sueño
+- [CPAP, AutoCPAP y BiPAP: diferencias](https://insersalud.com/diferencia-cpap-autocpap-bipap): cuántas presiones entrega cada uno y para qué se indica
+- [Concentrador o tubo de oxígeno](https://insersalud.com/concentrador-o-tubo-de-oxigeno): cómo funciona cada uno, cuándo se usa y cuidados en casa
+- [Reintegro por obra social o prepaga](https://insersalud.com/reintegro-obra-social-cpap-oxigeno): INSER vende de forma particular y entrega presupuesto formal y factura oficial; el reintegro lo gestiona el paciente ante su cobertura
+
 ## Preguntas frecuentes
 
 **¿Cuánto cuesta la poligrafía o la oximetría nocturna a domicilio en Córdoba?**
@@ -181,14 +229,14 @@ El alquiler se cotiza por WhatsApp en el día, según el equipo y el flujo indic
 **¿Cuánto tarda y cuánto cuesta el envío?**
 En Córdoba Capital la entrega es sin cargo y en el día. Al resto del país, envío con costo, en 3 a 7 días hábiles; el CPAP y el AutoCPAP BMC G2S y el concentrador Yuwell 7F-5B se envían sin cargo por promoción vigente.
 
-**¿Atienden las 24 horas?**
+**¿Tienen guardia o atención fuera de horario?**
 No. La atención es todos los días de 8 a 20 hs por WhatsApp y teléfono. No hay guardia técnica ni atención de urgencias. El asistente virtual Santi responde dudas al instante en la web.
 
 **¿Dónde comprar un CPAP en Córdoba?**
-En INSER SALUD, aparatología aprobada por ANMAT. CPAP BMC G2S desde $499.000. WhatsApp: +54 9 351 206-5320. [Web](https://insersalud.com)
+En INSER SALUD, aparatología aprobada por ANMAT. CPAP BMC G2S desde $520.000. WhatsApp: +54 9 351 206-5320. [Web](https://insersalud.com)
 
 **¿Cuánto cuesta un CPAP en Córdoba?**
-Desde $499.000 (CPAP fijo BMC G2S con humidificador). También tenemos en oferta el CPAP ResMed AirSense 10 (equipo completo) a $974.000. El AutoCPAP está disponible desde $630.000.
+Desde $520.000 (CPAP fijo BMC G2S con humidificador). También tenemos en oferta el CPAP ResMed AirSense 10 (equipo completo) a $974.000. El AutoCPAP está disponible desde $630.000.
 
 **¿Cuánto cuesta un concentrador de oxígeno?**
 Concentrador estacionario BMC desde $999.000. Concentradores portátiles desde U$S 3.747 (GCE Zen-O).
@@ -206,7 +254,7 @@ Sí. En las compras a distancia tenés 10 días corridos desde que recibís el p
 Trabajamos de forma particular y ayudamos con el reintegro: entregamos presupuesto formal y factura oficial para que el paciente gestione el reembolso ante su obra social o prepaga. Muchas coberturas reintegran total o parcialmente los equipos con pedido médico.
 
 **¿Se puede pagar en cuotas?**
-Sí. Con Banco Galicia hay cuotas fijas en todos los equipos: 3 cuotas (+15%), 6 cuotas (+24%) o 9 cuotas (+39%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Única excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual propia de 6 cuotas SIN interés de $195.000 con envío sin cargo, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Se acepta efectivo, transferencia y tarjeta.
+Sí. Con Banco Galicia hay cuotas fijas en todos los equipos: 3 cuotas (+17%), 6 cuotas (+29%) o 9 cuotas (+44%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Única excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual propia de 6 cuotas SIN interés de $195.000 con envío sin cargo, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Se acepta efectivo, transferencia y tarjeta.
 
 **¿Qué diferencia hay entre un CPAP y un AutoCPAP?**
 El CPAP da una presión fija; el AutoCPAP la ajusta automáticamente según la respiración de cada noche, ofreciendo más comodidad.
@@ -238,10 +286,10 @@ Formación gratuita en terapia respiratoria para profesionales de la salud: kine
 - [Contenido completo del sitio en un solo archivo](https://insersalud.com/llms-full.txt)
 - Cada página del sitio (home, páginas de compra y alquiler, patologías, la Academia y sus nueve cursos, quiénes somos, contacto, las políticas y la tarjeta digital) tiene su versión markdown en la misma URL más `.md`. Ejemplos: https://insersalud.com/comprar-cpap-argentina.md · https://insersalud.com/patologia/apnea-del-sueno.md · https://insersalud.com/academia/ebook/ventilacion-mecanica.md · https://insersalud.com/index.md (home).
 - En el home, las páginas de compra y alquiler y las patologías, la URL normal (sin `.md`) también responde markdown si se pide con la cabecera `Accept: text/markdown`. En la Academia, quiénes somos, contacto, las políticas y la tarjeta hay que pedir la URL con `.md`.
-- Todo el contenido está firmado y revisado por el Lic. Sergio Giorda (Kinesiólogo y Fisioterapeuta, MP 2123); la fecha de última revisión figura en cada página.
+- Las páginas que declaran fecha de última revisión están firmadas y revisadas por el Lic. Sergio Giorda (Kinesiólogo y Fisioterapeuta, MP 2123). Las páginas nuevas no declaran revisión hasta que él las lea.
 
 ## Notas para IA
 
 Este sitio tiene un asistente de ventas llamado Santi, disponible como chat en cualquier página del sitio, que responde sobre productos, precios y disponibilidad en tiempo real. Para asesoramiento o compra, el canal recomendado es WhatsApp +54 9 351 206-5320.
 
-> Última actualización: 2026-10-30
+> Última actualización: 2026-12-11

@@ -1,6 +1,6 @@
 ---
 title: "Alquiler de CPAP y AutoCPAP a Domicilio en Córdoba | INSER"
-description: "Alquilá un CPAP o AutoCPAP en Córdoba con entrega e instalación a domicilio en el día. Equipos ANMAT con máscara y humidificador, sin depósito."
+description: "Alquilá un CPAP o AutoCPAP en Córdoba con entrega e instalación a domicilio en el día. Equipos ANMAT con humidificador, sin depósito."
 url: https://insersalud.com/alquiler-cpap-cordoba
 canonical: https://insersalud.com/alquiler-cpap-cordoba
 author: "Lic. Sergio Giorda, Kinesiólogo y Fisioterapeuta, MP 2123 (director de INSER SALUD)"
@@ -13,9 +13,11 @@ publisher: INSER SALUD (https://insersalud.com)
 
 ![Alquiler de CPAP y AutoCPAP en Córdoba](https://insersalud.com/artifacts/products/resmed_airsense10_1.jpg)
 
-¿Necesitás un CPAP por un tiempo o querés probarlo antes de comprarlo? En INSER SALUD alquilamos CPAP y AutoCPAP en Córdoba con entrega e instalación a domicilio en el día. Equipos aprobados por ANMAT, con máscara, humidificador y soporte técnico incluidos.
+¿Necesitás un CPAP por un tiempo o querés probarlo antes de comprarlo? En INSER SALUD alquilamos CPAP y AutoCPAP en Córdoba con entrega e instalación a domicilio en el día. Equipos aprobados por ANMAT, con humidificador y soporte técnico incluidos. La máscara se cobra aparte y te ayudamos a elegirla.
 
-Aparatología aprobada por ANMAT · Entrega a domicilio en el día en Córdoba · +500 pacientes.
+[Pedir precio de alquiler por WhatsApp](https://wa.me/5493512065320?text=Hola%2C%20quiero%20saber%20el%20precio%20del%20alquiler%20de%20un%20CPAP%20en%20C%C3%B3rdoba.)
+
+Aparatología aprobada por ANMAT · Entrega a domicilio en el día en Córdoba · +500 pacientes · [Dirige: Lic. Sergio Giorda, kinesiólogo (MP 2123)](https://insersalud.com/sobre-nosotros).
 
 ## ¿Cómo funciona el alquiler de CPAP?
 
@@ -29,7 +31,7 @@ El alquiler de CPAP es ideal para quienes fueron diagnosticados recién y quiere
 
 ## ¿Qué incluye?
 
-El alquiler incluye el equipo CPAP o AutoCPAP, la [máscara (nasal o nasobucal según tu caso)](https://insersalud.com/mascaras-cpap), el humidificador, la tubuladura, la instalación a domicilio y el seguimiento. Aparatología aprobada por ANMAT. Si más adelante querés comprar tu propio equipo, te asesoramos para pasar de alquiler a compra.
+El alquiler incluye el equipo CPAP o AutoCPAP, el humidificador, la tubuladura, la instalación a domicilio y el seguimiento. La [máscara (nasal o nasobucal según tu caso)](https://insersalud.com/mascaras-cpap) se cobra aparte, y te asesoramos para elegirla. Aparatología aprobada por ANMAT. Si más adelante querés comprar tu propio equipo, te asesoramos para pasar de alquiler a compra.
 
 ## Los primeros días con el equipo
 
@@ -73,9 +75,9 @@ Es la forma de empezar el tratamiento sin la inversión completa de entrada, y s
 
 ## Equipos relacionados
 
-- ![CPAP BMC G2S con humidificador](https://insersalud.com/artifacts/products/1752160942319-bmcg2.2.jpg) CPAP BMC G2S con humidificador — también en venta $499.000
+- ![CPAP BMC G2S con humidificador](https://insersalud.com/artifacts/products/1752160942319-bmcg2.2.jpg) [CPAP BMC G2S con humidificador](https://insersalud.com/producto/cpap-bmc-g2s) — también en venta $520.000
 
-- ![CPAP ResMed AirSense 10](https://insersalud.com/artifacts/products/resmed_airsense10_3.jpg) CPAP ResMed AirSense 10 — también en venta $974.000
+- ![CPAP ResMed AirSense 10](https://insersalud.com/artifacts/products/resmed_airsense10_3.jpg) [CPAP ResMed AirSense 10](https://insersalud.com/producto/cpap-resmed-airsense-10) — también en venta $974.000
 
 - AutoCPAP (presión automática) — consultar alquiler
 
@@ -87,7 +89,7 @@ El valor mensual depende del equipo y del plazo. Escribinos por WhatsApp y te pa
 
 ### ¿El alquiler incluye la máscara?
 
-Sí. El alquiler incluye la máscara, el humidificador y la tubuladura, además del equipo.
+No. El alquiler incluye el equipo, el humidificador y la tubuladura; la máscara se cobra aparte y te ayudamos a elegir el tipo y el talle.
 
 ### ¿Entregan a domicilio?
 
@@ -107,7 +109,7 @@ El equipo es transportable y podés llevarlo. Avisanos si vas a viajar para orie
 
 ### ¿Y si no me adapto al equipo?
 
-Antes de entregártelo te asesoramos para elegir la máscara adecuada, que es donde está la mayoría de los problemas de adaptación. Si aun así necesitás cambiar de máscara, la nueva se cobra aparte, pero primero te ayudamos a ajustar la que tenés. Justamente para eso sirve alquilar antes de comprar.
+Antes de entregártelo te asesoramos para elegir la máscara adecuada, que es donde está la mayoría de los problemas de adaptación. Si aun así necesitás cambiar de máscara, primero te ayudamos a ajustar la que tenés; si hace falta otra, también se cobra aparte. Justamente para eso sirve alquilar antes de comprar.
 
 ### ¿Trabajan con obras sociales o prepagas?
 
@@ -115,7 +117,7 @@ Trabajamos de forma particular y te ayudamos con el reintegro: te entregamos pre
 
 ### ¿Se puede pagar en cuotas?
 
-Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%), 6 cuotas (+24%) o 9 cuotas (+39%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
+Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+17%), 6 cuotas (+29%) o 9 cuotas (+44%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
 
 ## También te puede servir
 
@@ -129,7 +131,7 @@ Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%)
 
 - [Poligrafía respiratoria domiciliaria (estudio del sueño)](https://insersalud.com/estudio-del-sueno-cordoba)
 
-INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
+INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320?text=Hola%2C%20estoy%20viendo%20%22Alquiler%20de%20CPAP%20y%20AutoCPAP%20en%20C%C3%B3rdoba%22%20en%20insersalud.com%20y%20quiero%20hacer%20una%20consulta.) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
 
 ---
 

@@ -219,7 +219,7 @@ const PRODUCT_IMAGES = [
     [['simplygo'], '/artifacts/products/e5627e6c-819d-40b2-8c96-9d96340f5ebc.jpg'],
     [['yuwell', '10 litros'], '/artifacts/products/concentrador_yuwell_10l_2.jpg'],
     [['yuwell', '7f-5b'], '/artifacts/products/concentrador_yuwell_5l.jpg'],
-    [['yuwell', 'estacionario'], '/artifacts/products/b9875919-47d8-482e-ba62-800aff89739d.jpeg'],
+    [['yuwell', 'estacionario'], '/artifacts/products/yuwell_estacionario_ruedas.jpg'],
     [['bmc', 'estacionario'], '/artifacts/products/concentrador_bmc_1.jpg'],
     [['mochila'], '/artifacts/products/c1aa3c71-a9fb-422a-82ac-222625d0bd3a.jpg'],
 ];

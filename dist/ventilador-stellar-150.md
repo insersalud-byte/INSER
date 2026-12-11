@@ -15,7 +15,7 @@ publisher: INSER SALUD (https://insersalud.com)
 
 El ResMed STELLAR 150 es un ventilador de soporte vital para uso domiciliario e institucional: ventilación invasiva y no invasiva, pacientes adultos y pediátricos, con batería interna para traslados y cortes de luz. En INSER SALUD lo vendemos con envío a todo el país y acompañamiento en la puesta en marcha.
 
-Aparatología aprobada por ANMAT · Envío a todo el país · +500 pacientes.
+Aparatología aprobada por ANMAT · Envío a todo el país · +500 pacientes · [Dirige: Lic. Sergio Giorda, kinesiólogo (MP 2123)](https://insersalud.com/sobre-nosotros).
 
 ## Qué es el STELLAR 150
 
@@ -31,9 +31,9 @@ SIEMPRE con prescripción y configuración indicada por el médico tratante: nos
 
 ## Precio y qué incluye
 
-Precio de referencia: U$S 7.342 (consultá la cotización del día por WhatsApp). Incluye humidificador y batería interna. Aprobado por ANMAT, con garantía oficial del fabricante y acceso a servicio técnico y repuestos.
+Precio de referencia: U$S 7.342 (≈ $12.151.010) (consultá la cotización del día por WhatsApp). Incluye humidificador y batería interna. Aprobado por ANMAT, con garantía oficial del fabricante y acceso a servicio técnico y repuestos.
 
-Complementos habituales: Cough Assist (asistente de tos, U$S 9.084) para el manejo de secreciones en ELA/AME, y máscaras de ventilación no invasiva en todos los talles.
+Complementos habituales: Cough Assist (asistente de tos, U$S 9.084 (≈ $15.034.020)) para el manejo de secreciones en ELA/AME, y máscaras de ventilación no invasiva en todos los talles.
 
 ## Compra con acompañamiento
 
@@ -45,15 +45,15 @@ La ficha del equipo lista seis modos: CPAP, S, ST, T, PAC e iVAPS, con un rango 
 
 Entre esos modos está el ST: el modo S/T es el que suma frecuencia respiratoria de respaldo, que garantiza un número mínimo de respiraciones por minuto aunque el paciente no inicie el ciclo inspiratorio. Es la función por la que este tipo de equipo aparece en enfermedades neuromusculares como la [ELA](https://insersalud.com/patologia/esclerosis-lateral-amiotrofica).
 
-El otro dato de la ficha que conviene leer es el uso previsto: 24 horas continuas, en pacientes adultos y pediátricos. No es un equipo pensado solo para la noche.
+El otro dato de la ficha que conviene leer es el uso previsto: continuo, de día y de noche, en pacientes adultos y pediátricos. No es un equipo pensado solo para la noche.
 
 Los modos, las presiones y las horas de uso los define el médico tratante, siempre. Lo que hacemos nosotros es leer tu prescripción antes de la compra y confirmarte que el equipo cubre lo indicado.
 
 ## STELLAR 150 o BiPAP: cómo se decide
 
-Es la pregunta que ordena la compra, porque entre las dos opciones hay una diferencia de precio grande: el [BiPAP BMC G3](https://insersalud.com/bipap-cordoba) está en $1.300.000 y el STELLAR 150 en U$S 7.342.
+Es la pregunta que ordena la compra, porque entre las dos opciones hay una diferencia de precio grande: el [BiPAP BMC G3](https://insersalud.com/bipap-cordoba) está en $1.300.000 y el STELLAR 150 en U$S 7.342 (≈ $12.151.010).
 
-En números: el G3 trabaja con modos CPAP, S, T y S/T, llega hasta 25 cm H₂O de IPAP y 20 de EPAP, con frecuencia respiratoria de respaldo de 4 a 40 rpm, y está indicado en EPOC, enfermedades neuromusculares e hipoventilación. El STELLAR 150 suma modos (PAC e iVAPS además de CPAP, S, ST y T), llega hasta 40 cm H₂O, trae humidificador H4i y batería interna, y su uso previsto es de 24 horas continuas en adultos y pediátricos, con indicación en ELA, AME, fibrosis y EPOC severa.
+En números: el G3 trabaja con modos CPAP, S, T y S/T, llega hasta 25 cm H₂O de IPAP y 20 de EPAP, con frecuencia respiratoria de respaldo de 4 a 40 rpm, y está indicado en EPOC, enfermedades neuromusculares e hipoventilación. El STELLAR 150 suma modos (PAC e iVAPS además de CPAP, S, ST y T), llega hasta 40 cm H₂O, trae humidificador H4i y batería interna, y su uso previsto es continuo, de día y de noche, en adultos y pediátricos, con indicación en ELA, AME, fibrosis y EPOC severa.
 
 La diferencia de fondo no es solo de números. El BiPAP es un equipo de ventilación no invasiva; el STELLAR 150 soporta además ventilación invasiva por traqueostomía, con alarmas clínicas completas. Por eso lo describimos como el paso siguiente cuando un BiPAP ya no alcanza.
 
@@ -63,15 +63,15 @@ En ELA, por ejemplo, la ventilación no invasiva suele indicarse primero solo du
 
 La batería interna del STELLAR 150 da hasta 2 horas de autonomía y viene incluida con el equipo, junto con el humidificador. Con la batería externa Power Station II, la ficha declara hasta 8 horas.
 
-Esa autonomía está pensada para dos situaciones concretas: los cortes de luz y los traslados, para mover al paciente sin desconectar el equipo. En un ventilador cuyo uso previsto es de 24 horas continuas, no es un accesorio: es parte de lo que estás comprando.
+Esa autonomía está pensada para dos situaciones concretas: los cortes de luz y los traslados, para mover al paciente sin desconectar el equipo. En un ventilador cuyo uso previsto es continuo, de día y de noche, no es un accesorio: es parte de lo que estás comprando.
 
-Una aclaración para que no te lleves una sorpresa. Dos horas son una autonomía de contingencia, no un plan de respaldo para un corte largo: si vivís en una zona con cortes frecuentes, planteanoslo antes de comprar. Y si buscás la autonomía de 8 horas, consultanos por WhatsApp disponibilidad y precio de la Power Station II antes de contar con ella.
+Una aclaración para que no te lleves una sorpresa. Dos horas son una autonomía de contingencia, no un plan de respaldo para un corte largo: si vivís en una zona con cortes frecuentes, planteánoslo antes de comprar. Y si buscás la autonomía de 8 horas, consultanos por WhatsApp disponibilidad y precio de la Power Station II antes de contar con ella.
 
 ## Qué máscara corresponde: ventilada o sin fuga
 
 Con un ventilador la interfaz no es un detalle de confort, es parte del circuito. Hay dos familias de máscaras y no son intercambiables.
 
-Las máscaras ventiladas tienen orificios de fuga controlada (puertos de exhalación) y son las que corresponden a un CPAP o BiPAP domiciliario estándar: la BMC F6 multitalle a U$S 124 o las DreamWear de Philips, entre otras.
+Las máscaras ventiladas tienen orificios de fuga controlada (puertos de exhalación) y son las que corresponden a un CPAP o BiPAP domiciliario estándar: la BMC F6 multitalle a U$S 124 (≈ $205.220) o las DreamWear de Philips, entre otras.
 
 Las máscaras no ventiladas no tienen puertos de exhalación y se reconocen por el codo azul. Son la interfaz correcta para respiradores de terapia intensiva y para ventilación no invasiva con circuito de doble rama o válvula espiratoria, donde la exhalación se maneja por el circuito y no por la máscara. En nuestro catálogo es la BMC F2 codo azul, a $68.000, con conexión estándar de 22 mm.
 
@@ -79,13 +79,13 @@ Cuál de las dos corresponde depende del circuito con el que se configure el equ
 
 ## Equipos relacionados
 
-- ![Ventilador ResMed STELLAR 150 (humidificador + batería)](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) Ventilador ResMed STELLAR 150 (humidificador + batería) — U$S 7.342
+- ![Ventilador ResMed STELLAR 150 (humidificador + batería)](https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg) Ventilador ResMed STELLAR 150 (humidificador + batería) — U$S 7.342 (≈ $12.151.010)
 
-- ![Cough Assist — asistente de tos (complemento ELA/AME)](https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg) Cough Assist — asistente de tos (complemento ELA/AME) — U$S 9.084
+- ![Cough Assist — asistente de tos (complemento ELA/AME)](https://insersalud.com/artifacts/products/a44d34ae-c159-4f83-8c8d-41c2fcfc4e49.jpg) Cough Assist — asistente de tos (complemento ELA/AME) — U$S 9.084 (≈ $15.034.020)
 
 - ![BiPAP BMC G3 con frecuencia respiratoria (alternativa no invasiva)](https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg) BiPAP BMC G3 con frecuencia respiratoria (alternativa no invasiva) — $1.300.000
 
-- Máscaras de ventilación no invasiva — desde U$S 35
+- Máscaras de ventilación no invasiva — desde U$S 35 (≈ $57.925)
 
 ## Preguntas frecuentes
 
@@ -99,7 +99,7 @@ Sí, soporta ambas: por traqueostomía (invasiva) y por máscara (no invasiva), 
 
 ### ¿Cuánto cuesta el STELLAR 150 en Argentina?
 
-Precio de referencia U$S 7.342, con humidificador y batería interna incluidos. Confirmá la cotización del día por WhatsApp. Aprobado por ANMAT, con garantía oficial del fabricante.
+Precio de referencia U$S 7.342 (≈ $12.151.010), con humidificador y batería interna incluidos. Confirmá la cotización del día por WhatsApp. Aprobado por ANMAT, con garantía oficial del fabricante.
 
 ### ¿Necesito prescripción médica?
 
@@ -127,7 +127,7 @@ Trabajamos de forma particular y te ayudamos con el reintegro: te entregamos pre
 
 ### ¿Se puede pagar en cuotas?
 
-Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%), 6 cuotas (+24%) o 9 cuotas (+39%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
+Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+17%), 6 cuotas (+29%) o 9 cuotas (+44%), con el recargo ya incluido en la cuota y sujeto a condiciones del banco. Hay una excepción: el concentrador estacionario Yuwell 7F-5B de 5 litros tiene una oferta puntual de 6 cuotas SIN interés de $195.000 y envío sin cargo a todo el país, hasta agotar stock; las 6 cuotas sin interés son solo de ese equipo. Por la oferta vigente, el CPAP BMC G2S y el AutoCPAP BMC G2S con humidificador también se envían sin cargo a todo el país. Además aceptamos efectivo, transferencia y tarjeta.
 
 ## También te puede servir
 
@@ -141,7 +141,9 @@ Sí. Con Banco Galicia tenés cuotas fijas en todos los equipos: 3 cuotas (+15%)
 
 - [Curso gratuito (guía interactiva): Extubación, decanulación y deglución](https://insersalud.com/academia/ebook/extubacion-decanulacion-deglucion)
 
-INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
+- [Ventilación no invasiva (VNI) domiciliaria en Córdoba](https://insersalud.com/ventilacion-no-invasiva-domiciliaria-cordoba)
+
+INSER SALUD — Córdoba, Argentina. [WhatsApp +54 9 351 206-5320](https://wa.me/5493512065320?text=Hola%2C%20estoy%20viendo%20%22Ventilador%20ResMed%20STELLAR%20150%3A%20precio%20y%20venta%20en%20Argentina%22%20en%20insersalud.com%20y%20quiero%20hacer%20una%20consulta.) · [Llamar](tel:+5493512065320) · inser.salud@gmail.com
 
 ---
 
