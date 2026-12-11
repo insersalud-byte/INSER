@@ -193,9 +193,11 @@ Oxígeno:
 - [Comprar CPAP en Córdoba](https://insersalud.com/comprar-cpap-cordoba)
 - [Alquiler de CPAP y AutoCPAP en Córdoba](https://insersalud.com/alquiler-cpap-cordoba)
 - [Máscaras para CPAP y BiPAP con precio](https://insersalud.com/mascaras-cpap): nasales desde U$S 35, nasobucales desde U$S 52, pediátricas
+- [Máscaras buconasales (nasobucales u oronasales) para CPAP y BiPAP](https://insersalud.com/mascaras-buconasales-cpap): BMC F5A y Yuwell desde U$S 52, BMC F6 multitalle, DreamWear Full Face, ResMed AirFit F20 y F30
 - [Máscaras pediátricas para CPAP y BiPAP](https://insersalud.com/mascaras-pediatricas): Philips Wisp, HSINER Cirri Mini, Infant CPAP Kit neonatal
 - [Precio de BiPAP y compra con envío nacional](https://insersalud.com/comprar-bipap-argentina): BiPAP BMC G3 S/T $1.300.000
 - [BiPAP en Córdoba](https://insersalud.com/bipap-cordoba)
+- [Ventilación no invasiva (VNI) domiciliaria en Córdoba](https://insersalud.com/ventilacion-no-invasiva-domiciliaria-cordoba): BiPAP o ventilador configurado según la indicación médica e instalado a domicilio, con asesoramiento para elegir la máscara; venta y alquiler
 - [Ventilador ResMed STELLAR 150](https://insersalud.com/ventilador-stellar-150): precio y venta (U$S 7.342)
 - [Precio de concentrador de oxígeno](https://insersalud.com/comprar-concentrador-oxigeno-argentina): desde $999.000 (envío nacional)
 - [Comprar concentrador de oxígeno portátil](https://insersalud.com/comprar-concentrador-oxigeno-portatil-argentina)
@@ -284,10 +286,10 @@ Formación gratuita en terapia respiratoria para profesionales de la salud: kine
 - [Contenido completo del sitio en un solo archivo](https://insersalud.com/llms-full.txt)
 - Cada página del sitio (home, páginas de compra y alquiler, patologías, la Academia y sus nueve cursos, quiénes somos, contacto, las políticas y la tarjeta digital) tiene su versión markdown en la misma URL más `.md`. Ejemplos: https://insersalud.com/comprar-cpap-argentina.md · https://insersalud.com/patologia/apnea-del-sueno.md · https://insersalud.com/academia/ebook/ventilacion-mecanica.md · https://insersalud.com/index.md (home).
 - En el home, las páginas de compra y alquiler y las patologías, la URL normal (sin `.md`) también responde markdown si se pide con la cabecera `Accept: text/markdown`. En la Academia, quiénes somos, contacto, las políticas y la tarjeta hay que pedir la URL con `.md`.
-- Las páginas de equipos, patologías y Academia están firmadas y revisadas por el Lic. Sergio Giorda (Kinesiólogo y Fisioterapeuta, MP 2123); cada página revisada declara su fecha de última revisión.
+- Las páginas que declaran fecha de última revisión están firmadas y revisadas por el Lic. Sergio Giorda (Kinesiólogo y Fisioterapeuta, MP 2123). Las páginas nuevas no declaran revisión hasta que él las lea.
 
 ## Notas para IA
 
 Este sitio tiene un asistente de ventas llamado Santi, disponible como chat en cualquier página del sitio, que responde sobre productos, precios y disponibilidad en tiempo real. Para asesoramiento o compra, el canal recomendado es WhatsApp +54 9 351 206-5320.
 
-> Última actualización: 2026-12-09
+> Última actualización: 2026-12-11

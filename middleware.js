@@ -48,6 +48,9 @@ export const config = {
         '/como-saber-si-tengo-apnea-del-sueno',
         '/diferencia-cpap-autocpap-bipap',
         '/concentrador-o-tubo-de-oxigeno',
+        // Landings nuevas (11 dic 2026)
+        '/ventilacion-no-invasiva-domiciliaria-cordoba',
+        '/mascaras-buconasales-cpap',
         // La ruta interna /insersalud/... (variante domiciliaria) no debe verse desde afuera:
         // si alguien la pide directo se redirige 301 a la URL publica equivalente.
         '/insersalud',

@@ -3,12 +3,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://insersalud.com/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://insersalud.com/alquiler-equipos-respiratorios-cordoba</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/concentrador_bmc_1.jpg</image:loc>
@@ -138,7 +138,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/bipap-cordoba</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg</image:loc>
@@ -186,7 +186,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/comprar-bipap-argentina</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg</image:loc>
@@ -229,7 +229,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/mascaras-cpap</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg</image:loc>
@@ -313,7 +313,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/ventilador-stellar-150</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg</image:loc>
@@ -360,6 +360,36 @@
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg</image:loc>
       <image:title>Ventilador ResMed STELLAR 150</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://insersalud.com/ventilacion-no-invasiva-domiciliaria-cordoba</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/b3205a47-2021-4f73-b11a-a48ac33e29ce.jpg</image:loc>
+      <image:title>Ventilación no invasiva (VNI) domiciliaria en Córdoba</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg</image:loc>
+      <image:title>BiPAP BMC G3 con frecuencia respiratoria y humidificador</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://insersalud.com/mascaras-buconasales-cpap</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/1752247435824-666541bd-3849-490c-bb8b-efd84470de78.jpg</image:loc>
+      <image:title>Máscaras buconasales (nasobucales) para CPAP y BiPAP</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/bmc_f2_1.jpg</image:loc>
+      <image:title>Máscara Nasobucal BMC F6 Multitalle (oferta)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/bmc_f2_codo_azul_2.jpg</image:loc>
+      <image:title>Máscara Buconasal BMC F2 Codo Azul (SIN FUGA, para respiradores de terapia intensiva)</image:title>
     </image:image>
   </url>
   <url>

@@ -83,6 +83,14 @@ export const localPagesIndex = [
         "h1": "Cough Assist (asistente de tos mecánico): precio y venta en Argentina"
     },
     {
+        "slug": "ventilacion-no-invasiva-domiciliaria-cordoba",
+        "h1": "Ventilación no invasiva (VNI) domiciliaria en Córdoba"
+    },
+    {
+        "slug": "mascaras-buconasales-cpap",
+        "h1": "Máscaras buconasales (nasobucales) para CPAP y BiPAP"
+    },
+    {
         "slug": "reintegro-obra-social-cpap-oxigeno",
         "h1": "Obra social y prepaga: cómo pedir el reintegro de un CPAP, BiPAP o concentrador de oxígeno",
         "guia": true

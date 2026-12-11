@@ -203,7 +203,7 @@ const LocalPage = ({ slug }) => {
                     {/* La garantia se muestra SOLO si la landing la declara. No hay
                         default: prometer "2 años" en paginas cuyos productos no lo
                         declaran seria un compromiso comercial que no podemos sostener.
-                        Hoy la declaran las 2 landings de mascaras. */}
+                        Hoy la declaran las 3 landings de mascaras. */}
                     {data.garantia && <span style={c.trustItem}><Clock size={16} /> {data.garantia}</span>}
                     {!data.guia && <span style={c.trustItem}><Star size={16} /> {data.national ? '+500 pacientes' : '+500 pacientes en Córdoba'}</span>}
                     <a href="/sobre-nosotros" style={{ ...c.trustItem, color: 'inherit', textDecoration: 'underline' }}><CheckCircle size={16} /> Dirige: Lic. Sergio Giorda, kinesiólogo (MP 2123)</a>

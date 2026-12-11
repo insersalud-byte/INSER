@@ -137,6 +137,8 @@ const LOCAL_LINKS = [
     ['/ventilador-stellar-150', 'Ventilador ResMed STELLAR 150'],
     ['/comprar-poligrafo-argentina', 'Comprar polígrafo respiratorio (estudios del sueño)'],
     ['/cough-assist-asistente-de-tos', 'Cough Assist — asistente de tos mecánico'],
+    ['/ventilacion-no-invasiva-domiciliaria-cordoba', 'Ventilación no invasiva (VNI) domiciliaria en Córdoba'],
+    ['/mascaras-buconasales-cpap', 'Máscaras buconasales (nasobucales) para CPAP y BiPAP'],
     // Guias para pacientes (dic 2026)
     ['/como-saber-si-tengo-apnea-del-sueno', 'Guía: ¿cómo saber si tengo apnea del sueño?'],
     ['/diferencia-cpap-autocpap-bipap', 'Guía: diferencias entre CPAP, AutoCPAP y BiPAP'],
@@ -1047,9 +1049,9 @@ function buildLocalSchema(p, base) {
                 publisher: { '@id': 'https://insersalud.com/#organization' },
                 // E-E-A-T: son las paginas que reciben la busqueda de COMPRA y no declaraban
                 // autor, a diferencia de las patologias. El Person (MP 2123) vive en index.html.
-                // Las guias (p.guia) no declaran autor ni revision hasta que el titular las revise y se
+                // Las guias (p.guia) y las landings nuevas (p.sinRevision) no declaran autor ni revision hasta que el titular las revise y se
                 // cargue `reviewed` en localPages.js: no se le atribuye un texto que todavia no leyo.
-                ...((p.guia && !p.reviewed) ? {} : {
+                ...(((p.guia || p.sinRevision) && !p.reviewed) ? {} : {
                     author: { '@id': 'https://insersalud.com/#sergiogiorda' },
                     reviewedBy: { '@id': 'https://insersalud.com/#sergiogiorda' },
                     lastReviewed: p.reviewed || REVISION_LANDINGS,
@@ -1233,7 +1235,7 @@ try {
         // insersalud.com
         write(resolve(DIST, 'insersalud', p.slug), buildLocalPage(p, SALUD, p.metaTitleSalud || p.metaTitle));
         count++;
-        addMd(`${p.slug}.md`, { title: p.metaTitleSalud || p.metaTitle, description: p.description, url: `${SALUD}/${p.slug}`, reviewed: p.reviewed || (p.guia ? '' : REVISION_LANDINGS), ...((p.guia && !p.reviewed) ? { author: null } : {}) }, buildLocalBody(p));
+        addMd(`${p.slug}.md`, { title: p.metaTitleSalud || p.metaTitle, description: p.description, url: `${SALUD}/${p.slug}`, reviewed: p.reviewed || ((p.guia || p.sinRevision) ? '' : REVISION_LANDINGS), ...(((p.guia || p.sinRevision) && !p.reviewed) ? { author: null } : {}) }, buildLocalBody(p));
     }
 
     // SITEMAPS generados desde la MISMA fuente que las paginas (localPages.js y
