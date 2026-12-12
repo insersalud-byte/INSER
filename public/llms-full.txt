@@ -12183,7 +12183,7 @@ Etapa 4
 
 Qué evalúa
 
-Test de azul de metileno negativo, Penetration-Aspiration Scale de 5 o menos y, como referencia, el GUSS-ICU del capítulo siguiente con 5 puntos o más.
+Test de azul de metileno negativo y Penetration-Aspiration Scale de 5 o menos, en una evaluación fonoaudiológica con estudio instrumental. El GUSS-ICU no se usa como criterio para decanular: no está validado en pacientes con cánula.
 
 Por qué está
 
@@ -12410,7 +12410,7 @@ Puntaje
 
 Qué evalúa
 
-10 puntos: sin disfagia o riesgo mínimo. 9: disfagia leve con bajo riesgo de aspiración. 5 a 8: disfagia moderada con riesgo de aspiración. Menos de 5: disfagia severa, alto riesgo.
+10 puntos: sin disfagia o riesgo mínimo. 8 o 9: disfagia leve con bajo riesgo de aspiración. 7: disfagia moderada con riesgo de aspiración. 0 a 6: disfagia severa, alto riesgo.
 
 Por qué está
 
@@ -12442,7 +12442,7 @@ Para pasar a la parte 2
 
 Si falla uno, no se ofrece nada por boca.
 
-< 5
+0 a 6
 puntos
 
 Disfagia severa
@@ -12482,7 +12482,7 @@ Con la boca limpia y el paciente despierto y colaborador.
 
 - **Si el tamizaje es normal.** Dieta según la franja, primera comida supervisada y control de tolerancia: tos durante o después de comer, voz húmeda, fiebre o caída de saturación obligan a revisar la indicación.
 - **Si es anormal.** Nada por boca o texturas modificadas según la franja, hidratación y nutrición por la vía que corresponda, derivación a fonoaudiología y, cuando esté disponible, FEES o videofluoroscopia.
-- **El círculo se cierra.** En el paciente traqueostomizado, este mismo tamizaje alimenta la etapa 4 de la decanulación: sin deglución segura, la cánula no se retira.
+- **El círculo se cierra.** En el paciente traqueostomizado, la deglución segura de la etapa 4 de la decanulación la define fonoaudiología con evaluación clínica e instrumental: el GUSS-ICU no está validado con cánula y no reemplaza ese estudio. Sin deglución segura, la cánula no se retira.
 
 ### La guía del servicio, tal cual
 
@@ -13821,6 +13821,8 @@ Adultos · EPOC estable
 
 La guía nacional argentina describe oxigenoterapia crónica en hipoxemia de reposo con **PaO₂ ≤55 mmHg** en aire ambiente, o **56–60 mmHg** junto con cor pulmonale, hipertensión pulmonar o policitemia secundaria. Cuando está indicada, recomienda al menos 15 horas diarias.
 
+Con **hipoxemia moderada** (SpO₂ en reposo de 89–93%) no se indica oxígeno crónico: en el ensayo LOTT no mejoró la supervivencia ni redujo las internaciones, y la guía ATS 2020 sugiere no indicarlo. Esa guía toma una SpO₂ en reposo **≤88%** como equivalente de PaO₂ ≤55 mmHg.
+
 Son criterios clínicos contextualizados, no autorización automática de cobertura. La hipoxemia durante una exacerbación debe reevaluarse. No retirar oxígeno a un paciente inestable para medirlo en aire ambiente.
 
 Niños · enfermedades específicas
@@ -14628,7 +14630,7 @@ MIP o SNIP <40 cmH₂O
 
 Debilidad inspiratoria marcada.
 
-Interpretar técnica y signo; discutir soporte en contexto.
+Interpretar técnica y signo; discutir soporte en contexto. En Duchenne se usan umbrales propios: VNI con MIP <60 cmH₂O o FVC <50% (ver la pestaña Duchenne).
 
 PaCO₂ ≥45 mmHg
 
@@ -15257,8 +15259,8 @@ La vigilancia comienza antes de los síntomas y acompaña pérdida de marcha, es
 Priorizar
 
 - FVC, MIP/MEP, PCF, SpO₂ y CO₂ nocturno.
-- LVR cuando disminuye la reserva y tos asistida antes de infecciones.
-- FVC ≤50% implica seguimiento respiratorio continuo.
+- VNI nocturna con síntomas de hipoventilación o trastorno del sueño, FVC <50% del predicho, MIP <60 cmH₂O, SpO₂ despierto <95% o CO₂ >45 mmHg. Sumar VNI diurna si despierto sigue con SpO₂ <95% o CO₂ >45 mmHg.
+- Reclutamiento de volumen (LVR) con FVC ≤60%. Tos asistida manual o mecánica con FVC <50%, PCF <270 L/min o MEP <60 cmH₂O.
 - Plan perioperatorio con VNI y cough assist si corresponde.
 
 Intercostales débiles

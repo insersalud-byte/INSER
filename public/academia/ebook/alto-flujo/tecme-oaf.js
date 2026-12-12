@@ -36,7 +36,7 @@
       <p class="tec-note">El montaje usa una rama; el manual excluye la doble rama y las interfaces de VNI para esta modalidad. Este esquema identifica componentes y no reproduce una calibración física.</p>
     </section>
     <div class="tec-learning"><section><p class="tec-eyebrow">ENTRENAR LA VIGILANCIA</p><h3>Introducí una situación</h3><label for="tec-fault">Escenario del circuito o del paciente</label><select id="tec-fault"><option value="none">Funcionamiento de referencia</option><option value="obstruction">Obstrucción · presión máxima</option><option value="oxygen-low">Concentración de oxígeno baja</option><option value="oxygen-high">Concentración de oxígeno alta</option><option value="disconnection">Cánula desconectada</option><option value="apnea">Paciente sin respiración espontánea</option><option value="temperature">Problema de humidificación</option></select><p id="tec-fault-note" class="tec-case-note" role="status" aria-live="polite"></p><p class="tec-note">Las lecturas de presión y O₂ de los escenarios son ilustrativas. No reproducen umbrales, demoras, precisión ni protecciones del firmware TECME.</p></section>
-      <section><p class="tec-eyebrow">OBSERVACIÓN EXTERNA AL RESPIRADOR</p><h3>Oximetría, frecuencia y ROX</h3><p>Ingresá observaciones de un caso. Estos valores no se calculan a partir de los ajustes del equipo.</p><div class="tec-external"><label>SpO₂ observada (%)<input id="tec-spo2" type="number" min="50" max="100" value="94"></label><label>FR observada (/min)<input id="tec-rr" type="number" min="0" max="80" value="28"></label><label>FiO₂ documentada (%)<input id="tec-rox-fio2" type="number" min="21" max="100" value="50"></label></div><p class="tec-rox">ROX <output id="tec-rox">6,71</output><small id="tec-rox-note">Cálculo del caso, independiente de la pantalla TECME.</small></p></section>
+      <section><p class="tec-eyebrow">OBSERVACIÓN EXTERNA AL RESPIRADOR</p><h3>Oximetría, frecuencia y ROX</h3><p>Ingresá observaciones de un caso. Estos valores no se calculan a partir de los ajustes del equipo.</p><div class="tec-external"><label>SpO₂ observada (%)<input id="tec-spo2" type="number" min="50" max="100" value="94"></label><label>FR observada (/min)<input id="tec-rr" type="number" min="0" max="80" value="28"></label><label>FiO₂ documentada (%)<input id="tec-rox-fio2" type="number" min="21" max="100" value="50"></label></div><label>Hora desde el inicio del alto flujo<select id="tec-rox-hour"><option value="2" selected>2 h</option><option value="6">6 h</option><option value="12">12 h</option></select></label><p class="tec-rox">ROX <output id="tec-rox">6,71</output><small id="tec-rox-note">Cálculo del caso, independiente de la pantalla TECME.</small></p></section>
     </div>
     <section id="tec-fuentes" class="tec-sources"><p class="tec-eyebrow">MANUALES Y ALCANCE</p><h3>La documentación detrás del simulador</h3><ul><li><a href="https://www.manualslib.es/manual/37565/Tecme-Neumovent.html?page=68" target="_blank" rel="noopener">Manual de usuario TECME · §9.14, pp. 68–69 ↗</a> — modo OAF, montaje, monitorización y alarmas. Copia consultada en ManualsLib.</li><li><a href="https://www.manualslib.es/manual/37565/Tecme-Neumovent.html?page=116" target="_blank" rel="noopener">Tabla de parámetros · p. 116 ↗</a> — ADL: flujo 1–80 L/min, O₂ 21–100%, incrementos de 1.</li><li><a href="https://docs.tecmeglobal.com/web-asset/03-Neumovent-Advance/4134L1V_REV11_Neumovent_Advance_Brochure_ESP.pdf" target="_blank" rel="noopener">Folleto oficial Neumovent Advance · 4134L1V REV11 ↗</a> — equipo y disponibilidad de OAF.</li><li><a href="https://tecmeglobal.com/ventiladores-mecanicos-neumovent/" target="_blank" rel="noopener">Familia Neumovent · TECME ↗</a> — disponibilidad del módulo según modelo.</li></ul><p class="tec-note">Interfaz reinterpretada para aprender, no réplica exacta de una versión de software. Se recrean controles y secuencias documentados; no firmware, calibraciones, todas las alarmas ni predicción clínica. Laboratorio independiente, no afiliado ni certificado por TECME. Revisión: septiembre de 2026.</p></section>`;
   const $ = id => root.querySelector('#' + id);
@@ -61,12 +61,21 @@
     apnea: 'La alarma de apnea está deshabilitada en este modo y no hay respiraciones de respaldo. La detección depende de la vigilancia externa; requiere respuesta asistencial inmediata.',
     temperature: 'El problema corresponde al humidificador externo. Su alarma no debe confundirse con una alarma OAF del respirador.'
   };
+  // Cortes de fracaso de Roca 2019 por hora de medición; ≥ 4,88 se asoció con menor riesgo de intubación.
+  const ROX_FAIL_CUT = { 2: 2.85, 6: 3.47, 12: 3.85 };
+  function roxReading(value, hour) {
+    const cut = ROX_FAIL_CUT[hour] || ROX_FAIL_CUT[2], h = ROX_FAIL_CUT[hour] ? hour : 2;
+    const fmt = n => n.toFixed(2).replace('.', ',');
+    if (value >= 4.88) return `A las ${h} h: zona asociada a menor riesgo (desde 4,88)`;
+    if (value < cut) return `A las ${h} h: alto riesgo de fracaso (menor de ${fmt(cut)})`;
+    return `A las ${h} h: zona intermedia entre ${fmt(cut)} y 4,88, vigilancia estrecha`;
+  }
   function updateRox() {
     const inputs = ['tec-spo2', 'tec-rox-fio2', 'tec-rr'].map(id => $(id));
     const value = inputs.every(input => input.value !== '' && input.checkValidity())
       ? model.rox(...inputs.map(input => Number(input.value))) : null;
     $('tec-rox').textContent = value === null ? '—' : value.toFixed(2).replace('.', ',');
-    $('tec-rox-note').textContent = value === null ? 'ROX no calculable: revisá los valores; una FR de 0 requiere atención inmediata.' : 'Caso externo · interpretar tendencia y contexto; no es una alarma del TECME.';
+    $('tec-rox-note').textContent = value === null ? 'ROX no calculable: revisá los valores; una FR de 0 requiere atención inmediata.' : `${roxReading(value, Number($('tec-rox-hour').value))}. Caso externo, cortes del estudio en neumonía: interpretar tendencia y contexto; no es una alarma del TECME.`;
   }
   function render() {
     const obs = model.observe(state);
@@ -243,6 +252,7 @@
   $('tec-humidifier-on').addEventListener('change', render);
   $('tec-help').addEventListener('click', () => { $('tec-help-panel').open = !$('tec-help-panel').open; });
   ['tec-spo2', 'tec-rox-fio2', 'tec-rr'].forEach(id => $(id).addEventListener('input', updateRox));
+  $('tec-rox-hour').addEventListener('change', updateRox);
   document.addEventListener('visibilitychange', () => { lastTime = performance.now(); });
   setInterval(() => { if (!document.hidden && (state.running || state.muted)) dispatch({ type: 'tick', seconds: 0 }); else lastTime = performance.now(); }, 1000);
   render(); updateRox();

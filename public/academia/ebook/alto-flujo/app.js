@@ -42,18 +42,25 @@ function updateSimulator() {
 [flow, fio2, temp].forEach(el => el.addEventListener('input', updateSimulator));
 updateSimulator();
 
+/* Cortes de fracaso de Roca 2019 según la hora de medición; ≥ 4,88 a las 2, 6 o 12 h se asoció con menor riesgo de intubación. */
+const ROX_FAIL_CUT = { 2: 2.85, 6: 3.47, 12: 3.85 };
+const roxFmt = n => n.toLocaleString('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 function calculateRox(e) {
   e?.preventDefault();
   const spo2 = +$('#roxSpo2').value, oxygen = +$('#roxFio2').value / 100, rr = +$('#roxRr').value;
+  const hour = ROX_FAIL_CUT[$('#roxHour').value] ? +$('#roxHour').value : 2;
   if (!spo2 || !oxygen || !rr) return;
-  const value = (spo2 / oxygen) / rr;
-  $('#roxValue').textContent = value.toLocaleString('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const value = (spo2 / oxygen) / rr, cut = ROX_FAIL_CUT[hour];
+  $('#roxValue').textContent = roxFmt(value);
   const band = $('#roxBand');
-  band.className = 'status ' + (value >= 4.88 ? 'stable' : value < 3.85 ? 'risk' : 'watch');
-  band.textContent = value >= 4.88 ? 'Zona asociada a menor riesgo*' : value < 3.85 ? 'Zona de alto riesgo contextual*' : 'Zona de vigilancia estrecha*';
-  $('#roxNote').textContent = '*Referencia del estudio en neumonía. Compare mediciones seriadas y no retrase el escalamiento ante deterioro clínico.';
+  band.className = 'status ' + (value >= 4.88 ? 'stable' : value < cut ? 'risk' : 'watch');
+  band.textContent = value >= 4.88 ? `A las ${hour} h: zona asociada a menor riesgo*`
+    : value < cut ? `A las ${hour} h: alto riesgo de fracaso (menor de ${roxFmt(cut)})*`
+    : `A las ${hour} h: zona intermedia, vigilancia estrecha*`;
+  $('#roxNote').textContent = `*Corte de fracaso a las ${hour} h: ${roxFmt(cut)}; menor riesgo desde 4,88. Referencia del estudio en neumonía. Compare mediciones seriadas y no retrase el escalamiento ante deterioro clínico.`;
 }
 $('#roxForm').addEventListener('submit', calculateRox);
+$('#roxHour').addEventListener('change', calculateRox);
 calculateRox();
 
 const checks = $$('#careChecklist input');
