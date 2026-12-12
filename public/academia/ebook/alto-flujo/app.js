@@ -50,7 +50,8 @@ function calculateRox(e) {
   const spo2 = +$('#roxSpo2').value, oxygen = +$('#roxFio2').value / 100, rr = +$('#roxRr').value;
   const hour = ROX_FAIL_CUT[$('#roxHour').value] ? +$('#roxHour').value : 2;
   if (!spo2 || !oxygen || !rr) return;
-  const value = (spo2 / oxygen) / rr, cut = ROX_FAIL_CUT[hour];
+  // Se clasifica el valor ya redondeado a 2 decimales, el mismo que se muestra.
+  const value = Math.round((spo2 / oxygen) / rr * 100) / 100, cut = ROX_FAIL_CUT[hour];
   $('#roxValue').textContent = roxFmt(value);
   const band = $('#roxBand');
   band.className = 'status ' + (value >= 4.88 ? 'stable' : value < cut ? 'risk' : 'watch');

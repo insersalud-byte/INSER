@@ -11733,7 +11733,7 @@ Si la vía aérea artificial se prolonga. La decanulación evalúa tos, permeabi
 
 ### Volver a comer
 
-Con o sin traqueostomía: antes de la primera ingesta, tamizaje de disfagia con GUSS-ICU.
+Sin traqueostomía: antes de la primera ingesta, tamizaje de disfagia con GUSS-ICU. Con traqueostomía: evaluación fonoaudiológica.
 
 ### De dónde sale la guía
 
@@ -13821,7 +13821,7 @@ Adultos · EPOC estable
 
 La guía nacional argentina describe oxigenoterapia crónica en hipoxemia de reposo con **PaO₂ ≤55 mmHg** en aire ambiente, o **56–60 mmHg** junto con cor pulmonale, hipertensión pulmonar o policitemia secundaria. Cuando está indicada, recomienda al menos 15 horas diarias.
 
-Con **hipoxemia moderada** (SpO₂ en reposo de 89–93%) no se indica oxígeno crónico: en el ensayo LOTT no mejoró la supervivencia ni redujo las internaciones, y la guía ATS 2020 sugiere no indicarlo. Esa guía toma una SpO₂ en reposo **≤88%** como equivalente de PaO₂ ≤55 mmHg.
+Con **hipoxemia moderada** (SpO₂ en reposo de 89–93%) no se indica oxígeno crónico: en el ensayo LOTT no mejoró la supervivencia ni redujo las internaciones, y la guía ATS 2020 sugiere no indicarlo. La excepción es una SpO₂ de 89% con edema, hematocrito ≥55% o P pulmonale, que esa guía trata como hipoxemia severa. Para la indicación acepta PaO₂ ≤55 mmHg o SpO₂ en reposo **≤88%**.
 
 Son criterios clínicos contextualizados, no autorización automática de cobertura. La hipoxemia durante una exacerbación debe reevaluarse. No retirar oxígeno a un paciente inestable para medirlo en aire ambiente.
 
@@ -15259,8 +15259,8 @@ La vigilancia comienza antes de los síntomas y acompaña pérdida de marcha, es
 Priorizar
 
 - FVC, MIP/MEP, PCF, SpO₂ y CO₂ nocturno.
-- VNI nocturna con síntomas de hipoventilación o trastorno del sueño, FVC <50% del predicho, MIP <60 cmH₂O, SpO₂ despierto <95% o CO₂ >45 mmHg. Sumar VNI diurna si despierto sigue con SpO₂ <95% o CO₂ >45 mmHg.
-- Reclutamiento de volumen (LVR) con FVC ≤60%. Tos asistida manual o mecánica con FVC <50%, PCF <270 L/min o MEP <60 cmH₂O.
+- VNI nocturna con síntomas de hipoventilación o trastorno del sueño, FVC <50% del predicho, MIP <60 cmH₂O, SpO₂ en vigilia <95% o CO₂ >45 mmHg. Sumar VNI diurna si en vigilia persiste SpO₂ <95% o CO₂ >45 mmHg pese a la VNI nocturna.
+- Reclutamiento de volumen (LVR) con FVC ≤60%. Tos asistida manual o mecánica con FVC <50%, PCF <270 L/min o MEP <60 cmH₂O. Los cortes de PCF, MEP y MIP valen para adolescentes mayores y adultos.
 - Plan perioperatorio con VNI y cough assist si corresponde.
 
 Intercostales débiles
