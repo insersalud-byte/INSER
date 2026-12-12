@@ -364,7 +364,7 @@ function compraYGarantia(f, d) {
     if (f.familia === 'poligrafo') li.push('<strong>Factura:</strong> emitimos factura y presupuesto formal para instituciones.');
     else if (f.familia === 'bateria') li.push('<strong>Factura:</strong> te entregamos factura de la compra.');
     else li.push('<strong>Factura y reintegro:</strong> trabajamos de forma particular y te entregamos presupuesto formal y factura para que gestiones el reintegro ante tu obra social o prepaga. <a href="/reintegro-obra-social-cpap-oxigeno">Cómo pedir el reintegro</a>.');
-    return `<h2>Envío, pago y garantía</h2>\n<ul class="lista">\n${li.map((x) => `<li>${x}</li>`).join('\n')}\n</ul>`;
+    return `<h2>${f.familia === 'bateria' ? 'Envío, pago y devoluciones' : 'Envío, pago y garantía'}</h2>\n<ul class="lista">\n${li.map((x) => `<li>${x}</li>`).join('\n')}\n</ul>`;
 }
 
 const CSS = `:root{--tinta:#0f172a;--suave:#475569;--linea:#e2e8f0;--azul:#1e40af;--verde:#108043;--fondo:#f8fafc}
@@ -494,7 +494,8 @@ export function construirFichas({ FEED, catalogo, SALUD, esc, attr, imageSize, w
             specs: (cat.specs || []).filter(([k]) => !SPECS_FUERA.test(String(k).trim()) && !(f.specsFuera && f.specsFuera.test(String(k).trim())))
                 .map(([k, v]) => [k, String(v).replace(/\s*\((premium|ultra silencioso)\)/i, '')]),
             specsTodas: cat.specs || [],
-            sobre: sobreElModelo(filas.map((c) => c.review || '').find(Boolean) || '', p.desc),
+            // bateria: la guia ya cuenta para que sirve; el review del catalogo lo repetiria.
+            sobre: f.familia === 'bateria' ? '' : sobreElModelo(filas.map((c) => c.review || '').find(Boolean) || '', p.desc),
             nota,
             envioGratis: ENVIO_GRATIS.test(notas),
             sinInteres: SIN_INTERES.test(nota),
