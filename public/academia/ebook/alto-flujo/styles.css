@@ -333,8 +333,9 @@ details p { margin: 10px 0 0; color: var(--vm-muted); font-size: .92rem; }
 .rox-card, .rox-result { padding: 26px; background: #fff; border: 1px solid var(--vm-line); border-top: 4px solid var(--vm-ink); }
 .rox-card { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; align-items: end; }
 .rox-card label { color: var(--vm-muted); font-size: .72rem; font-weight: 800; }
-.rox-card input { display: block; width: 100%; margin-top: 6px; padding: 10px; background: #f8faf9; border: 1px solid var(--vm-line); color: var(--vm-ink); font: inherit; font-weight: 750; font-size: 1rem; }
+.rox-card input, .rox-card select { display: block; width: 100%; margin-top: 6px; padding: 10px; background: #f8faf9; border: 1px solid var(--vm-line); color: var(--vm-ink); font: inherit; font-weight: 750; font-size: 1rem; }
 .rox-card button { grid-column: 1 / -1; justify-content: center; }
+.rox-card .rox-hour { grid-column: 1 / -1; }
 .rox-result { text-align: center; border-top-color: var(--vm-teal); }
 .rox-result > span { color: var(--vm-teal-dark); font-size: .64rem; font-weight: 900; letter-spacing: .16em; }
 .rox-result > strong { display: block; margin: 6px 0 10px; color: var(--vm-ink); font: 800 4.2rem/1 ui-monospace, monospace; }
