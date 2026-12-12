@@ -47,7 +47,7 @@ const CATEGORIAS = {
 };
 
 // familia: nasal | nasobucal | pillow | uti | pediatrica | tubuladura | estacionario | portatil | mochila | cpap | autocpap | bipap | poligrafo | bateria
-// fotosWeb (opcional): fotos que se suman a la galeria de la ficha pero no al feed de Merchant.
+// fotosWeb (opcional): [{src, alt}] fotos que se suman a la galeria y al sitemap de la ficha, pero no al feed de Merchant ni al JSON-LD.
 // specsFuera (opcional): filas del catalogo que no se muestran en esta ficha (dato dudoso o que no corresponde).
 // titulo: va en <title> (marca y modelo adelante, para no competir con la pagina de categoria).
 // resumen (opcional): primera frase de la meta description cuando la del feed es muy larga.
@@ -97,9 +97,12 @@ export const FICHAS = [
     { id: 'poligrafo-bmc-yh-600b-pro', familia: 'poligrafo', cat: 'diagnostico', nota: true, specsFuera: /^canales$/i, nombre: 'Polígrafo respiratorio BMC YH-600B PRO', h1: 'BMC YH-600B PRO: polígrafo respiratorio para profesionales', titulo: 'BMC YH-600B PRO: polígrafo de 4 canales con software', resumen: 'Polígrafo respiratorio BMC YH-600B PRO de 4 canales con software, para profesionales. Solo o con 30 cánulas Luer Lock.' },
     // ---- Accesorios ----
     // Dic 2026: datos de la publicacion del dueño en Mercado Libre. Sin garantia en la ficha hasta que el dueño la confirme.
-    { id: 'bateria-cpap-paopaoyu-p5', familia: 'bateria', cat: 'accesorios', nombre: 'Batería portátil para CPAP y BiPAP Paopaoyu P5 (98 Wh)', h1: 'Paopaoyu P5: batería portátil para CPAP, AutoCPAP y BiPAP', titulo: 'Batería para CPAP y BiPAP Paopaoyu P5 98 Wh: precio', resumen: 'Batería portátil Paopaoyu P5 de 98 Wh con toma de corriente de 100 W, para tu CPAP o BiPAP en cortes de luz y viajes.',
+    { id: 'bateria-cpap-paopaoyu-p5', familia: 'bateria', cat: 'accesorios', nombre: 'Batería portátil para CPAP y BiPAP Paopaoyu P5 (98 Wh)', h1: 'Paopaoyu P5: batería portátil para CPAP, AutoCPAP y BiPAP', titulo: 'Paopaoyu P5, batería para CPAP y BiPAP 98 Wh: precio', resumen: 'Batería portátil Paopaoyu P5 de 98 Wh con toma de corriente de 100 W, para tu CPAP o BiPAP en cortes de luz y viajes.',
         // Fotos solo para la ficha (no van al feed de Merchant: una tiene texto y otra muestra equipos que no se incluyen).
-        fotosWeb: ['/artifacts/products/bateria_cpap_paopaoyu_p5_salidas.jpg', '/artifacts/products/bateria_cpap_paopaoyu_p5_equipos.jpg'] },
+        fotosWeb: [
+            { src: '/artifacts/products/bateria_cpap_paopaoyu_p5_salidas.jpg', alt: 'Batería Paopaoyu P5: salidas y potencia de cada una' },
+            { src: '/artifacts/products/bateria_cpap_paopaoyu_p5_equipos.jpg', alt: 'Batería Paopaoyu P5 junto a equipos CPAP compatibles (los equipos no se incluyen)' },
+        ] },
     // PENDIENTES (no publicar hasta que lo confirme el dueño):
     // - autocpap-philips-dreamstation y cpap-philips-dreamstation: confirmar stock y version del equipo.
     // - autocpap-bmc-g2s-mini: confirmar el precio (U$S 1.400; el slug viejo era de un combo con almohadillas).
@@ -320,7 +323,7 @@ function preguntas(f, d) {
         qs.push({ q: '¿Incluye capacitación?', a: 'Sí: capacitación de uso del equipo y del software, presencial en Córdoba o guiada a distancia en el resto del país, y soporte técnico.' });
         qs.push({ q: 'Quiero hacerme el estudio, no comprar el equipo', a: 'En Córdoba lo hacemos nosotros a domicilio: dormís una noche con el polígrafo y te entregamos el informe para tu médico. El precio del estudio te lo pasamos por WhatsApp.' });
     } else if (f.familia === 'bateria') {
-        qs.push({ q: '¿Sirve para mi equipo?', a: 'Está pensada para CPAP, AutoCPAP y BiPAP domiciliarios, que se conectan con su fuente original a la toma de la batería. La toma entrega hasta 100 W, y con el humidificador calefactado encendido algunos equipos pueden pedir más. Antes de comprar, pasanos la marca y el modelo de tu equipo por WhatsApp y te confirmamos la compatibilidad.' });
+        qs.push({ q: '¿Sirve para mi equipo?', a: 'Está pensada para CPAP, AutoCPAP y BiPAP domiciliarios, que se conectan con su fuente original a la toma de la batería. La toma entrega hasta 100 W: la potencia de la fuente de tu equipo figura en su etiqueta, y el humidificador calefactado es lo que más consume. Antes de comprar, pasanos la marca y el modelo de tu equipo por WhatsApp y te confirmamos la compatibilidad.' });
         qs.push({ q: '¿Cuántas horas dura la carga?', a: 'Depende del equipo, de la presión y del uso del humidificador, que es lo que más consume. Pasanos esos datos por WhatsApp y te damos una estimación para tu caso.' });
         qs.push({ q: '¿Qué incluye?', a: 'La batería, el cargador, el adaptador de enchufe y el estuche de transporte. El CPAP no está incluido.' });
     } else if (f.familia === 'mochila') {
@@ -486,14 +489,15 @@ export function construirFichas({ FEED, catalogo, SALUD, esc, attr, imageSize, w
         if (!precio) { avisar(`${f.id}: el precio "${precios[0]}" no es un importe, no se genera`); continue; }
         // La fila del catalogo con mas especificaciones (el producto puede estar en ofertas[] y tienda[]).
         const cat = [...filas].sort((a, b) => (b.specs || []).length - (a.specs || []).length)[0];
-        const imagenes = [p.img, ...(p.add || []), ...(f.fotosWeb || [])].map(ruta)
+        const imagenes = [p.img, ...(p.add || []), ...(f.fotosWeb || []).map((x) => x.src)].map(ruta)
             .filter((src, i, arr) => arr.indexOf(src) === i && existeArchivo(src) && !FOTOS_FUERA.some((x) => src.includes(x)));
+        const soloWeb = new Map((f.fotosWeb || []).map((x) => [ruta(x.src), x.alt]));
         if (!imagenes.length) { avisar(`${f.id}: no existe la foto principal, no se genera`); continue; }
         const notas = filas.map((c) => c.note || '').join(' ');
         const nota = f.nota ? (cat.note || '') : '';
         datos.set(f.id, {
             f: { ...f, corto: cortoDe(f.nombre) },
-            p, precio, imagenes,
+            p, precio, imagenes, soloWeb,
             specs: (cat.specs || []).filter(([k]) => !SPECS_FUERA.test(String(k).trim()) && !(f.specsFuera && f.specsFuera.test(String(k).trim())))
                 .map(([k, v]) => [k, String(v).replace(/\s*\((premium|ultra silencioso)\)/i, '')]),
             specsTodas: cat.specs || [],
@@ -554,7 +558,7 @@ export function construirFichas({ FEED, catalogo, SALUD, esc, attr, imageSize, w
 
         const galeria = `<div class="fotos">
 <div class="foto-principal">${picture(imagenes[0], f.nombre, ' id="foto-principal" fetchpriority="high" decoding="async"')}</div>
-${imagenes.length > 1 ? `<div class="minis">\n${imagenes.map((src, i) => `<a href="${attr(src)}"${webpDe(src) ? ` data-webp="${attr(webpDe(src))}"` : ''} data-alt="${attr(`${f.nombre}, foto ${i + 1}`)}"${i === 0 ? ' aria-current="true"' : ''}><img src="${attr(webpDe(src) || src)}" alt="${attr(`${f.nombre}, foto ${i + 1}`)}" width="72" height="72" loading="lazy" decoding="async"></a>`).join('\n')}\n</div>` : ''}
+${imagenes.length > 1 ? `<div class="minis">\n${imagenes.map((src, i) => `<a href="${attr(src)}"${webpDe(src) ? ` data-webp="${attr(webpDe(src))}"` : ''} data-alt="${attr(d.soloWeb.get(src) || `${f.nombre}, foto ${i + 1}`)}"${i === 0 ? ' aria-current="true"' : ''}><img src="${attr(webpDe(src) || src)}" alt="${attr(d.soloWeb.get(src) || `${f.nombre}, foto ${i + 1}`)}" width="72" height="72" loading="lazy" decoding="async"></a>`).join('\n')}\n</div>` : ''}
 </div>`;
 
         const qs = preguntas(f, d);
@@ -629,7 +633,7 @@ ${otros.map((o) => `<a class="tarjeta" href="${rutaFicha(o.f.id)}">${picture(o.i
                     name: f.nombre.replace(/\s*\([^)]*\)/g, '').trim(),
                     description: p.desc,
                     sku: f.id,
-                    image: imagenes.map((src) => SALUD + src),
+                    image: imagenes.filter((src) => !d.soloWeb.has(src)).map((src) => SALUD + src),
                     url,
                     ...(p.brand ? { brand: { '@type': 'Brand', name: p.brand } } : {}),
                     category: p.type,
