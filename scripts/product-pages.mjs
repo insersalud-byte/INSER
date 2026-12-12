@@ -47,6 +47,7 @@ const CATEGORIAS = {
 };
 
 // familia: nasal | nasobucal | pillow | uti | pediatrica | tubuladura | estacionario | portatil | mochila | cpap | autocpap | bipap | poligrafo | bateria
+// fotosWeb (opcional): fotos que se suman a la galeria de la ficha pero no al feed de Merchant.
 // specsFuera (opcional): filas del catalogo que no se muestran en esta ficha (dato dudoso o que no corresponde).
 // titulo: va en <title> (marca y modelo adelante, para no competir con la pagina de categoria).
 // resumen (opcional): primera frase de la meta description cuando la del feed es muy larga.
@@ -96,7 +97,9 @@ export const FICHAS = [
     { id: 'poligrafo-bmc-yh-600b-pro', familia: 'poligrafo', cat: 'diagnostico', nota: true, specsFuera: /^canales$/i, nombre: 'Polígrafo respiratorio BMC YH-600B PRO', h1: 'BMC YH-600B PRO: polígrafo respiratorio para profesionales', titulo: 'BMC YH-600B PRO: polígrafo de 4 canales con software', resumen: 'Polígrafo respiratorio BMC YH-600B PRO de 4 canales con software, para profesionales. Solo o con 30 cánulas Luer Lock.' },
     // ---- Accesorios ----
     // Dic 2026: datos de la publicacion del dueño en Mercado Libre. Sin garantia en la ficha hasta que el dueño la confirme.
-    { id: 'bateria-cpap-paopaoyu-p5', familia: 'bateria', cat: 'accesorios', nombre: 'Batería portátil para CPAP Paopaoyu P5 (98 Wh)', h1: 'Paopaoyu P5: batería portátil para CPAP, AutoCPAP y BiPAP', titulo: 'Batería para CPAP Paopaoyu P5 de 98 Wh: precio', resumen: 'Batería portátil Paopaoyu P5 de 98 Wh con toma de corriente, para usar tu CPAP en cortes de luz y viajes.' },
+    { id: 'bateria-cpap-paopaoyu-p5', familia: 'bateria', cat: 'accesorios', nombre: 'Batería portátil para CPAP y BiPAP Paopaoyu P5 (98 Wh)', h1: 'Paopaoyu P5: batería portátil para CPAP, AutoCPAP y BiPAP', titulo: 'Batería para CPAP y BiPAP Paopaoyu P5 98 Wh: precio', resumen: 'Batería portátil Paopaoyu P5 de 98 Wh con toma de corriente de 100 W, para tu CPAP o BiPAP en cortes de luz y viajes.',
+        // Fotos solo para la ficha (no van al feed de Merchant: una tiene texto y otra muestra equipos que no se incluyen).
+        fotosWeb: ['/artifacts/products/bateria_cpap_paopaoyu_p5_salidas.jpg', '/artifacts/products/bateria_cpap_paopaoyu_p5_equipos.jpg'] },
     // PENDIENTES (no publicar hasta que lo confirme el dueño):
     // - autocpap-philips-dreamstation y cpap-philips-dreamstation: confirmar stock y version del equipo.
     // - autocpap-bmc-g2s-mini: confirmar el precio (U$S 1.400; el slug viejo era de un combo con almohadillas).
@@ -259,8 +262,8 @@ ${verCat}`;
         }
         case 'bateria':
             return `<h2>Para qué sirve</h2>
-<p>Con esta batería seguís usando tu CPAP, AutoCPAP o BiPAP cuando no tenés enchufe: en un corte de luz, en un viaje en auto o en una noche de camping. Tiene toma de corriente alterna: enchufás la fuente original de tu equipo con el adaptador que viene incluido, sin cables especiales.</p>
-<p>Además tiene dos puertos USB y un USB-C para cargar el celular u otros dispositivos. Se recarga en casa con su cargador.</p>
+<p>Con esta batería seguís usando tu CPAP, AutoCPAP o BiPAP cuando no tenés enchufe: en un corte de luz, en un viaje en auto o en una noche de camping. Tiene toma de corriente alterna de hasta 100 W: enchufás la fuente original de tu equipo con el adaptador que viene incluido, sin cables especiales.</p>
+<p>Además tiene un USB-A de 12 W, un USB-B de 18 W y un USB-C PD de 65 W para cargar el celular u otros dispositivos, linterna LED e indicador de carga. Se recarga en casa con su cargador o por el USB-C.</p>
 <h2>¿Cuánto dura la carga?</h2>
 <p>Depende de tu equipo, de la presión indicada y de si usás el humidificador. El humidificador calefactado es lo que más consume: con el humidificador apagado la batería rinde bastante más. Pasanos por WhatsApp la marca, el modelo y la presión de tu equipo y te damos una estimación para tu caso.</p>
 <p>Es una batería para cortes de luz y salidas. Si usás un equipo de soporte vital, el plan de respaldo ante cortes lo define tu médico.</p>
@@ -317,7 +320,7 @@ function preguntas(f, d) {
         qs.push({ q: '¿Incluye capacitación?', a: 'Sí: capacitación de uso del equipo y del software, presencial en Córdoba o guiada a distancia en el resto del país, y soporte técnico.' });
         qs.push({ q: 'Quiero hacerme el estudio, no comprar el equipo', a: 'En Córdoba lo hacemos nosotros a domicilio: dormís una noche con el polígrafo y te entregamos el informe para tu médico. El precio del estudio te lo pasamos por WhatsApp.' });
     } else if (f.familia === 'bateria') {
-        qs.push({ q: '¿Sirve para mi equipo?', a: 'Está pensada para CPAP, AutoCPAP y BiPAP domiciliarios, que se conectan con su fuente original a la toma de la batería. Antes de comprar, pasanos la marca y el modelo de tu equipo por WhatsApp y te confirmamos la compatibilidad.' });
+        qs.push({ q: '¿Sirve para mi equipo?', a: 'Está pensada para CPAP, AutoCPAP y BiPAP domiciliarios, que se conectan con su fuente original a la toma de la batería. La toma entrega hasta 100 W, y con el humidificador calefactado encendido algunos equipos pueden pedir más. Antes de comprar, pasanos la marca y el modelo de tu equipo por WhatsApp y te confirmamos la compatibilidad.' });
         qs.push({ q: '¿Cuántas horas dura la carga?', a: 'Depende del equipo, de la presión y del uso del humidificador, que es lo que más consume. Pasanos esos datos por WhatsApp y te damos una estimación para tu caso.' });
         qs.push({ q: '¿Qué incluye?', a: 'La batería, el cargador, el adaptador de enchufe y el estuche de transporte. El CPAP no está incluido.' });
     } else if (f.familia === 'mochila') {
@@ -483,7 +486,7 @@ export function construirFichas({ FEED, catalogo, SALUD, esc, attr, imageSize, w
         if (!precio) { avisar(`${f.id}: el precio "${precios[0]}" no es un importe, no se genera`); continue; }
         // La fila del catalogo con mas especificaciones (el producto puede estar en ofertas[] y tienda[]).
         const cat = [...filas].sort((a, b) => (b.specs || []).length - (a.specs || []).length)[0];
-        const imagenes = [p.img, ...(p.add || [])].map(ruta)
+        const imagenes = [p.img, ...(p.add || []), ...(f.fotosWeb || [])].map(ruta)
             .filter((src, i, arr) => arr.indexOf(src) === i && existeArchivo(src) && !FOTOS_FUERA.some((x) => src.includes(x)));
         if (!imagenes.length) { avisar(`${f.id}: no existe la foto principal, no se genera`); continue; }
         const notas = filas.map((c) => c.note || '').join(' ');

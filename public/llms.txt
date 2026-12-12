@@ -126,6 +126,7 @@ Diagnóstico:
 
 Accesorios:
 - Tubuladura para CPAP / BiPAP — $50.000
+- Batería portátil para CPAP y BiPAP Paopaoyu P5 (98 Wh, toma de corriente de 100 W para cortes de luz y viajes) — $590.000
 
 ## Fichas de producto (una página por modelo, con precio, fotos y especificaciones)
 
@@ -154,6 +155,7 @@ Máscaras e insumos:
 - [Máscara nasobucal ResMed AirFit F30](https://insersalud.com/producto/mascara-nasobucal-resmed-airfit-f30)
 - [Máscara buconasal BMC F2 codo azul (no ventilada)](https://insersalud.com/producto/mascara-buconasal-bmc-f2-codo-azul)
 - [Tubuladura para CPAP y BiPAP (22 mm, 1,8 m)](https://insersalud.com/producto/tubuladura-cpap-bipap)
+- [Batería portátil para CPAP y BiPAP Paopaoyu P5 (98 Wh)](https://insersalud.com/producto/bateria-cpap-paopaoyu-p5)
 
 Máscaras pediátricas:
 - [Máscara nasal pediátrica Philips Wisp (jirafa)](https://insersalud.com/producto/mascara-pediatrica-philips-wisp)

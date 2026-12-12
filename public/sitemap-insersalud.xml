@@ -991,7 +991,15 @@
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/bateria_cpap_paopaoyu_p5.jpg</image:loc>
-      <image:title>Batería portátil para CPAP Paopaoyu P5 (98 Wh)</image:title>
+      <image:title>Batería portátil para CPAP y BiPAP Paopaoyu P5 (98 Wh)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/bateria_cpap_paopaoyu_p5_salidas.jpg</image:loc>
+      <image:title>Batería portátil para CPAP y BiPAP Paopaoyu P5 (98 Wh)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/bateria_cpap_paopaoyu_p5_equipos.jpg</image:loc>
+      <image:title>Batería portátil para CPAP y BiPAP Paopaoyu P5 (98 Wh)</image:title>
     </image:image>
   </url>
   <url>

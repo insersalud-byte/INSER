@@ -3087,7 +3087,7 @@ Qué cubre y en qué plazos depende de cada obra social y de tu plan: confirmalo
 Cada equipo tiene su ficha con precio, características, fotos y qué incluye.
 CPAP de presión fija: [BMC G2S](https://insersalud.com/producto/cpap-bmc-g2s) · [ResMed AirSense 10](https://insersalud.com/producto/cpap-resmed-airsense-10) · [Yuwell YH-360](https://insersalud.com/producto/cpap-yuwell-yh-360).
 AutoCPAP de presión automática: [BMC G2S AutoCPAP](https://insersalud.com/producto/autocpap-bmc-g2s) · [ResMed AirSense 10 AutoSet](https://insersalud.com/producto/autocpap-resmed-airsense-10).
-Para cortes de luz y viajes: [batería portátil para CPAP Paopaoyu P5](https://insersalud.com/producto/bateria-cpap-paopaoyu-p5).
+Para cortes de luz y viajes: [batería portátil para CPAP y BiPAP Paopaoyu P5](https://insersalud.com/producto/bateria-cpap-paopaoyu-p5).
 
 Si no sabés cuál corresponde a tu indicación, mandanos el pedido médico por WhatsApp y te decimos qué equipo del catálogo coincide con lo indicado.
 
@@ -8284,8 +8284,8 @@ Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/549351206532
 ---
 
 ---
-title: "Batería para CPAP Paopaoyu P5 de 98 Wh: precio | INSER"
-description: "Batería portátil Paopaoyu P5 de 98 Wh con toma de corriente, para usar tu CPAP en cortes de luz y viajes. Precio: $590.000. Envío a todo el país."
+title: "Batería para CPAP y BiPAP Paopaoyu P5 98 Wh: precio | INSER"
+description: "Batería portátil Paopaoyu P5 de 98 Wh con toma de corriente de 100 W, para tu CPAP o BiPAP en cortes de luz y viajes. Precio: $590.000."
 url: https://insersalud.com/producto/bateria-cpap-paopaoyu-p5
 canonical: https://insersalud.com/producto/bateria-cpap-paopaoyu-p5
 author: "Lic. Sergio Giorda, Kinesiólogo y Fisioterapeuta, MP 2123 (director de INSER SALUD)"
@@ -8301,7 +8301,7 @@ Categoría: [CPAP y AutoCPAP](https://insersalud.com/comprar-cpap-argentina) · 
 
 ## Descripción
 
-Batería portátil recargable Paopaoyu P5 de 98 Wh (27.000 mAh) con toma de corriente alterna, para alimentar equipos CPAP, AutoCPAP y BiPAP con su fuente original. Salidas USB y USB-C para otros dispositivos. Voltaje de 5 a 20 V. Medidas: 7 x 7 x 17 cm. Incluye batería, cargador, adaptador de enchufe y estuche de transporte. La autonomía depende del equipo, de la presión y del uso del humidificador.
+Batería portátil recargable Paopaoyu P5 de 98 Wh (27.000 mAh) con toma de corriente alterna de hasta 100 W, para alimentar equipos CPAP, AutoCPAP y BiPAP con su fuente original. Salidas USB-A de 12 W, USB-B de 18 W y USB-C PD de 65 W (entrada y salida), linterna LED e indicador de carga. Voltaje de 5 a 20 V. Medidas: 7 x 7 x 17 cm. Incluye batería, cargador, adaptador de enchufe y estuche de transporte. La autonomía depende del equipo, de la presión y del uso del humidificador.
 
 ## Características
 
@@ -8311,7 +8311,9 @@ Batería portátil recargable Paopaoyu P5 de 98 Wh (27.000 mAh) con toma de corr
 
 - **Capacidad:** 98 Wh (27.000 mAh)
 
-- **Salidas:** Toma de corriente alterna, 2 USB y 1 USB-C (PD)
+- **Salidas:** Toma de corriente de 100 W máx., USB-A 12 W, USB-B 18 W y USB-C PD 65 W (entrada y salida)
+
+- **Extras:** Linterna LED e indicador de carga
 
 - **Voltaje:** 5 a 20 V
 
@@ -8325,9 +8327,9 @@ Batería portátil recargable Paopaoyu P5 de 98 Wh (27.000 mAh) con toma de corr
 
 ## Para qué sirve
 
-Con esta batería seguís usando tu CPAP, AutoCPAP o BiPAP cuando no tenés enchufe: en un corte de luz, en un viaje en auto o en una noche de camping. Tiene toma de corriente alterna: enchufás la fuente original de tu equipo con el adaptador que viene incluido, sin cables especiales.
+Con esta batería seguís usando tu CPAP, AutoCPAP o BiPAP cuando no tenés enchufe: en un corte de luz, en un viaje en auto o en una noche de camping. Tiene toma de corriente alterna de hasta 100 W: enchufás la fuente original de tu equipo con el adaptador que viene incluido, sin cables especiales.
 
-Además tiene dos puertos USB y un USB-C para cargar el celular u otros dispositivos. Se recarga en casa con su cargador.
+Además tiene un USB-A de 12 W, un USB-B de 18 W y un USB-C PD de 65 W para cargar el celular u otros dispositivos, linterna LED e indicador de carga. Se recarga en casa con su cargador o por el USB-C.
 
 ## ¿Cuánto dura la carga?
 
@@ -8349,13 +8351,13 @@ Es una batería para cortes de luz y salidas. Si usás un equipo de soporte vita
 
 ## Preguntas frecuentes
 
-### ¿Cuánto cuesta la batería portátil para CPAP Paopaoyu P5?
+### ¿Cuánto cuesta la batería portátil para CPAP y BiPAP Paopaoyu P5?
 
 $590.000. Los precios se actualizan: confirmá el valor del día por WhatsApp.
 
 ### ¿Sirve para mi equipo?
 
-Está pensada para CPAP, AutoCPAP y BiPAP domiciliarios, que se conectan con su fuente original a la toma de la batería. Antes de comprar, pasanos la marca y el modelo de tu equipo por WhatsApp y te confirmamos la compatibilidad.
+Está pensada para CPAP, AutoCPAP y BiPAP domiciliarios, que se conectan con su fuente original a la toma de la batería. La toma entrega hasta 100 W, y con el humidificador calefactado encendido algunos equipos pueden pedir más. Antes de comprar, pasanos la marca y el modelo de tu equipo por WhatsApp y te confirmamos la compatibilidad.
 
 ### ¿Cuántas horas dura la carga?
 

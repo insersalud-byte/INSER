@@ -218,8 +218,8 @@ export const FEED = [
         link: '/mascaras-cpap', img: A('tubuladura_cpap_bipap.jpg'), add: [],
         brand: '', cat: 4551, type: 'Insumos > Tubuladuras', tok: /Tubuladura/i },
     // Tiene ficha (product-pages.mjs): el feed enlaza a /producto/<id> y el link de abajo queda sin efecto.
-    { id: 'bateria-cpap-paopaoyu-p5', slug: 'bateria-portatil-cpap-paopaoyu-p5', title: 'Paopaoyu P5 batería portátil para CPAP, AutoCPAP y BiPAP, 98 Wh 27.000 mAh, con toma de corriente alterna',
-        desc: 'Batería portátil recargable Paopaoyu P5 de 98 Wh (27.000 mAh) con toma de corriente alterna, para alimentar equipos CPAP, AutoCPAP y BiPAP con su fuente original. Salidas USB y USB-C para otros dispositivos. Voltaje de 5 a 20 V. Medidas: 7 x 7 x 17 cm. Incluye batería, cargador, adaptador de enchufe y estuche de transporte. La autonomía depende del equipo, de la presión y del uso del humidificador.',
+    { id: 'bateria-cpap-paopaoyu-p5', slug: 'bateria-portatil-cpap-paopaoyu-p5', title: 'Paopaoyu P5 batería portátil para CPAP y BiPAP, 98 Wh 27.000 mAh, con toma de corriente de 100 W',
+        desc: 'Batería portátil recargable Paopaoyu P5 de 98 Wh (27.000 mAh) con toma de corriente alterna de hasta 100 W, para alimentar equipos CPAP, AutoCPAP y BiPAP con su fuente original. Salidas USB-A de 12 W, USB-B de 18 W y USB-C PD de 65 W (entrada y salida), linterna LED e indicador de carga. Voltaje de 5 a 20 V. Medidas: 7 x 7 x 17 cm. Incluye batería, cargador, adaptador de enchufe y estuche de transporte. La autonomía depende del equipo, de la presión y del uso del humidificador.',
         link: '/comprar-cpap-argentina', img: A('bateria_cpap_paopaoyu_p5.jpg'), add: [],
         brand: 'Paopaoyu', cat: 4551, type: 'Insumos > Baterías para CPAP', tok: /P5/ },
 ];
