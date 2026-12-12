@@ -84,8 +84,8 @@
   "d": "2026-12-01"
  },
  "/comprar-cpap-argentina": {
-  "h": "219ce5784077a034",
-  "d": "2026-12-11"
+  "h": "7f691d46be87a08c",
+  "d": "2026-12-12"
  },
  "/comprar-cpap-cordoba": {
   "h": "364cde7eb2bb020d",
@@ -186,6 +186,10 @@
  "/producto/autocpap-resmed-airsense-10": {
   "h": "912c87a120020001",
   "d": "2026-12-09"
+ },
+ "/producto/bateria-cpap-paopaoyu-p5": {
+  "h": "a821cce6ddff8d7d",
+  "d": "2026-12-12"
  },
  "/producto/bipap-bmc-g3": {
   "h": "35878062c5694915",

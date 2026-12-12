@@ -42,10 +42,11 @@ const CATEGORIAS = {
     portatiles: { label: 'Concentradores de oxígeno portátiles', href: '/comprar-concentrador-oxigeno-portatil-argentina', ver: 'Ver los concentradores de oxígeno portátiles', otros: 'Otros equipos de oxígeno portátil' },
     cpap: { label: 'CPAP y AutoCPAP', href: '/comprar-cpap-argentina', ver: 'Ver los CPAP y AutoCPAP con precio', otros: 'Otros CPAP y AutoCPAP' },
     bipap: { label: 'BiPAP', href: '/comprar-bipap-argentina', ver: 'Ver BiPAP y equipos de ventilación', otros: 'Otros equipos de ventilación' },
+    accesorios: { label: 'CPAP y AutoCPAP', href: '/comprar-cpap-argentina', ver: 'Ver los CPAP y AutoCPAP con precio', otros: 'Otros accesorios' },
     diagnostico: { label: 'Polígrafo respiratorio', href: '/comprar-poligrafo-argentina', ver: 'Ver el polígrafo respiratorio para profesionales', otros: 'Otros equipos de diagnóstico' },
 };
 
-// familia: nasal | nasobucal | pillow | uti | pediatrica | tubuladura | estacionario | portatil | mochila | cpap | autocpap | bipap | poligrafo
+// familia: nasal | nasobucal | pillow | uti | pediatrica | tubuladura | estacionario | portatil | mochila | cpap | autocpap | bipap | poligrafo | bateria
 // specsFuera (opcional): filas del catalogo que no se muestran en esta ficha (dato dudoso o que no corresponde).
 // titulo: va en <title> (marca y modelo adelante, para no competir con la pagina de categoria).
 // resumen (opcional): primera frase de la meta description cuando la del feed es muy larga.
@@ -93,6 +94,9 @@ export const FICHAS = [
     { id: 'bipap-bmc-g3', familia: 'bipap', cat: 'bipap', nombre: 'BiPAP BMC G3 S/T con humidificador', h1: 'BMC G3: BiPAP S/T con frecuencia respiratoria de respaldo', titulo: 'BMC G3: BiPAP S/T con humidificador, precio', resumen: 'BiPAP BMC G3 S/T con frecuencia respiratoria de respaldo y humidificador calefactado.' },
     // ---- Diagnostico (equipo para profesionales; la opcion con 30 canulas se muestra en la misma ficha) ----
     { id: 'poligrafo-bmc-yh-600b-pro', familia: 'poligrafo', cat: 'diagnostico', nota: true, specsFuera: /^canales$/i, nombre: 'Polígrafo respiratorio BMC YH-600B PRO', h1: 'BMC YH-600B PRO: polígrafo respiratorio para profesionales', titulo: 'BMC YH-600B PRO: polígrafo de 4 canales con software', resumen: 'Polígrafo respiratorio BMC YH-600B PRO de 4 canales con software, para profesionales. Solo o con 30 cánulas Luer Lock.' },
+    // ---- Accesorios ----
+    // Dic 2026: datos de la publicacion del dueño en Mercado Libre. Sin garantia en la ficha hasta que el dueño la confirme.
+    { id: 'bateria-cpap-paopaoyu-p5', familia: 'bateria', cat: 'accesorios', nombre: 'Batería portátil para CPAP Paopaoyu P5 (98 Wh)', h1: 'Paopaoyu P5: batería portátil para CPAP, AutoCPAP y BiPAP', titulo: 'Batería para CPAP Paopaoyu P5 de 98 Wh: precio', resumen: 'Batería portátil Paopaoyu P5 de 98 Wh con toma de corriente, para usar tu CPAP en cortes de luz y viajes.' },
     // PENDIENTES (no publicar hasta que lo confirme el dueño):
     // - autocpap-philips-dreamstation y cpap-philips-dreamstation: confirmar stock y version del equipo.
     // - autocpap-bmc-g2s-mini: confirmar el precio (U$S 1.400; el slug viejo era de un combo con almohadillas).
@@ -116,7 +120,7 @@ const MASCARAS = new Set(['nasal', 'nasobucal', 'pillow', 'uti', 'pediatrica']);
 const esInsumo = (fam) => MASCARAS.has(fam) || fam === 'tubuladura';
 
 // "Máscara nasal BMC N4 con apoya frente" -> "la máscara nasal BMC N4 con apoya frente" (para frases).
-const ARTICULOS = { 'máscara': 'la', almohadillas: 'las', tubuladura: 'la', concentrador: 'el', mochila: 'la', 'polígrafo': 'el' };
+const ARTICULOS = { 'máscara': 'la', almohadillas: 'las', tubuladura: 'la', concentrador: 'el', mochila: 'la', 'polígrafo': 'el', 'batería': 'la' };
 function cortoDe(nombre) {
     const base = nombre.replace(/\s*\([^)]*\)/g, '').replace(/:.*$/, '').trim();
     const primera = base.split(' ')[0];
@@ -253,6 +257,14 @@ ${verCat}`;
 <p>El precio de esta página es el del equipo. Si querés hacerte una poligrafía en Córdoba, la hacemos nosotros en tu casa: mirá <a href="/estudio-del-sueno-cordoba">poligrafía respiratoria domiciliaria en Córdoba</a> y pedí el precio del estudio por WhatsApp.</p>
 ${verCat}`;
         }
+        case 'bateria':
+            return `<h2>Para qué sirve</h2>
+<p>Con esta batería seguís usando tu CPAP, AutoCPAP o BiPAP cuando no tenés enchufe: en un corte de luz, en un viaje en auto o en una noche de camping. Tiene toma de corriente alterna: enchufás la fuente original de tu equipo con el adaptador que viene incluido, sin cables especiales.</p>
+<p>Además tiene dos puertos USB y un USB-C para cargar el celular u otros dispositivos. Se recarga en casa con su cargador.</p>
+<h2>¿Cuánto dura la carga?</h2>
+<p>Depende de tu equipo, de la presión indicada y de si usás el humidificador. El humidificador calefactado es lo que más consume: con el humidificador apagado la batería rinde bastante más. Pasanos por WhatsApp la marca, el modelo y la presión de tu equipo y te damos una estimación para tu caso.</p>
+<p>Es una batería para cortes de luz y salidas. Si usás un equipo de soporte vital, el plan de respaldo ante cortes lo define tu médico.</p>
+${verCat}`;
         case 'mochila':
             return `<h2>Para qué sirve</h2>
 <p>Es un tubo portátil de oxígeno medicinal con regulador y bolso de transporte. No necesita electricidad ni batería y rinde entre 1 y 3 horas según el flujo indicado: sirve para salidas cortas o un turno médico.</p>
@@ -304,6 +316,10 @@ function preguntas(f, d) {
         qs.push({ q: '¿Quién puede comprarlo?', a: 'Está orientado a profesionales e instituciones de salud. La interpretación del estudio la hace el médico.' });
         qs.push({ q: '¿Incluye capacitación?', a: 'Sí: capacitación de uso del equipo y del software, presencial en Córdoba o guiada a distancia en el resto del país, y soporte técnico.' });
         qs.push({ q: 'Quiero hacerme el estudio, no comprar el equipo', a: 'En Córdoba lo hacemos nosotros a domicilio: dormís una noche con el polígrafo y te entregamos el informe para tu médico. El precio del estudio te lo pasamos por WhatsApp.' });
+    } else if (f.familia === 'bateria') {
+        qs.push({ q: '¿Sirve para mi equipo?', a: 'Está pensada para CPAP, AutoCPAP y BiPAP domiciliarios, que se conectan con su fuente original a la toma de la batería. Antes de comprar, pasanos la marca y el modelo de tu equipo por WhatsApp y te confirmamos la compatibilidad.' });
+        qs.push({ q: '¿Cuántas horas dura la carga?', a: 'Depende del equipo, de la presión y del uso del humidificador, que es lo que más consume. Pasanos esos datos por WhatsApp y te damos una estimación para tu caso.' });
+        qs.push({ q: '¿Qué incluye?', a: 'La batería, el cargador, el adaptador de enchufe y el estuche de transporte. El CPAP no está incluido.' });
     } else if (f.familia === 'mochila') {
         qs.push({ q: '¿Cuánto dura la carga?', a: 'Entre 1 y 3 horas según el flujo indicado.' });
         qs.push({ q: '¿Dónde se recarga?', a: 'En INSER SALUD, en Córdoba.' });
@@ -325,7 +341,7 @@ function compraYGarantia(f, d) {
     } else {
         li.push('<strong>Envío:</strong> en Córdoba Capital la entrega es sin cargo y en el día. Al resto del país el envío tiene costo y tarda de 3 a 7 días hábiles; te confirmamos el valor para tu destino por WhatsApp.');
     }
-    if (esInsumo(f.familia) || f.familia === 'mochila' || f.familia === 'poligrafo') {
+    if (esInsumo(f.familia) || f.familia === 'mochila' || f.familia === 'poligrafo' || f.familia === 'bateria') {
         li.push('<strong>Pago:</strong> efectivo, transferencia o tarjeta.');
     } else if (d.sinInteres) {
         // Solo la frase de las cuotas (el envio ya esta en el punto anterior) y, si el catalogo la declara, la condicion de stock.
@@ -346,6 +362,7 @@ function compraYGarantia(f, d) {
         li.push('<strong>Devoluciones:</strong> si comprás a distancia tenés 10 días corridos para arrepentirte de la compra. <a href="/politica-de-devoluciones">Política de devoluciones</a>.');
     }
     if (f.familia === 'poligrafo') li.push('<strong>Factura:</strong> emitimos factura y presupuesto formal para instituciones.');
+    else if (f.familia === 'bateria') li.push('<strong>Factura:</strong> te entregamos factura de la compra.');
     else li.push('<strong>Factura y reintegro:</strong> trabajamos de forma particular y te entregamos presupuesto formal y factura para que gestiones el reintegro ante tu obra social o prepaga. <a href="/reintegro-obra-social-cpap-oxigeno">Cómo pedir el reintegro</a>.');
     return `<h2>Envío, pago y garantía</h2>\n<ul class="lista">\n${li.map((x) => `<li>${x}</li>`).join('\n')}\n</ul>`;
 }
@@ -522,7 +539,11 @@ export function construirFichas({ FEED, catalogo, SALUD, esc, attr, imageSize, w
             puntos.push('Llega configurado según tu indicación médica');
             puntos.push('La máscara se compra aparte: te ayudamos a elegirla');
         }
-        if (f.familia === 'poligrafo') {
+        if (f.familia === 'bateria') {
+            puntos.push('Para cortes de luz, viajes y camping');
+            puntos.push('Incluye cargador, adaptador de enchufe y estuche');
+            puntos.push('Te confirmamos la compatibilidad con tu equipo antes de comprar');
+        } else if (f.familia === 'poligrafo') {
             puntos.push('Capacitación de uso del equipo y del software incluida');
             puntos.push('Factura y presupuesto formal para instituciones');
         } else puntos.push('Factura para gestionar el reintegro ante tu obra social o prepaga');

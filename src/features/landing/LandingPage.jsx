@@ -551,6 +551,21 @@ const tienda = [
             ['Uso', 'Repuesto / recambio de tubo'],
         ],
     },
+    {
+        name: 'Batería Portátil para CPAP Paopaoyu P5 98 Wh', slug: 'bateria-portatil-cpap-paopaoyu-p5', price: '$590.000', img: '/artifacts/products/bateria_cpap_paopaoyu_p5.jpg', badge: 'NUEVO', note: 'Para cortes de luz y viajes. Incluye cargador, adaptador y estuche.', category: 'Oxígeno',
+        review: 'Con esta batería seguís usando tu CPAP, AutoCPAP o BiPAP cuando no tenés enchufe: en un corte de luz, en un viaje o en una noche de camping. Tiene toma de corriente alterna y viene con adaptador de enchufe, así conectás la fuente original de tu equipo sin cables especiales. Además carga el celular y otros dispositivos por USB y USB-C.',
+        specs: [
+            ['Marca', 'Paopaoyu'],
+            ['Modelo', 'P5'],
+            ['Capacidad', '98 Wh (27.000 mAh)'],
+            ['Salidas', 'Toma de corriente alterna, 2 USB y 1 USB-C (PD)'],
+            ['Voltaje', '5 a 20 V'],
+            ['Medidas', '7 x 7 x 17 cm'],
+            ['Alimentación', 'Batería recargable'],
+            ['Compatibilidad', 'CPAP, AutoCPAP y BiPAP domiciliarios (te confirmamos tu modelo)'],
+            ['Incluye', 'Batería, cargador, adaptador de enchufe y estuche de transporte'],
+        ],
+    },
     // ("Tubo Portátil 0,5 m" era local — no existe en catálogo oficial. Removido.)
     // Máscaras adicionales
     {

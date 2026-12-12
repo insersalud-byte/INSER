@@ -226,6 +226,11 @@
       "permanent": true
     },
     {
+      "source": "/bateria-portatil-cpap-paopaoyu-p5",
+      "destination": "/producto/bateria-cpap-paopaoyu-p5",
+      "permanent": true
+    },
+    {
       "source": "/tubuladura-para-cpap-bipap",
       "destination": "/mascaras-cpap",
       "permanent": true

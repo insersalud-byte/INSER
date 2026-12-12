@@ -169,7 +169,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/comprar-cpap-argentina</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/resmed_airsense10_3.jpg</image:loc>
@@ -983,6 +983,15 @@
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/1752508043570-bmcpo.jpg</image:loc>
       <image:title>Polígrafo respiratorio BMC YH-600B PRO</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://insersalud.com/producto/bateria-cpap-paopaoyu-p5</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://insersalud.com/artifacts/products/bateria_cpap_paopaoyu_p5.jpg</image:loc>
+      <image:title>Batería portátil para CPAP Paopaoyu P5 (98 Wh)</image:title>
     </image:image>
   </url>
   <url>

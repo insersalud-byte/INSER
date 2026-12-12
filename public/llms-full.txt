@@ -4,7 +4,7 @@
 >
 > Venta de equipos de terapia respiratoria con envío a todo el país y precio publicado. Alquiler con entrega e instalación a domicilio en Córdoba Capital. Contacto: WhatsApp +54 9 351 206-5320.
 
-Páginas incluidas: 80 (home, 22 páginas de compra y alquiler, 4 guías para pacientes, 6 patologías, 2 páginas de la Academia con sus 9 cursos gratuitos, 31 fichas de producto y 5 páginas institucionales: quiénes somos, contacto, políticas y tarjeta digital).
+Páginas incluidas: 81 (home, 22 páginas de compra y alquiler, 4 guías para pacientes, 6 patologías, 2 páginas de la Academia con sus 9 cursos gratuitos, 32 fichas de producto y 5 páginas institucionales: quiénes somos, contacto, políticas y tarjeta digital).
 
 ---
 
@@ -3087,6 +3087,7 @@ Qué cubre y en qué plazos depende de cada obra social y de tu plan: confirmalo
 Cada equipo tiene su ficha con precio, características, fotos y qué incluye.
 CPAP de presión fija: [BMC G2S](https://insersalud.com/producto/cpap-bmc-g2s) · [ResMed AirSense 10](https://insersalud.com/producto/cpap-resmed-airsense-10) · [Yuwell YH-360](https://insersalud.com/producto/cpap-yuwell-yh-360).
 AutoCPAP de presión automática: [BMC G2S AutoCPAP](https://insersalud.com/producto/autocpap-bmc-g2s) · [ResMed AirSense 10 AutoSet](https://insersalud.com/producto/autocpap-resmed-airsense-10).
+Para cortes de luz y viajes: [batería portátil para CPAP Paopaoyu P5](https://insersalud.com/producto/bateria-cpap-paopaoyu-p5).
 
 Si no sabés cuál corresponde a tu indicación, mandanos el pedido médico por WhatsApp y te decimos qué equipo del catálogo coincide con lo indicado.
 
@@ -8268,6 +8269,103 @@ Sí: capacitación de uso del equipo y del software, presencial en Córdoba o gu
 ### Quiero hacerme el estudio, no comprar el equipo
 
 En Córdoba lo hacemos nosotros a domicilio: dormís una noche con el polígrafo y te entregamos el informe para tu médico. El precio del estudio te lo pasamos por WhatsApp.
+
+### ¿Hacen envíos?
+
+Sí. En Córdoba Capital la entrega es sin cargo y en el día. Al resto del país el envío tiene costo y tarda de 3 a 7 días hábiles; te confirmamos el valor para tu destino por WhatsApp.
+
+Consultas y compra por WhatsApp: [+54 9 351 206-5320](https://wa.me/5493512065320), todos los días de 8 a 20 hs.
+
+---
+
+Índice del sitio para agentes: https://insersalud.com/llms.txt · Contenido completo: https://insersalud.com/llms-full.txt
+
+
+---
+
+---
+title: "Batería para CPAP Paopaoyu P5 de 98 Wh: precio | INSER"
+description: "Batería portátil Paopaoyu P5 de 98 Wh con toma de corriente, para usar tu CPAP en cortes de luz y viajes. Precio: $590.000. Envío a todo el país."
+url: https://insersalud.com/producto/bateria-cpap-paopaoyu-p5
+canonical: https://insersalud.com/producto/bateria-cpap-paopaoyu-p5
+author: "Lic. Sergio Giorda, Kinesiólogo y Fisioterapeuta, MP 2123 (director de INSER SALUD)"
+language: es-AR
+publisher: INSER SALUD (https://insersalud.com)
+---
+
+# Paopaoyu P5: batería portátil para CPAP, AutoCPAP y BiPAP
+
+**Precio:** $590.000. Los precios se actualizan: el valor del día se confirma por WhatsApp.
+
+Categoría: [CPAP y AutoCPAP](https://insersalud.com/comprar-cpap-argentina) · Marca: Paopaoyu
+
+## Descripción
+
+Batería portátil recargable Paopaoyu P5 de 98 Wh (27.000 mAh) con toma de corriente alterna, para alimentar equipos CPAP, AutoCPAP y BiPAP con su fuente original. Salidas USB y USB-C para otros dispositivos. Voltaje de 5 a 20 V. Medidas: 7 x 7 x 17 cm. Incluye batería, cargador, adaptador de enchufe y estuche de transporte. La autonomía depende del equipo, de la presión y del uso del humidificador.
+
+Con esta batería seguís usando tu CPAP, AutoCPAP o BiPAP cuando no tenés enchufe: en un corte de luz, en un viaje o en una noche de camping. Además carga el celular y otros dispositivos por USB y USB-C.
+
+## Características
+
+- **Marca:** Paopaoyu
+
+- **Modelo:** P5
+
+- **Capacidad:** 98 Wh (27.000 mAh)
+
+- **Salidas:** Toma de corriente alterna, 2 USB y 1 USB-C (PD)
+
+- **Voltaje:** 5 a 20 V
+
+- **Medidas:** 7 x 7 x 17 cm
+
+- **Alimentación:** Batería recargable
+
+- **Compatibilidad:** CPAP, AutoCPAP y BiPAP domiciliarios (te confirmamos tu modelo)
+
+- **Incluye:** Batería, cargador, adaptador de enchufe y estuche de transporte
+
+## Para qué sirve
+
+Con esta batería seguís usando tu CPAP, AutoCPAP o BiPAP cuando no tenés enchufe: en un corte de luz, en un viaje en auto o en una noche de camping. Tiene toma de corriente alterna: enchufás la fuente original de tu equipo con el adaptador que viene incluido, sin cables especiales.
+
+Además tiene dos puertos USB y un USB-C para cargar el celular u otros dispositivos. Se recarga en casa con su cargador.
+
+## ¿Cuánto dura la carga?
+
+Depende de tu equipo, de la presión indicada y de si usás el humidificador. El humidificador calefactado es lo que más consume: con el humidificador apagado la batería rinde bastante más. Pasanos por WhatsApp la marca, el modelo y la presión de tu equipo y te damos una estimación para tu caso.
+
+Es una batería para cortes de luz y salidas. Si usás un equipo de soporte vital, el plan de respaldo ante cortes lo define tu médico.
+
+[Ver los CPAP y AutoCPAP con precio](https://insersalud.com/comprar-cpap-argentina)
+
+## Envío, pago y garantía
+
+- **Envío:** en Córdoba Capital la entrega es sin cargo y en el día. Al resto del país el envío tiene costo y tarda de 3 a 7 días hábiles; te confirmamos el valor para tu destino por WhatsApp.
+
+- **Pago:** efectivo, transferencia o tarjeta.
+
+- **Devoluciones:** si comprás a distancia tenés 10 días corridos para arrepentirte de la compra. [Política de devoluciones](https://insersalud.com/politica-de-devoluciones).
+
+- **Factura:** te entregamos factura de la compra.
+
+## Preguntas frecuentes
+
+### ¿Cuánto cuesta la batería portátil para CPAP Paopaoyu P5?
+
+$590.000. Los precios se actualizan: confirmá el valor del día por WhatsApp.
+
+### ¿Sirve para mi equipo?
+
+Está pensada para CPAP, AutoCPAP y BiPAP domiciliarios, que se conectan con su fuente original a la toma de la batería. Antes de comprar, pasanos la marca y el modelo de tu equipo por WhatsApp y te confirmamos la compatibilidad.
+
+### ¿Cuántas horas dura la carga?
+
+Depende del equipo, de la presión y del uso del humidificador, que es lo que más consume. Pasanos esos datos por WhatsApp y te damos una estimación para tu caso.
+
+### ¿Qué incluye?
+
+La batería, el cargador, el adaptador de enchufe y el estuche de transporte. El CPAP no está incluido.
 
 ### ¿Hacen envíos?
 

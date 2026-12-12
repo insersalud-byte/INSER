@@ -636,7 +636,7 @@ export const localPages = [
             },
             {
                 title: 'CPAP y AutoCPAP: la ficha de cada modelo',
-                content: 'Cada equipo tiene su ficha con precio, características, fotos y qué incluye.\nCPAP de presión fija: [BMC G2S](/producto/cpap-bmc-g2s) · [ResMed AirSense 10](/producto/cpap-resmed-airsense-10) · [Yuwell YH-360](/producto/cpap-yuwell-yh-360).\nAutoCPAP de presión automática: [BMC G2S AutoCPAP](/producto/autocpap-bmc-g2s) · [ResMed AirSense 10 AutoSet](/producto/autocpap-resmed-airsense-10).\n\nSi no sabés cuál corresponde a tu indicación, mandanos el pedido médico por WhatsApp y te decimos qué equipo del catálogo coincide con lo indicado.',
+                content: 'Cada equipo tiene su ficha con precio, características, fotos y qué incluye.\nCPAP de presión fija: [BMC G2S](/producto/cpap-bmc-g2s) · [ResMed AirSense 10](/producto/cpap-resmed-airsense-10) · [Yuwell YH-360](/producto/cpap-yuwell-yh-360).\nAutoCPAP de presión automática: [BMC G2S AutoCPAP](/producto/autocpap-bmc-g2s) · [ResMed AirSense 10 AutoSet](/producto/autocpap-resmed-airsense-10).\nPara cortes de luz y viajes: [batería portátil para CPAP Paopaoyu P5](/producto/bateria-cpap-paopaoyu-p5).\n\nSi no sabés cuál corresponde a tu indicación, mandanos el pedido médico por WhatsApp y te decimos qué equipo del catálogo coincide con lo indicado.',
             },
             {
                 title: 'Garantía, ANMAT y respaldo',
