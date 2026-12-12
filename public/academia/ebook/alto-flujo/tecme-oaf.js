@@ -66,6 +66,7 @@
   function roxReading(value, hour) {
     const cut = ROX_FAIL_CUT[hour] || ROX_FAIL_CUT[2], h = ROX_FAIL_CUT[hour] ? hour : 2;
     const fmt = n => n.toFixed(2).replace('.', ',');
+    value = Math.round(value * 100) / 100; // clasificar el mismo valor que se muestra
     if (value >= 4.88) return `A las ${h} h: zona asociada a menor riesgo (desde 4,88)`;
     if (value < cut) return `A las ${h} h: alto riesgo de fracaso (menor de ${fmt(cut)})`;
     return `A las ${h} h: zona intermedia entre ${fmt(cut)} y 4,88, vigilancia estrecha`;
