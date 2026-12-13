@@ -4,6 +4,10 @@
   "trailingSlash": false,
   "rewrites": [
     {
+      "source": "/academia/foro/tema/:id",
+      "destination": "/api/foro-pagina?id=:id"
+    },
+    {
       "source": "/academia/ebook/ventilacion-mecanica/driving-pressure",
       "destination": "/academia/ebook/ventilacion-mecanica/driving-pressure.html"
     },
@@ -32,6 +36,10 @@
     {
       "path": "/api/indexnow",
       "schedule": "0 12 * * *"
+    },
+    {
+      "path": "/api/foro?accion=ping",
+      "schedule": "17 9 * * *"
     }
   ],
   "redirects": [
@@ -641,6 +649,19 @@
         {
           "key": "X-Frame-Options",
           "value": "SAMEORIGIN"
+        }
+      ]
+    },
+    {
+      "source": "/academia/foro/moderar",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
         }
       ]
     }

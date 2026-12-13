@@ -1,0 +1,1 @@
+supabase.js = @supabase/supabase-js 2.90.1 (dist/umd), licencia MIT. Copia local para no depender de un CDN externo. Actualizar junto con package.json.

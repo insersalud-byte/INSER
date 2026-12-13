@@ -1,0 +1,131 @@
+{
+ "limpios": [
+  "PEEP 10 cmH2O, FiO2 0,5, Vt 6 mL/kg de peso predicho, relación I:E 1:2 y FR 18.",
+  "Paciente de 65 años con EPOC, PaO2/FiO2 150, Pplat 28 y driving pressure 14.",
+  "ROX 4,88 a las 12 h con flujo 50 L/min; SpO2 92% con FiO2 60%.",
+  "La guía ATS 2020 recomienda oxígeno con SpO2 de 88 a 92 por ciento.",
+  "Presión arterial 120/80 y frecuencia 1/2 de lo esperado; volumen 1000 mL.",
+  "En el trabajo de Amato et al. (N Engl J Med 2015;372:747-55) la ΔP se asoció a mortalidad.",
+  "¿Alguien usó el Neumovent Advance en modo PRVC con trigger de flujo 2 L/min?",
+  "El paciente estuvo 3 días en VNI y se extubó al día 7 sin estridor.",
+  "Recomiendo leer la revisión de 2019, páginas 120-135.",
+  "El Dr. explicó la maniobra de reclutamiento con 40 cmH2O por 40 segundos.",
+  "Volúmenes de 400, 450 y 500 mL; FiO2 0,5 y PEEP de 5, 8 y 10.",
+  "En 2019, páginas 120-135, se describió la técnica.",
+  "Destete en 3 de 10 pacientes (30%) a las 48 h."
+ ],
+ "sensibles": [
+  [
+   "El paciente con DNI 30123456 tiene EPOC.",
+   "dni"
+  ],
+  [
+   "Documento: 28.456.789",
+   "dni"
+  ],
+  [
+   "Llamame al 351 555-1234",
+   "telefono"
+  ],
+  [
+   "cel +54 9 351 5551234",
+   "telefono"
+  ],
+  [
+   "Mi mail es juan.perez@gmail.com",
+   "mail"
+  ],
+  [
+   "HC 123456 internado en UTI",
+   "historia_clinica"
+  ],
+  [
+   "historia clínica n° 4455",
+   "historia_clinica"
+  ],
+  [
+   "Está en la cama 7 de la UTI",
+   "cama"
+  ],
+  [
+   "Afiliado 123456789/00 de la obra social",
+   "afiliado"
+  ],
+  [
+   "La paciente se llama Marta y tiene 70 años",
+   "nombre"
+  ],
+  [
+   "Paciente de nombre Carlos, 50 años",
+   "nombre"
+  ],
+  [
+   "El Sr. Gómez ingresó con neumonía",
+   "nombre"
+  ],
+  [
+   "Paciente J.P., 45 años",
+   "nombre"
+  ],
+  [
+   "Ingresó el 12/03/2025 por disnea",
+   "fecha"
+  ],
+  [
+   "Nació el 3 de marzo de 1950",
+   "fecha"
+  ],
+  [
+   "CUIL 20-30123456-7",
+   "cuil"
+  ],
+  [
+   "DNI １２３４５６７８",
+   "dni"
+  ],
+  [
+   "DNI ٣٤٥٦٧٨٩٠",
+   "dni"
+  ],
+  [
+   "Paciente 12 345 678 con EPOC",
+   "dni"
+  ],
+  [
+   "El DNI era 30123456, y vive en Córdoba",
+   "dni"
+  ],
+  [
+   "dni era 30123456.",
+   "dni"
+  ],
+  [
+   "Número 30-123-456",
+   "dni"
+  ],
+  [
+   "Número 30,123,456",
+   "dni"
+  ],
+  [
+   "Número 30_123_456",
+   "dni"
+  ],
+  [
+   "Número 3 0 1 2 3 4 5 6",
+   "dni"
+  ],
+  [
+   "Número 30­123­456",
+   "dni"
+  ],
+  [
+   "Número ३०१२३४५६",
+   "dni"
+  ],
+  [
+   "Llamar al 351-555-12-34",
+   "telefono"
+  ]
+ ]
+}
