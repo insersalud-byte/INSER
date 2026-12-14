@@ -160,3 +160,16 @@ test('los errores internos no filtran detalles', async () => {
   assert.equal(r.json.error, 'FORO:NO_DISPONIBLE');
   assert.ok(!/select|public\.|postgres/i.test(JSON.stringify(r.json)));
 });
+
+test('claves de prueba de Turnstile: sirven en la vista previa y nunca en producción', async () => {
+  const S = require(path.join(__dirname, '../../api/_foro/servidor.js'));
+  const antes = process.env.FORO_TURNSTILE_SECRET_KEY;
+  process.env.FORO_TURNSTILE_SECRET_KEY = '1x0000000000000000000000000000000AA';
+  turnstileOk = true;
+  process.env.VERCEL_ENV = 'preview';
+  await S.verificarTurnstile('xxxxxxxxxx:cualquiera', 'registrar', { headers: {} });
+  process.env.VERCEL_ENV = 'production';
+  await assert.rejects(S.verificarTurnstile('xxxxxxxxxx:registrar', 'registrar', { headers: {} }), /FORO:TURNSTILE/);
+  delete process.env.VERCEL_ENV;
+  process.env.FORO_TURNSTILE_SECRET_KEY = antes;
+});

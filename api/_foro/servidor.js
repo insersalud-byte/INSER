@@ -13,6 +13,7 @@
 const { createClient } = require('@supabase/supabase-js');
 
 const REGLAS_VERSION = '2026-12';
+const TURNSTILE_PRUEBA_SECRETO = '1x0000000000000000000000000000000AA';
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
 function env(nombre) {
@@ -158,6 +159,12 @@ async function verificarTurnstile(token, accion, req) {
     throw new ErrorForo('FORO:TURNSTILE');
   }
   if (!datos || datos.success !== true) throw new ErrorForo('FORO:TURNSTILE');
+  // Vista previa privada sin cuenta de Cloudflare: Cloudflare publica claves de prueba que siempre aprueban.
+  // Solo se aceptan fuera de producción; en producción esas claves nunca valen.
+  if (secreto === TURNSTILE_PRUEBA_SECRETO) {
+    if (env('VERCEL_ENV') === 'production') throw new ErrorForo('FORO:TURNSTILE');
+    return;
+  }
   const hosts = new Set([...origenesPermitidos()].map(hostDe).filter(Boolean));
   if (!datos.hostname || !hosts.has(datos.hostname)) throw new ErrorForo('FORO:TURNSTILE');
   if (!accion || datos.action !== accion) throw new ErrorForo('FORO:TURNSTILE');
