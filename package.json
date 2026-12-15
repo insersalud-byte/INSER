@@ -7,7 +7,7 @@
     "dev": "node scripts/gen-local-index.mjs && vite",
     "server": "node server/index.js",
     "dev:full": "concurrently \"node server/index.js\" \"vite\"",
-    "build": "node scripts/gen-local-index.mjs && vite build && node scripts/prerender-meta.mjs",
+    "build": "node scripts/gen-local-index.mjs && vite build && node scripts/prerender-meta.mjs && node scripts/inject-analytics.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },
