@@ -173,3 +173,19 @@ test('claves de prueba de Turnstile: sirven en la vista previa y nunca en produc
   delete process.env.VERCEL_ENV;
   process.env.FORO_TURNSTILE_SECRET_KEY = antes;
 });
+
+test('datos públicos de la vista previa: solo en preview y nunca en producción', async () => {
+  const S = require(path.join(__dirname, '../../api/_foro/servidor.js'));
+  const guardado = { ...process.env };
+  delete process.env.FORO_SUPABASE_URL; delete process.env.FORO_SITIO; delete process.env.FORO_SUPABASE_SERVICE_ROLE_KEY;
+  process.env.VERCEL_ENV = 'production';
+  assert.equal(S.env('FORO_SUPABASE_URL'), '');
+  assert.equal(S.sitio(), 'https://insersalud.com');
+  process.env.VERCEL_ENV = 'preview';
+  process.env.VERCEL_BRANCH_URL = 'inser-git-preview-foro-academia-x.vercel.app';
+  assert.match(S.env('FORO_SUPABASE_URL'), /^https:\/\/[a-z]+\.supabase\.co$/);
+  assert.equal(S.env('FORO_SUPABASE_SERVICE_ROLE_KEY'), '', 'la clave secreta nunca tiene valor por defecto');
+  assert.equal(S.sitio(), 'https://inser-git-preview-foro-academia-x.vercel.app');
+  assert.ok(S.origenesPermitidos().has('https://inser-git-preview-foro-academia-x.vercel.app'));
+  process.env = guardado;
+});

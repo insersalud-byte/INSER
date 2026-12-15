@@ -16,12 +16,32 @@ const REGLAS_VERSION = '2026-12';
 const TURNSTILE_PRUEBA_SECRETO = '1x0000000000000000000000000000000AA';
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
+// Solo en las vistas previas de Vercel (VERCEL_ENV=preview) y si la variable no está cargada: datos públicos
+// del proyecto de Supabase del foro y las claves de prueba de Cloudflare Turnstile (que en producción se rechazan).
+// Nada de esto es secreto: la clave anon es la misma que el foro le da a cualquier navegador.
+const VISTA_PREVIA = {
+  FORO_SUPABASE_URL: 'https://xarjjmfylinndyszorfg.supabase.co',
+  FORO_SUPABASE_ANON_KEY: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhhcmpqbWZ5bGlubmR5c3pvcmZnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzg1NjQwNTksImV4cCI6MjA5NDE0MDA1OX0.VhEVCFH6Swy6Fj-n0OIhxdeQq4WwR9Q1D2I2lRU9xsE',
+  FORO_TURNSTILE_SITE_KEY: '1x00000000000000000000AA',
+  FORO_TURNSTILE_SECRET_KEY: '1x0000000000000000000000000000000AA',
+};
+
+function esVistaPrevia() {
+  return (process.env.VERCEL_ENV || '').trim() === 'preview';
+}
+
 function env(nombre) {
-  return (process.env[nombre] || '').trim();
+  const v = (process.env[nombre] || '').trim();
+  if (v) return v;
+  if (esVistaPrevia() && VISTA_PREVIA[nombre]) return VISTA_PREVIA[nombre];
+  return '';
 }
 
 function sitio() {
-  return (env('FORO_SITIO') || 'https://insersalud.com').replace(/\/+$/, '');
+  const propio = env('FORO_SITIO');
+  if (propio) return propio.replace(/\/+$/, '');
+  if (esVistaPrevia() && env('VERCEL_BRANCH_URL')) return `https://${env('VERCEL_BRANCH_URL')}`;
+  return 'https://insersalud.com';
 }
 
 let _admin = null;
@@ -110,6 +130,9 @@ function enviar(res, status, cuerpo, cache) {
 function origenesPermitidos() {
   const base = [sitio(), 'https://insersalud.com', 'https://www.insersalud.com'];
   const extra = env('FORO_ORIGENES').split(',').map((s) => s.trim().replace(/\/+$/, '')).filter(Boolean);
+  if (esVistaPrevia()) {
+    ['VERCEL_BRANCH_URL', 'VERCEL_URL'].forEach((k) => { if (env(k)) extra.push(`https://${env(k)}`); });
+  }
   return new Set(base.concat(extra));
 }
 
