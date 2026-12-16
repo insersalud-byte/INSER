@@ -10533,7 +10533,7 @@ Los volúmenes que muestra un equipo de VNI de una rama son estimados y la fuga 
 
 PUNTOS CLAVE
 
-- HACOR mayor de 5 a la hora predice fracaso de la VNI; el ROX, validado solo en alto flujo, predice fracaso con menos de 2,85 a las 2 h, 3,47 a las 6 h o 3,85 a las 12 h.
+- HACOR mayor de 5 a la hora predice fracaso de la VNI; el ROX, validado solo en alto flujo, predice fracaso del alto flujo con menos de 2,85 a las 2 h, 3,47 a las 6 h o 3,85 a las 12 h.
 
 06
 

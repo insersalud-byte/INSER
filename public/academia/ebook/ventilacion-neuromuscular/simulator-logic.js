@@ -155,7 +155,6 @@ export function assessPatient(raw = {}) {
       );
     }
     notes.push('Modo Duchenne: umbrales de la guía DMD Care Considerations 2018. Los cortes de PCF, PEMax y PIMax valen para adolescentes mayores y adultos.');
-    notes.push('El criterio de VNI diurna en Duchenne está en revisión y no se incluye en este orientador.');
   }
 
   if (!isChild && !isDuchenne) {
@@ -269,6 +268,16 @@ export function assessPatient(raw = {}) {
       'Una caída rápida respecto del basal obliga a repetir pruebas y revisar el intervalo de seguimiento aunque los valores absolutos todavía no crucen un corte.',
       'Se informó deterioro rápido respecto del basal.'
     );
+  }
+
+  if (isDuchenne && !isChild) {
+    // En modo Duchenne, la tarjeta de VNI propia reemplaza a la general para no mostrar dos.
+    const dmd = recommendations.find(entry => entry.id === 'dmd-niv');
+    const general = recommendations.findIndex(entry => entry.id === 'niv-evaluation');
+    if (dmd && general >= 0) {
+      recommendations[general].reasons.forEach(reason => { if (!dmd.reasons.includes(reason)) dmd.reasons.push(reason); });
+      recommendations.splice(general, 1);
+    }
   }
 
   if (recommendations.length === 0) {
