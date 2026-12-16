@@ -1,4 +1,4 @@
-import { assessPatient } from './simulator-logic.js?v=541876cd';
+import { assessPatient } from './simulator-logic.js?v=325b7ab9';
 
 const form = document.getElementById('patientSimulator');
 const resultPanel = document.getElementById('simulatorResult');
