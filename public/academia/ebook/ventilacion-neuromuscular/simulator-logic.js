@@ -6,6 +6,7 @@ const numberOrNull = value => isNumber(value) ? Number(value) : null;
 export function assessPatient(raw = {}) {
   const input = {
     ageGroup: raw.ageGroup || 'adult',
+    diagnosis: raw.diagnosis === 'duchenne' ? 'duchenne' : 'general',
     sex: raw.sex || 'unspecified',
     fvcPercent: numberOrNull(raw.fvcPercent),
     supineDrop: numberOrNull(raw.supineDrop),
@@ -59,6 +60,7 @@ export function assessPatient(raw = {}) {
   }
 
   const isChild = input.ageGroup === 'child';
+  const isDuchenne = input.diagnosis === 'duchenne';
   const respiratorySymptoms = ['orthopnea', 'morning-headache', 'daytime-sleepiness', 'disturbed-sleep', 'dyspnea']
     .filter(symptom => symptoms.has(symptom));
   const coughSymptoms = ['weak-cough', 'secretion-trouble', 'recurrent-infections']
@@ -73,6 +75,7 @@ export function assessPatient(raw = {}) {
       'Edad menor de 12 años.'
     );
     notes.push('Los umbrales numéricos adultos de tos y fuerza no se usaron para generar las sugerencias.');
+    if (isDuchenne) notes.push('Modo Duchenne: en menores de 12 años la guía DMD 2018 se aplica con el equipo pediátrico; este orientador no usa sus cortes numéricos.');
   }
 
   if (input.acuteDeterioration && severeClinicalSigns.length > 0) {
@@ -113,7 +116,49 @@ export function assessPatient(raw = {}) {
     }
   }
 
-  if (!isChild) {
+  if (!isChild && isDuchenne) {
+    // Umbrales propios de la distrofia muscular de Duchenne: DMD Care Considerations 2018 (Birnkrant, Lancet Neurol).
+    // El criterio de VNI diurna queda fuera hasta que Academia lo defina.
+    const dmdNiv = (reason) => add(
+      'dmd-niv', 'orange', 'Duchenne: indicar VNI nocturna',
+      'La guía DMD 2018 indica VNI nocturna con cualquiera de estos hallazgos. Coordinar con el equipo de ventilación la prueba y la titulación.',
+      reason
+    );
+    if (input.fvcPercent !== null && input.fvcPercent < 50) dmdNiv(`FVC ${input.fvcPercent}% del predicho, menor de 50%.`);
+    if (input.mip !== null && input.mip < 60) dmdNiv(`PIMax/MIP ${input.mip} cmH₂O, menor de 60 cmH₂O.`);
+    if (input.spo2 !== null && input.spo2 < 95) dmdNiv(`SpO₂ en vigilia ${input.spo2}%, menor de 95%.`);
+    if (input.paco2 !== null && input.paco2 > 45) dmdNiv(`PaCO₂ ${input.paco2} mmHg, mayor de 45 mmHg.`);
+    if (respiratorySymptoms.length > 0) dmdNiv('Síntomas de hipoventilación o de trastorno respiratorio del sueño.');
+    if (['hypoventilation', 'desaturation', 'sleep-disordered-breathing'].includes(input.nocturnalFinding)) dmdNiv('Estudio nocturno alterado.');
+
+    if (input.fvcPercent !== null && input.fvcPercent <= 60) {
+      add(
+        'lung-volume-recruitment', 'yellow', 'Duchenne: reclutamiento de volumen (LVR)',
+        'Con FVC de 60% o menos, la guía DMD 2018 indica reclutamiento de volumen pulmonar con ambú y válvula unidireccional o con insuflación mecánica, una a dos veces por día.',
+        `FVC ${input.fvcPercent}% del predicho, 60% o menos.`
+      );
+    }
+    const dmdCough = (reason) => add(
+      'dmd-cough', 'orange', 'Duchenne: tos asistida manual o mecánica',
+      'La guía DMD 2018 indica tos asistida manual y mecánica (insuflación-exuflación). Entrenar al paciente y a la familia, con plan para infecciones.',
+      reason
+    );
+    if (input.fvcPercent !== null && input.fvcPercent < 50) dmdCough(`FVC ${input.fvcPercent}% del predicho, menor de 50%.`);
+    if (input.peakCoughFlow !== null && input.peakCoughFlow < 270) dmdCough(`Pico flujo de tos ${input.peakCoughFlow} L/min, menor de 270 L/min.`);
+    if (input.mep !== null && input.mep < 60) dmdCough(`PEMax/MEP ${input.mep} cmH₂O, menor de 60 cmH₂O.`);
+
+    if (input.supineDrop !== null && input.supineDrop >= 20) {
+      add(
+        'overnight-study', 'yellow', 'Estudiar hipoventilación nocturna',
+        'Una caída relevante de la capacidad vital al acostarse orienta a debilidad diafragmática. Correlacionar con ortopnea y monitorizar sueño con CO₂ cuando esté disponible.',
+        `Caída supina de FVC/VC ${input.supineDrop}%.`
+      );
+    }
+    notes.push('Modo Duchenne: umbrales de la guía DMD Care Considerations 2018. Los cortes de PCF, PEMax y PIMax valen para adolescentes mayores y adultos.');
+    notes.push('El criterio de VNI diurna en Duchenne está en revisión y no se incluye en este orientador.');
+  }
+
+  if (!isChild && !isDuchenne) {
     if (input.fvcPercent !== null && input.fvcPercent < 50) {
       add(
         'niv-evaluation', 'orange', 'Evaluar soporte ventilatorio no invasivo',
@@ -194,7 +239,7 @@ export function assessPatient(raw = {}) {
       'La hipoventilación nocturna documentada debe ser revisada por el equipo respiratorio para valorar y titular VNI.',
       'El estudio nocturno informó hipoventilación.'
     );
-  } else if (input.nocturnalFinding === 'desaturation' || input.nocturnalFinding === 'sleep-disordered-breathing') {
+  } else if (!(isDuchenne && !isChild) && (input.nocturnalFinding === 'desaturation' || input.nocturnalFinding === 'sleep-disordered-breathing')) {
     add(
       'overnight-study', 'yellow', 'Completar interpretación del estudio nocturno',
       'Diferenciar obstrucción, hipoventilación y causas pulmonares; incorporar CO₂ si no fue medido.',
