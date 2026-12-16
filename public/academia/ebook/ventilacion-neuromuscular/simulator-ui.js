@@ -1,4 +1,4 @@
-import { assessPatient } from './simulator-logic.js';
+import { assessPatient } from './simulator-logic.js?v=541876cd';
 
 const form = document.getElementById('patientSimulator');
 const resultPanel = document.getElementById('simulatorResult');
@@ -16,6 +16,7 @@ function readForm() {
   const data = new FormData(form);
   return {
     ageGroup: data.get('ageGroup'),
+    diagnosis: data.get('diagnosis'),
     sex: data.get('sex'),
     fvcPercent: data.get('fvcPercent'),
     supineDrop: data.get('supineDrop'),

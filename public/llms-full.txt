@@ -10533,7 +10533,7 @@ Los volúmenes que muestra un equipo de VNI de una rama son estimados y la fuga 
 
 PUNTOS CLAVE
 
-- HACOR mayor de 5 a la hora predice fracaso de la VNI; ROX menor de 3,85 predice fracaso del alto flujo.
+- HACOR mayor de 5 a la hora predice fracaso de la VNI; el ROX, validado solo en alto flujo, predice fracaso con menos de 2,85 a las 2 h, 3,47 a las 6 h o 3,85 a las 12 h.
 
 06
 
@@ -10615,7 +10615,7 @@ CALCULADORA
 
 ### Índice ROX (cánula de alto flujo)
 
-Roca 2019. Se mide a las 2, 6 y 12 horas de alto flujo. (SpO₂/FiO₂) / FR.
+Roca 2019. Validado solo en cánula de alto flujo, no en VNI. Fracaso probable con menos de 2,85 a las 2 h, 3,47 a las 6 h o 3,85 a las 12 h; éxito probable desde 4,88. (SpO₂/FiO₂) / FR.
 
 LISTA DE FRACASO
 
@@ -11019,7 +11019,7 @@ Frecuencia cardíaca, acidosis, conciencia, oxigenación y frecuencia respirator
 
 Índice ROX
 
-(SpO₂/FiO₂) dividido por la frecuencia respiratoria, en cánula de alto flujo. Mayor o igual a 4,88: probable éxito; menor de 3,85: probable fracaso.
+(SpO₂/FiO₂) dividido por la frecuencia respiratoria, validado solo en cánula de alto flujo. Mayor o igual a 4,88: probable éxito; probable fracaso con menos de 2,85 a las 2 h, 3,47 a las 6 h o 3,85 a las 12 h.
 
 Cánula nasal de alto flujo
 
@@ -12388,7 +12388,7 @@ Parte 2
 
 Qué evalúa
 
-Semisólido tipo pudding (IDDSI 4), líquido fino (IDDSI 0), sólido (IDDSI 7) y consistencia mixta sólido-líquido. En cada subtest se controla lo mismo: deglución eficaz sin retardo, sin tos, sin babeo y sin cambio de voz.
+Semisólido moderadamente espeso (IDDSI 3), líquido fino (IDDSI 0), sólido (IDDSI 7) y consistencia mixta sólido-líquido. En cada subtest se controla lo mismo: deglución eficaz sin retardo, sin tos, sin babeo y sin cambio de voz.
 
 Por qué está
 
@@ -12414,7 +12414,7 @@ Qué evalúa
 
 Por qué está
 
-El puntaje traduce el hallazgo en una decisión de alimentación, que es lo que hay que escribir en la indicación. Cada franja tiene su recomendación en la guía: dieta normal con primera comida supervisada, líquidos finos con dieta blanda evitando texturas mixtas, nada por boca con hidratación por sonda, o nada por boca estricto con evaluación urgente.
+El puntaje traduce el hallazgo en una decisión de alimentación, que es lo que hay que escribir en la indicación. Cada franja tiene su recomendación en la guía: dieta normal con primera comida supervisada, líquidos finos con dieta blanda evitando texturas mixtas, puré con líquidos espesados, o nada por boca estricto con evaluación urgente.
 
 Cómo se mide
 
@@ -12456,12 +12456,12 @@ Retardo aceptable
 
 En semisólido y líquido; en sólido el tiempo oral llega a 23 s.
 
-0 · 4 · 7
+0 · 3 · 7
 IDDSI
 
 Consistencias del test
 
-Líquido fino, extremadamente espeso (pudding) y sólido regular.
+Líquido fino, moderadamente espeso y sólido regular.
 
 90°
 sentado
