@@ -54,7 +54,7 @@ INSERT INTO santi_products (name, category, price_ars, price_usd, url, note, sor
 ('Máscara Nasal RESCOMF','MASCARA','$50.000','U$S 35',NULL,'La más económica del mercado.',32),
 ('Máscara Nasal BMC N5a sin Apoya Frente','MASCARA',NULL,'U$S 60',NULL,'Mayor campo visual. Talles SW/S/M.',33),
 ('Máscara Nasal AirFit Mínimo Contacto RESMED','MASCARA',NULL,'U$S 157',NULL,'Talles SW/S/M.',34),
-('Máscara Nasal BMC Multitalle','MASCARA',NULL,'U$S 89.50',NULL,'Se adapta a distintas morfologías.',35),
+('Máscara Nasal BMC Multitalle','MASCARA',NULL,'U$S 45',NULL,'Se adapta a distintas morfologías.',35),
 ('Máscara Nasal Pillow YUWELL YP-01','MASCARA',NULL,'U$S 42',NULL,'Almohadillas nasales L/M.',36),
 ('Mascarilla Nasobucal DreamWear Philips','MASCARA','$229.000','U$S 157',NULL,'Mínimo contacto nasobucal.',37),
 ('Máscara BMC F6 Nasobucal','MASCARA','$180.000','U$S 124',NULL,'Multitalle, sin apoya frente.',38),

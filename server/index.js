@@ -130,7 +130,7 @@ Frase guía:
     - MÁSCARA NASAL Airfit MINIMO CONTACTO(talles sw / s / m) RESMED – U$S 157.00
     - Mascarilla Nasobucal AIRFIT F30 Resmed Cpap / Bpap – U$S 212.00
     - Mascarilla Nasobucal AIRFIT F20 M / L / S Resmed Cpap / Bpap – U$S 189.50
-    - Máscara nasal BMC MULTITALLE para cpap y bipap – U$S 89.50
+    - Máscara nasal BMC MULTITALLE para cpap y bipap – U$S 45
     - Máscara nasal Yuwell Pillow L o M YP-01 para cpap y bipap – U$S 42.00
     - POLIGRAFO BMC YH - 600B PRO – U$S 1570.00
     - Concentrador de oxígeno ESTACIONARIO – U$S 756.00

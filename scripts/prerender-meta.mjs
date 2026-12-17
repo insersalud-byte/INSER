@@ -67,7 +67,7 @@ const PRODUCTS = [
     ['Máscara nasal RESCOMF', 'U$S 35', 'la más económica de nuestro catálogo, multitalle'],
     ['Máscara nasal BMC N4', 'U$S 36', 'con apoya frente, económica'],
     ['Máscara nasal BMC N5a', 'U$S 60', 'sin apoya frente, campo visual amplio'],
-    ['Máscara nasal BMC multitalle', 'U$S 89,50', 'compatible CPAP/BiPAP'],
+    ['Máscara nasal BMC multitalle', 'U$S 45', 'compatible CPAP/BiPAP'],
     ['Máscara nasal AirFit mínimo contacto ResMed', 'U$S 157', 'sin apoya frente'],
     ['Máscara almohadilla nasal Pillow Yuwell YP-01', 'U$S 42', 'mínima presencia facial'],
     ['Máscara nasobucal DreamWear Philips', 'U$S 157', 'full face, cubre nariz y boca'],

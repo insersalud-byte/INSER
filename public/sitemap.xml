@@ -3,7 +3,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://insersalud.com/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -229,7 +229,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/mascaras-cpap</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg</image:loc>
@@ -568,7 +568,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-nasal-philips-dreamwear</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/1751037116992-1000306910.jpg</image:loc>
@@ -585,7 +585,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-nasal-rescomf</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/1751037583753-1000306949.jpg</image:loc>
@@ -594,7 +594,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-nasal-bmc-n4</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/231e89f7-3ea1-4155-84ba-d67de27ddf8d.jpg</image:loc>
@@ -603,7 +603,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-nasal-bmc-n5a</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/7e6ce401-57fd-4b1c-81d6-2bebf2d3cd3d.jpg</image:loc>
@@ -612,7 +612,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/producto/mascara-nasal-bmc-multitalle</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://insersalud.com/artifacts/products/1752271357751-2ef748a6-b33f-49c3-8995-b61e60435185.jpg</image:loc>
@@ -1057,7 +1057,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/academia/ebook/ventilacion-no-invasiva</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://insersalud.com/academia/ebook/ventilacion-no-invasiva/images/vni-hfnc.webp</image:loc>
@@ -1066,7 +1066,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/academia/ebook/alto-flujo</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://insersalud.com/academia/ebook/alto-flujo/images/01-portada-alto-flujo.webp</image:loc>
@@ -1075,7 +1075,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/academia/ebook/extubacion-decanulacion-deglucion</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://insersalud.com/academia/ebook/extubacion-decanulacion-deglucion/images/soporte-destete.webp</image:loc>
@@ -1093,7 +1093,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/academia/ebook/oxigenoterapia</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://insersalud.com/academia/ebook/oxigenoterapia/images/portada.webp</image:loc>
@@ -1102,7 +1102,7 @@
   </url>
   <url>
     <loc>https://insersalud.com/academia/ebook/ventilacion-neuromuscular</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://insersalud.com/academia/ebook/ventilacion-neuromuscular/assets/evaluacion-respiratoria-neuromuscular.webp</image:loc>

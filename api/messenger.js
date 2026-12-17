@@ -102,7 +102,7 @@ Links utiles para compartir con el cliente (usa el que corresponda al tema):
 | Máscara Nasal BMC N4 | U$S 36 | ~$58.500 | Liviana, gel suave |
 | Máscara Nasal BMC N5a sin apoya frente | U$S 60 | ~$97.500 | Sin apoya frente, amplio campo visual |
 | Máscara Nasal AirFit Mínimo Contacto ResMed | U$S 157 | ~$255.125 | Contacto mínimo, sin apoya frente |
-| Máscara Nasal BMC Multitalle | U$S 89.50 | ~$145.438 | Compatible CPAP/BiPAP, varias tallas |
+| Máscara Nasal BMC Multitalle | U$S 45 | ~$73.125 | Compatible CPAP/BiPAP, varias tallas |
 | Máscara Nasal Pillow Yuwell YP-01 | U$S 42 | ~$68.250 | Almohada nasal, mínima presencia facial |
 | Máscara Buconasal Yuwell | U$S 52 | ~$84.500 | Buconasal estándar |
 | Máscara Nasobucal BMC F6 Multitalle | U$S 124 | ~$201.500 | Tan cómoda como la DreamWear pero más barata. Full face con apoya frente, silicona médica, tallas S/M/L, CPAP/BiPAP |
