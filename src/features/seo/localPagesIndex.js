@@ -68,7 +68,7 @@ export const localPagesIndex = [
     },
     {
         "slug": "comprar-concentrador-oxigeno-portatil-argentina",
-        "h1": "Comprar concentrador de oxígeno portátil: envío a todo el país"
+        "h1": "Precio del concentrador de oxígeno portátil: comprá con envío a todo el país"
     },
     {
         "slug": "ventilador-stellar-150",

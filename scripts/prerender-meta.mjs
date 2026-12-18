@@ -1018,7 +1018,7 @@ function buildLocalBody(p) {
     return `<div id="ssr-content"><main>
 <nav><a href="/">Inicio</a> › <span>${esc(p.h1)}</span></nav>
 <h1>${esc(p.h1)}</h1>
-${p.heroImg ? `<p>${heroTag(p.heroImg, p.h1)}</p>\n` : ''}<p>${inlineLinks(esc(p.intro))}</p>
+${p.aviso ? `<p><a href="${attr(p.aviso.href)}">${esc(p.aviso.texto)}</a></p>\n` : ''}${p.heroImg ?`<p>${heroTag(p.heroImg, p.h1)}</p>\n` : ''}<p>${inlineLinks(esc(p.intro))}</p>
 ${p.waPrecio ? `<p><a href="https://wa.me/5493512065320?text=${encodeURIComponent(p.waPrecio)}">${esc(p.waPrecioLabel || 'Ver precio por WhatsApp')}</a></p>\n` : ''}${p.guia ? `<p>INSER SALUD, Córdoba · <a href="/sobre-nosotros">Dirige: Lic. Sergio Giorda, kinesiólogo (MP 2123)</a>.</p>` : `<p>Aparatología aprobada por ANMAT · ${p.national ? 'Envío a todo el país' : 'Entrega a domicilio en el día en Córdoba'}${p.garantia ? ' · ' + esc(p.garantia) : ''} · +500 pacientes · <a href="/sobre-nosotros">Dirige: Lic. Sergio Giorda, kinesiólogo (MP 2123)</a>.</p>`}
 ${secs}
 ${prods}

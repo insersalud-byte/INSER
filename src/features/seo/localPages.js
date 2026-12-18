@@ -156,6 +156,10 @@ export const localPages = [
                 content: 'El concentrador estacionario (fijo) es para uso continuo en el hogar, de día y de noche, y entrega mayor flujo de oxígeno. El concentrador portátil tiene batería y es para quienes necesitan moverse, salir o viajar manteniendo el oxígeno.\n\nTe ayudamos a elegir según el flujo que indicó tu médico (litros por minuto) y tu estilo de vida.',
             },
             {
+                title: 'Alquiler de oxígeno portátil',
+                content: 'En Córdoba también alquilamos concentradores de oxígeno portátiles, con entrega a domicilio, capacitación de uso y soporte técnico. Funcionan con batería y sirven para salir, trabajar o viajar sin depender de un tubo.\n\nAntes de elegir, fijate si tu indicación es de flujo continuo o si alcanza con pulso: los portátiles que trabajamos dan flujo continuo solo hasta 2 L/min. Mirá los modelos en [concentrador de oxígeno portátil en Córdoba](/concentrador-oxigeno-portatil-cordoba) o mandanos la indicación por WhatsApp.',
+            },
+            {
                 title: 'Entrega e instalación a domicilio',
                 content: 'Llevamos el concentrador a tu casa en Córdoba, lo instalamos y te capacitamos a vos y a tu familia en el uso seguro: encendido, regulación de flujo, limpieza y mantenimiento. El alquiler incluye soporte técnico durante todo el período.',
             },
@@ -277,9 +281,9 @@ export const localPages = [
     {
         slug: 'estudio-del-sueno-cordoba',
         h1: 'Poligrafía respiratoria domiciliaria en Córdoba: el estudio del sueño en tu casa',
-        metaTitle: 'Poligrafía domiciliaria en Córdoba: estudio del sueño en casa',
-        metaTitleSalud: 'Poligrafía domiciliaria en Córdoba: estudio del sueño en casa',
-        description: 'Poligrafía respiratoria en tu casa, en Córdoba: una noche, sin internación y con informe de IAH para tu médico. Pedí el precio y el turno por WhatsApp.',
+        metaTitle: 'Poligrafía en Córdoba: precio y estudio del sueño en casa',
+        metaTitleSalud: 'Poligrafía en Córdoba: precio y estudio del sueño en casa',
+        description: '¿Cuánto cuesta una poligrafía en Córdoba? Pedí precio y turno por WhatsApp: estudio del sueño en tu casa, una noche, con informe de IAH para tu médico.',
         waPrecio: 'Hola, quiero saber el precio de la poligrafía respiratoria a domicilio en Córdoba y qué turnos hay.',
         heroImg: '/artifacts/oximetria/poligrafia-respiratoria-domicilio.jpg',
         intro: '¿Roncás fuerte, te despertás cansado o te dijeron que dejás de respirar mientras dormís? La poligrafía respiratoria domiciliaria es el estudio del sueño que se hace en tu casa: dormís una noche en tu cama con el polígrafo y no hace falta internarte ni dormir en un laboratorio. En INSER SALUD hacemos la poligrafía respiratoria domiciliaria en Córdoba y, si da apnea, te acompañamos en el tratamiento.',
@@ -291,17 +295,21 @@ export const localPages = [
                 img: { src: '/artifacts/poligrafia/poligrafo-kit-estudio-del-sueno.jpg', alt: 'Kit de poligrafía respiratoria domiciliaria: polígrafo, cánula nasal, banda torácica y oxímetro' },
             },
             {
+                title: '¿Cuánto cuesta una poligrafía en Córdoba?',
+                content: 'El precio de la poligrafía respiratoria domiciliaria te lo pasamos por WhatsApp, junto con los turnos disponibles: escribinos al +54 9 351 206-5320 o tocá "Ver precio por WhatsApp".\n\nEl estudio es una noche en tu casa, sin internación, con cánula nasal descartable, y te entregamos el informe con el índice de apnea-hipopnea (IAH) para tu médico. Trabajamos en forma particular y te damos factura para que gestiones el reintegro ante tu obra social o prepaga.',
+            },
+            {
                 title: 'Hacemos la poligrafía respiratoria domiciliaria en Córdoba',
                 content: 'En INSER SALUD hacemos el estudio del sueño en tu casa, en Córdoba. Se entrega el polígrafo, dormís una noche con él y se devuelve al día siguiente. Del registro sale el informe con el índice de apnea-hipopnea (IAH), que es el que evalúa tu médico.\n\nLo coordinamos por WhatsApp. Trabajamos en forma particular y te damos factura para que gestiones el reintegro ante tu obra social o prepaga.\n\nSi el estudio da apnea, en Córdoba podés [alquilar](/alquiler-cpap-cordoba) o [comprar](/comprar-cpap-cordoba) el CPAP con entrega e instalación en el día.',
                 img: { src: '/artifacts/poligrafia/poligrafia-colocacion-domicilio.jpg', alt: 'Colocación del polígrafo a domicilio para el estudio del sueño en Córdoba' },
             },
             {
-                title: 'Poligrafía o polisomnografía: cuál es la diferencia',
+                title: 'Poligrafía respiratoria en casa o polisomnografía en Córdoba: la diferencia',
                 content: 'Las dos son estudios del sueño. La poligrafía respiratoria registra la respiración, el flujo de aire, el esfuerzo del tórax y el abdomen, el oxígeno en sangre y el ronquido. Es la que se hace en tu casa.\n\nLa polisomnografía suma la actividad del cerebro, de los ojos y de los músculos para conocer las etapas del sueño, y habitualmente se hace en un laboratorio o clínica del sueño.\n\nCuál te corresponde lo decide tu médico. Si te indicaron una poligrafía respiratoria, en Córdoba la hacemos en tu casa.',
             },
             {
-                title: 'Roncar no siempre es apnea: el estudio lo define',
-                content: 'Mucha gente consulta para dejar de roncar. El ronquido puede ser solo ronquido, o puede venir con pausas en la respiración, que es la apnea del sueño. Desde afuera no se puede saber: la poligrafía lo mide durante una noche entera.\n\nSi el estudio confirma apnea, el tratamiento estándar es el CPAP. Si no la confirma, tu médico te va a indicar qué hacer con el ronquido.',
+                title: 'Roncar: cuándo consultar (no siempre es apnea)',
+                content: 'Mucha gente consulta para dejar de roncar. El ronquido puede ser solo ronquido, o puede venir con pausas en la respiración, que es la apnea del sueño. Desde afuera no se puede saber: la poligrafía lo mide durante una noche entera.\n\nConviene consultar al médico si el ronquido es fuerte y frecuente, si alguien nota que dejás de respirar mientras dormís o si te levantás cansado; más abajo están las señales de alerta.\n\nSi el estudio confirma apnea, el tratamiento estándar es el [CPAP](/comprar-cpap-cordoba). Si no la confirma, tu médico te va a indicar qué hacer con el ronquido.',
                 img: { src: '/artifacts/poligrafia/ronquidos-apnea-del-sueno.jpg', alt: 'Ronquidos fuertes: el estudio del sueño define si hay apnea' },
             },
             {
@@ -310,8 +318,8 @@ export const localPages = [
                 img: { src: '/artifacts/poligrafia/somnolencia-diurna-apnea.jpg', alt: 'Somnolencia y cansancio durante el día, señales de apnea del sueño' },
             },
             {
-                title: 'Del diagnóstico al tratamiento',
-                content: 'Si el estudio confirma apnea del sueño, el tratamiento estándar es el CPAP o AutoCPAP, que mantiene las vías respiratorias abiertas durante la noche. En INSER SALUD te acompañamos en todo el camino: desde el estudio hasta la elección, compra o alquiler del equipo y su adaptación.',
+                title: 'Tratamiento de la apnea del sueño en Córdoba',
+                content: 'Si el estudio confirma apnea del sueño, el tratamiento estándar es el CPAP o AutoCPAP, que mantiene las vías respiratorias abiertas durante la noche. En INSER SALUD te acompañamos en todo el camino: desde el estudio hasta la elección, [compra](/comprar-cpap-cordoba) o [alquiler del CPAP](/alquiler-cpap-cordoba) y su adaptación.',
             },
             {
                 title: 'Cómo es la noche del estudio',
@@ -337,10 +345,10 @@ export const localPages = [
         ],
         faq: [
             { q: '¿Cuánto cuesta la poligrafía a domicilio en Córdoba?', a: 'Te pasamos el precio por WhatsApp: escribinos al +54 9 351 206-5320 (o tocá "Ver precio por WhatsApp") y te respondemos con el valor y los turnos disponibles. El estudio se hace en tu casa, una noche, sin internación, y te entregamos el informe con el IAH para tu médico.' },
-            { q: '¿Se puede hacer el estudio del sueño en casa?', a: 'Sí. La poligrafía respiratoria domiciliaria se hace en tu propia casa: dormís una noche con el polígrafo, que registra la respiración, el oxígeno en sangre y el ronquido. En Córdoba lo hacemos nosotros: coordinalo por WhatsApp.' },
+            { q: '¿Se puede hacer la poligrafía respiratoria en casa?', a: 'Sí. La poligrafía respiratoria domiciliaria se hace en tu propia casa: dormís una noche con el polígrafo, que registra la respiración, el oxígeno en sangre y el ronquido. En Córdoba lo hacemos nosotros: coordinalo por WhatsApp.' },
             { q: '¿Hacen la poligrafía respiratoria domiciliaria?', a: 'Sí. En INSER SALUD hacemos la poligrafía respiratoria domiciliaria en Córdoba: dormís una noche en tu casa con el polígrafo y del registro sale el informe con el IAH para tu médico. Lo coordinamos por WhatsApp.' },
             { q: '¿Qué diferencia hay entre poligrafía y polisomnografía?', a: 'La poligrafía respiratoria registra la respiración, el flujo de aire, el esfuerzo respiratorio, el oxígeno en sangre y el ronquido, y se hace en tu casa. La polisomnografía agrega la actividad del cerebro para conocer las etapas del sueño y habitualmente se hace en un laboratorio. Cuál te corresponde lo decide tu médico.' },
-            { q: '¿Tengo que ir a una clínica del sueño en Córdoba para hacerme el estudio?', a: 'Depende de lo que te indicaron. La polisomnografía se hace habitualmente en un laboratorio o clínica del sueño, donde pasás la noche. La poligrafía respiratoria se hace en tu casa: en Córdoba se entrega el polígrafo, dormís una noche en tu cama y te entregamos el informe para tu médico. Cuál de los dos estudios corresponde lo decide tu médico.' },
+            { q: '¿Polisomnografía en Córdoba: tengo que ir a una clínica del sueño para hacerme el estudio?', a: 'Depende de lo que te indicaron. La polisomnografía se hace habitualmente en un laboratorio o clínica del sueño, donde pasás la noche. La poligrafía respiratoria se hace en tu casa: en Córdoba se entrega el polígrafo, dormís una noche en tu cama y te entregamos el informe para tu médico. Cuál de los dos estudios corresponde lo decide tu médico.' },
             { q: '¿Hay tratamiento para dejar de roncar?', a: 'Primero hay que saber qué hay detrás del ronquido. Si viene con pausas en la respiración puede ser apnea del sueño, y eso se confirma con el estudio. Si la poligrafía da apnea, el tratamiento estándar es el CPAP; si no la da, tu médico te indica cómo seguir. Podés leer más en [tratamiento de la apnea del sueño](/patologia/apnea-del-sueno).' },
             { q: '¿Qué pasa si el estudio da apnea del sueño?', a: 'El tratamiento estándar es el CPAP o AutoCPAP. Te ayudamos a elegir el equipo según tu indicación médica y te acompañamos en la adaptación.' },
             { q: '¿Cómo sé si tengo apnea del sueño?', a: 'Los signos más comunes son ronquidos fuertes, pausas al respirar mientras dormís, somnolencia diurna y cansancio. El estudio del sueño lo confirma.' },
@@ -599,11 +607,13 @@ export const localPages = [
         national: true,
         reviewed: '2026-10-27',
         h1: 'Precio de CPAP y AutoCPAP en Argentina: comprá con envío a todo el país',
-        metaTitle: 'Precio de CPAP y AutoCPAP: desde $520.000 | INSER',
-        metaTitleSalud: 'Precio de CPAP y AutoCPAP: desde $520.000 | INSER',
-        description: 'Precio de CPAP en Argentina: BMC G2S $520.000, AutoCPAP $630.000 y ResMed AirSense 10 $974.000. Cuotas Banco Galicia, ANMAT y envío a todo el país.',
+        metaTitle: '¿Cuánto sale un CPAP? Precio desde $520.000 | INSER',
+        metaTitleSalud: '¿Cuánto sale un CPAP? Precio desde $520.000 | INSER',
+        description: '¿Cuánto sale un CPAP? Desde $520.000 (BMC G2S). AutoCPAP $630.000 y ResMed AirSense 10 $974.000. Cuotas Banco Galicia, ANMAT y envío a todo el país.',
+        // Arriba de todo, para quien busca alquiler y cae en la pagina de compra (Search Console, dic 2026)
+        aviso: { texto: '¿Preferís alquilar? Alquiler de CPAP en Córdoba', href: '/alquiler-cpap-cordoba' },
         heroImg: '/artifacts/products/resmed_airsense10_3.jpg',
-        intro: 'En INSER SALUD vendemos CPAP, AutoCPAP y BiPAP con envío a todo el país. Vivas en Buenos Aires, Rosario, Salta o donde sea, te enviamos tu equipo aprobado por ANMAT, con garantía, configuración y asesoramiento para que lo uses bien desde el primer día.',
+        intro: 'En INSER SALUD vendemos CPAP en Argentina, además de AutoCPAP y BiPAP, con envío a todo el país. Vivas en Buenos Aires, Rosario, Salta o donde sea, te enviamos tu equipo aprobado por ANMAT, con garantía, configuración y asesoramiento para que lo uses bien desde el primer día.',
         ctaSanti: 'Hola Santi, quiero comprar un CPAP y me lo envíen a mi provincia. ¿Cómo es el envío y qué modelos tienen?',
         sections: [
             {
@@ -702,7 +712,7 @@ export const localPages = [
         h1: 'Precio de BiPAP en Argentina: comprá con envío a todo el país',
         metaTitle: 'BiPAP: precio $1.300.000 y venta con envío a todo el país | INSER',
         metaTitleSalud: 'Precio de BiPAP: $1.300.000 con envío a todo el país | INSER',
-        description: 'BiPAP BMC G3 S/T con frecuencia de respaldo y humidificador: $1.300.000. ANMAT, 2 años de garantía oficial, cuotas fijas y envío a todo el país.',
+        description: '¿Cuánto cuesta un BiPAP? $1.300.000 el BMC G3 S/T con frecuencia de respaldo y humidificador. ANMAT, 2 años de garantía, cuotas y envío a todo el país.',
         heroImg: '/artifacts/products/2cffdc89-7433-4bcb-80cd-7f2862733ec0.jpg',
         intro: 'En INSER SALUD vendemos BiPAP con envío a todo el país. Vivas en Buenos Aires, Rosario, Mendoza o donde sea, te enviamos tu equipo aprobado por ANMAT, configurado según la indicación de tu médico. El BiPAP se usa en EPOC con hipercapnia, en enfermedades neuromusculares como la ELA y la AME, en hipoventilación y en apnea del sueño compleja que no responde al CPAP; la indicación, el modo y las presiones los define siempre tu médico. Si estás en Córdoba Capital y alrededores, también podés alquilarlo: mirá [BiPAP en Córdoba](/bipap-cordoba).',
         ctaSanti: 'Hola Santi, quiero comprar un BiPAP y que me lo envíen a mi provincia. ¿Cuánto sale el envío y qué necesito para comprarlo?',
@@ -772,7 +782,7 @@ export const localPages = [
         h1: 'Precio de concentradores de oxígeno en Argentina: comprá con envío a todo el país',
         metaTitle: 'Concentrador de oxígeno: precio desde $999.000 y envío a todo el país | INSER',
         metaTitleSalud: 'Concentrador de Oxígeno: precio desde $999.000 | INSER',
-        description: 'Concentrador de oxígeno BMC estacionario de 5 L/min a $999.000, más fijos, portátiles y de alto flujo. ANMAT, cuotas fijas y envío a todo el país.',
+        description: 'Precio del concentrador de oxígeno: desde $999.000 (BMC estacionario 5 L/min), más fijos, portátiles y de alto flujo. ANMAT, cuotas y envío a todo el país.',
         heroImg: '/artifacts/products/concentrador_bmc_1.jpg',
         intro: 'En INSER SALUD vendemos concentradores de oxígeno fijos y portátiles con envío a todo el país. Para oxigenoterapia domiciliaria en EPOC, fibrosis pulmonar y otras indicaciones, te enviamos el equipo aprobado por ANMAT a cualquier provincia.',
         ctaSanti: 'Hola Santi, quiero comprar un concentrador de oxígeno con envío a mi provincia. ¿Qué modelos tienen?',
@@ -835,9 +845,9 @@ export const localPages = [
         slug: 'concentrador-oxigeno-10-litros',
         national: true,
         h1: 'Concentrador de oxígeno de 10 litros (alto flujo)',
-        metaTitle: 'Concentrador de Oxígeno de Alto Flujo 10 Litros | INSER SALUD',
-        metaTitleSalud: 'Concentrador de Oxígeno 10 Litros Alto Flujo | INSER SALUD',
-        description: 'Concentrador de alto flujo: hasta 10 L/min sostenidos, el doble del estándar domiciliario. Para alta demanda de oxígeno y centros de rehabilitación.',
+        metaTitle: 'Concentrador de Oxígeno 10 Litros Yuwell: $2.800.000 | INSER',
+        metaTitleSalud: 'Concentrador de Oxígeno 10 Litros Yuwell: $2.800.000 | INSER',
+        description: 'Concentrador de oxígeno Yuwell de 10 litros: precio $2.800.000. Alto flujo hasta 10 L/min, el doble del estándar. ANMAT, cuotas fijas y envío a todo el país.',
         heroImg: '/artifacts/products/concentrador_yuwell_10l_2.jpg',
         intro: 'El concentrador de oxígeno YUWELL de 10 litros entrega alto flujo (hasta 10 L/min, el doble del concentrador estándar de 5 L). Está pensado para pacientes con alta demanda de oxígeno y para [centros de rehabilitación pulmonar](/equipamiento-rehabilitacion-pulmonar). Se vende con envío a todo el país; $2.800.000, aprobado por ANMAT.',
         ctaSanti: 'Hola Santi, me interesa el concentrador de oxígeno de 10 litros (alto flujo). ¿Me das más información y disponibilidad?',
@@ -845,6 +855,10 @@ export const localPages = [
             {
                 title: '¿Por qué un concentrador de 10 litros?',
                 content: 'La mayoría de los concentradores domiciliarios entregan hasta 5 L/min. El de 10 litros duplica ese flujo, lo que lo hace apto para quienes necesitan altas concentraciones de oxígeno de forma sostenida y para uso intensivo en instituciones.\n\nEs un equipo estacionario de uso continuo, de día y de noche, con ruedas para trasladarlo dentro del hogar o el centro.',
+            },
+            {
+                title: 'Precio del concentrador de 10 litros',
+                content: 'El concentrador de oxígeno Yuwell de 10 litros cuesta $2.800.000, con cuotas fijas con Banco Galicia. Lo enviamos a cualquier provincia de Argentina. Aparatología aprobada por ANMAT, con garantía y soporte técnico. Consultá disponibilidad, formas de pago y envío por WhatsApp.',
             },
             {
                 title: '5 L/min o 10 L/min: cómo se define cuál corresponde',
@@ -857,10 +871,6 @@ export const localPages = [
             {
                 title: 'Evidencia científica: por qué el oxígeno es clave en la rehabilitación pulmonar',
                 content: 'La rehabilitación pulmonar es una de las intervenciones con mayor respaldo científico en EPOC y enfermedades respiratorias crónicas: las guías internacionales (GOLD y la declaración conjunta de las sociedades ATS/ERS) la recomiendan porque mejora la disnea, la capacidad de ejercicio y la calidad de vida de los pacientes.\n\nEl oxígeno suplementario potencia ese entrenamiento. Los ensayos clásicos que fundaron la oxigenoterapia moderna (NOTT, 1980, y el estudio del MRC británico, 1981) demostraron que el oxígeno prolongado mejora la sobrevida en pacientes con hipoxemia severa.\n\nDurante el ejercicio, muchos pacientes respiratorios desaturan al esfuerzo. La evidencia muestra que entrenar con oxígeno suplementario reduce la disnea, retrasa la fatiga muscular y permite sesiones más largas y de mayor intensidad: el estudio de Emtner y colaboradores (2003) encontró que el oxígeno durante el entrenamiento permite alcanzar intensidades superiores incluso en pacientes sin hipoxemia de reposo. Y a mayor intensidad de entrenamiento, mayor beneficio fisiológico de la rehabilitación.\n\nEn la práctica, el objetivo es sostener la saturación por encima del 90% durante toda la sesión. Ahí es donde el alto flujo marca la diferencia: un concentrador de 10 L/min puede corregir desaturaciones profundas al esfuerzo que un equipo domiciliario de 5 L no alcanza a compensar, dando margen de seguridad para trabajar con pacientes de alta demanda.\n\nNota: la indicación de oxígeno (flujo, modalidad y objetivos de saturación) la define siempre el equipo médico tratante. Esta reseña es informativa. Revisada por el Lic. Sergio Giorda (MP 2123), kinesiólogo con 25 años en terapia intensiva y director de INSER SALUD. Última revisión: agosto 2026.',
-            },
-            {
-                title: 'Compra con envío a todo el país',
-                content: 'Lo enviamos a cualquier provincia de Argentina. Aparatología aprobada por ANMAT, con garantía y soporte técnico. Precio: $2.800.000. Consultá disponibilidad, formas de pago y envío por WhatsApp.',
             },
         ],
         products: [
@@ -1075,7 +1085,7 @@ export const localPages = [
     {
         slug: 'comprar-concentrador-oxigeno-portatil-argentina',
         national: true,
-        h1: 'Comprar concentrador de oxígeno portátil: envío a todo el país',
+        h1: 'Precio del concentrador de oxígeno portátil: comprá con envío a todo el país',
         metaTitle: 'Concentrador de Oxígeno Portátil desde U$S 3.747 | INSER',
         metaTitleSalud: 'Concentrador de Oxígeno Portátil desde U$S 3.747 | INSER',
         description: 'GCE Zen-O (U$S 3.747) y Philips SimplyGo (U$S 3.887): pulso y flujo continuo hasta 2 L/min, aptos para vuelos. ANMAT, 3 años de garantía y envío.',
@@ -1277,7 +1287,7 @@ export const localPages = [
         ctaSanti: 'Hola Santi, me interesa el Cough Assist (asistente de tos). ¿Me pasás precio, disponibilidad y cómo es la capacitación?',
         sections: [
             {
-                title: 'Qué es y cómo funciona',
+                title: 'Qué es el Cough Assist y cómo funciona',
                 content: 'El asistente de tos aplica una presión positiva (insuflación) que llena los pulmones y de inmediato una presión negativa (exuflación) que genera un flujo espiratorio alto, imitando la mecánica de una tos eficaz.\n\nEso permite movilizar y eliminar las secreciones bronquiales en pacientes cuya musculatura respiratoria está debilitada, de forma no invasiva, a través de una máscara o boquilla, o por traqueostomía.',
             },
             {
@@ -1285,7 +1295,7 @@ export const localPages = [
                 content: 'Para pacientes con tos débil o ineficaz por enfermedades neuromusculares: ELA (Esclerosis Lateral Amiotrófica), AME (Atrofia Muscular Espinal), distrofias musculares, lesiones medulares altas y cuadros similares.\n\nLos consensos internacionales de cuidado respiratorio en enfermedades neuromusculares recomiendan la asistencia mecánica de la tos cuando la tos espontánea deja de ser eficaz, como complemento de la ventilación no invasiva. La indicación y los parámetros los define siempre el equipo médico tratante.',
             },
             {
-                title: 'Precio y compra',
+                title: 'Precio del Cough Assist y compra',
                 content: 'Precio de referencia: U$S 9.084 (consultá la cotización del día por WhatsApp). Aprobado por ANMAT, con garantía oficial del fabricante.\n\nEnviamos a todo el país y capacitamos a la familia y a los cuidadores en el uso seguro del equipo (presencial en Córdoba, guiada a distancia en el resto del país). Entregamos presupuesto formal y factura para gestionar el reintegro o la cobertura con la obra social.',
             },
             {
